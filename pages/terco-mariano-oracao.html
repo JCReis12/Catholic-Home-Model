@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Santo Terço Mariano — Contemplação e Oração | ORANTIBUS</title>
+  <meta name="description" content="Reze o Santo Terço Mariano passo a passo com obra sacra em destaque, contas interativas, meditação espiritual e textos em Português e Latim." />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+  <link href="../css/style.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../js/tailwind-config.js"></script>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased">
+  <!-- HEADER -->
+  <header class="fixed top-0 w-full z-50 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.03)]">
+    <div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter">
+      <a class="flex items-center gap-space-sm group" href="../index.html">
+        <img alt="Emblema ORANTIBUS" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCk9GvYnpZsN9UMdzuqJsVW8JoCGbM5QDhu9y3WYAdg8OpF7mBaJxqky69xNB657Q-Jcs-XMhI-QOhZtzREZVmXxI5_9G9wjkdlZdXNN__z51TF7X9kqJ83nh3wSEqp280IT5gG6JYHOyliwRzDnS7uscSpbBL7KZzoroyyhoZCnQXZOJBSuzWvZMF5zoKckT1ZdemGwlBTBZj1sYizmkVgFJukfF-Akbnbi1q-XT65dw" />
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-primary tracking-wide leading-none">ORANTIBUS</span>
+          <span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase mt-space-xs">Portal Litúrgico</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold">
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html">Início</a>
+        <a aria-current="page" class="transition-colors text-primary font-semibold" href="terco-mariano.html">Terço Mariano</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="terco-misericordia.html">Divina Misericórdia</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html#galeria-santos">Santos</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html#liturgia-diaria">Liturgia &amp; Leituras</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="sobre.html">Sobre</a>
+      </nav>
+
+      <div class="flex items-center gap-space-md">
+        <a class="hidden sm:flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container-low hover:bg-surface-container rounded-DEFAULT text-secondary transition-colors" href="terco-mariano-contemplativo.html" id="switch-prayer-mode-link" title="Alternar para Modo Contemplativo">
+          <span class="material-symbols-outlined text-[16px]">spa</span>
+          <span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Modo Contemplativo</span>
+        </a>
+        <button aria-label="Abrir menu de navegação" aria-expanded="false" class="lg:hidden w-9 h-9 rounded-DEFAULT bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container transition-colors" id="mobile-menu-toggle" type="button">
+          <span class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+        <div class="hidden lg:flex w-8 h-8 rounded-full bg-primary items-center justify-center">
+          <span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
+        </div>
+      </div>
+    </div>
+    <div class="hidden lg:hidden bg-surface-container-lowest border-t border-surface-container px-margin py-space-md" id="mobile-menu-panel">
+      <nav class="flex flex-col gap-space-sm">
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="../index.html">Início</a>
+        <a aria-current="page" class="font-label-md text-label-md text-primary font-semibold py-1" href="terco-mariano.html">Terço Mariano</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="terco-misericordia.html">Divina Misericórdia</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="../index.html#galeria-santos">Santos</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="../index.html#liturgia-diaria">Liturgia &amp; Leituras</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="sobre.html">Sobre</a>
+      </nav>
+    </div>
+    <div class="h-[1.5px] w-full bg-gradient-to-r from-transparent via-secondary/40 to-transparent"></div>
+  </header>
+
+  <main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]">
+    <div class="flex flex-col w-full">
+      <!-- Liturgical Over-header Breadcrumb Bar -->
+      <div class="w-full bg-surface-container-low px-margin py-space-sm">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-space-sm text-on-surface-variant">
+          <div class="flex items-center gap-space-xs font-label-caps text-label-caps tracking-widest text-secondary uppercase">
+            <span class="material-symbols-outlined text-[16px]">wb_sunny</span>
+            <span id="group-banner-title">Mistérios Gozosos — Segunda-feira e Sábado</span>
+          </div>
+          <div class="flex items-center gap-space-md">
+            <span class="font-label-md text-label-md text-on-surface-variant" id="group-banner-intention">Intenção: Pela Santificação das Famílias e Paz no Mundo</span>
+            <span class="inline-block w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            <span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">Modo Silente</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Liturgical Sequence Tracker (Horizontal Rosary Path) -->
+      <section class="w-full bg-surface-container-lowest shadow-sm py-space-md">
+        <div class="max-w-7xl mx-auto px-margin">
+          <div class="flex items-center justify-between gap-space-md overflow-x-auto pb-space-xs">
+            <button class="flex items-center gap-space-xs shrink-0 opacity-60 hover:opacity-100 transition-opacity" data-stage-index="0" data-stage-symbol="+" onclick="jumpToStage(0)" type="button">
+              <div class="w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center text-primary text-[11px] font-label-caps" data-stage-badge>✓</div>
+              <span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Sinal da Cruz</span>
+              <span class="text-outline-variant text-[12px] ml-space-xs">›</span>
+            </button>
+            <button class="flex items-center gap-space-xs shrink-0 opacity-60 hover:opacity-100 transition-opacity" data-stage-index="1" data-stage-symbol="C" onclick="jumpToStage(1)" type="button">
+              <div class="w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center text-primary text-[11px] font-label-caps" data-stage-badge>✓</div>
+              <span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Credo</span>
+              <span class="text-outline-variant text-[12px] ml-space-xs">›</span>
+            </button>
+            <button class="flex items-center gap-space-xs shrink-0 opacity-60 hover:opacity-100 transition-opacity" data-stage-index="2" data-stage-symbol="3" onclick="jumpToStage(2)" type="button">
+              <div class="w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center text-primary text-[11px] font-label-caps" data-stage-badge>✓</div>
+              <span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Pai Nosso &amp; 3 Aves</span>
+              <span class="text-outline-variant text-[12px] ml-space-xs">›</span>
+            </button>
+            <button class="flex items-center gap-space-xs shrink-0 bg-primary-fixed/30 px-space-sm py-space-xs rounded-xl hover:opacity-100 transition-opacity" data-stage-index="3" data-stage-symbol="I" onclick="jumpToStage(3)" type="button">
+              <div class="w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center text-[10px] font-label-caps font-bold" data-stage-badge>I</div>
+              <span class="font-label-caps text-label-caps uppercase font-bold text-primary" data-stage-label>1º Mistério</span>
+              <span class="text-secondary text-[12px] ml-space-xs">›</span>
+            </button>
+            <button class="flex items-center gap-space-xs shrink-0 opacity-40 hover:opacity-100 transition-opacity" data-stage-index="4" data-stage-symbol="II" onclick="jumpToStage(4)" type="button">
+              <div class="w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant text-[10px] font-label-caps" data-stage-badge>II</div>
+              <span class="font-label-caps text-label-caps uppercase text-on-surface-variant" data-stage-label>Visitação</span>
+              <span class="text-outline-variant text-[12px] ml-space-xs">›</span>
+            </button>
+            <button class="flex items-center gap-space-xs shrink-0 opacity-40 hover:opacity-100 transition-opacity" data-stage-index="5" data-stage-symbol="III" onclick="jumpToStage(5)" type="button">
+              <div class="w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant text-[10px] font-label-caps" data-stage-badge>III</div>
+              <span class="font-label-caps text-label-caps uppercase text-on-surface-variant" data-stage-label>Natividade</span>
+              <span class="text-outline-variant text-[12px] ml-space-xs">›</span>
+            </button>
+            <button class="flex items-center gap-space-xs shrink-0 opacity-40 hover:opacity-100 transition-opacity" data-stage-index="6" data-stage-symbol="IV" onclick="jumpToStage(6)" type="button">
+              <div class="w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant text-[10px] font-label-caps" data-stage-badge>IV</div>
+              <span class="font-label-caps text-label-caps uppercase text-on-surface-variant" data-stage-label>Apresentação</span>
+              <span class="text-outline-variant text-[12px] ml-space-xs">›</span>
+            </button>
+            <button class="flex items-center gap-space-xs shrink-0 opacity-40 hover:opacity-100 transition-opacity" data-stage-index="7" data-stage-symbol="V" onclick="jumpToStage(7)" type="button">
+              <div class="w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant text-[10px] font-label-caps" data-stage-badge>V</div>
+              <span class="font-label-caps text-label-caps uppercase text-on-surface-variant" data-stage-label>Perda e Encontro</span>
+              <span class="text-outline-variant text-[12px] ml-space-xs">›</span>
+            </button>
+            <button class="flex items-center gap-space-xs shrink-0 opacity-40 hover:opacity-100 transition-opacity" data-stage-index="8" data-stage-symbol="❖" onclick="jumpToStage(8)" type="button">
+              <div class="w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant text-[10px] font-label-caps" data-stage-badge>❖</div>
+              <span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Salve Rainha</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Contemplative Body: 12-Column Symmetrical Layout -->
+      <div class="w-full max-w-7xl mx-auto px-margin py-space-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+          <!-- Dominant Left Column: Sacred Artwork & Visual Contemplation (Cols 1-7) -->
+          <section class="lg:col-span-7 flex flex-col gap-space-md">
+            <!-- Sacred Frame Container -->
+            <div class="relative bg-surface-container-lowest p-space-sm rounded-xl shadow-xl">
+              <div class="relative bg-surface-container-low p-space-sm rounded-lg overflow-hidden">
+                <div class="relative w-full h-[480px] sm:h-[580px] lg:h-[640px] rounded-DEFAULT overflow-hidden bg-primary shadow-inner">
+                  <img alt="A Anunciação do Arcanjo Gabriel à Virgem Maria" class="w-full h-full object-cover object-center transform hover:scale-[1.01] transition-transform duration-700 ease-out" id="mystery-artwork" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhyawhXz9bryIajNGtDhKblC1A2GHuyiXbQhYM0FLN3mDfShdJTPSaqtffCTZI9e6HCWEjb-4Iia7LnIKBqLS1f2kf3e1QROr2zvhW9XHtHGiNpkggKUtYxXmYN12yXuAEkqy4fiTlff-iSUJ-AsgHdmXavQpXBkzadwCl63cM6-a8T9J7hwJdDGdRGgYZC3hxLKtbRzxu6cJgvmieaOQVkl4sUq0MmCkIUMVJLUvy" />
+                  <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-primary/20 pointer-events-none"></div>
+                  <!-- Top Left Sacred Seal Stamp -->
+                  <div class="absolute top-space-md left-space-md bg-surface-container-lowest/90 backdrop-blur px-space-md py-space-xs rounded-full flex items-center gap-space-xs text-primary shadow-sm">
+                    <span class="material-symbols-outlined text-[16px] text-secondary">star</span>
+                    <span class="font-label-caps text-label-caps tracking-widest uppercase" id="mystery-artwork-badge">Fra Angelico — c. 1438</span>
+                  </div>
+                  <!-- Bottom Overlay Caption within Image -->
+                  <div class="absolute bottom-space-lg left-space-lg right-space-lg text-on-primary">
+                    <span class="font-label-caps text-label-caps tracking-widest text-secondary-container uppercase block mb-space-xs">Contemplatio Mysterii</span>
+                    <h1 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg font-normal drop-shadow-md text-surface leading-tight" id="mystery-title">
+                      A Anunciação do Arcanjo Gabriel à Virgem Maria
+                    </h1>
+                    <p class="font-quote-sacred text-quote-sacred text-surface-container-low/95 italic max-w-xl mt-space-xs drop-shadow" id="mystery-quote">
+                      “Eis aqui a serva do Senhor; faça-se em mim segundo a vossa palavra.”
+                    </p>
+                    <div class="flex items-center gap-space-sm mt-space-sm text-surface-container-highest font-label-md text-label-md">
+                      <span id="mystery-reference">São Lucas 1, 38</span>
+                      <span class="opacity-60">•</span>
+                      <span id="mystery-virtue">Virtude da Humildade</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Sacred Frame Bottom Monogram -->
+              <div class="pt-space-sm pb-space-xs flex items-center justify-between text-on-surface-variant font-label-caps text-label-caps">
+                <span class="tracking-widest uppercase text-secondary">Sanctissimum Rosarium</span>
+                <div class="flex items-center gap-space-xs text-secondary">
+                  <span>✦</span>
+                  <span class="font-headline-sm text-headline-sm text-primary leading-none">AM</span>
+                  <span>✦</span>
+                </div>
+                <span class="tracking-widest uppercase text-secondary">Ecce Ancilla Domini</span>
+              </div>
+            </div>
+
+            <!-- Liturgical Theological Commentary Card -->
+            <article class="bg-surface-container-low p-space-lg rounded-xl shadow-sm">
+              <div class="flex items-center gap-space-xs mb-space-xs text-secondary">
+                <span class="material-symbols-outlined text-[18px]">auto_stories</span>
+                <span class="font-label-caps text-label-caps uppercase tracking-widest">Meditação Espiritual &amp; Fruto do Mistério</span>
+              </div>
+              <p class="font-quote-sacred text-quote-sacred text-primary leading-relaxed mb-space-sm" id="mystery-meditation">
+                “O Verbo se fez carne e habitou entre nós pelo ‘Fiat’ generoso da Santíssima Virgem. Ao contemplar a mensagem de Gabriel, peçamos a graça de um coração dócil e silencioso, pronto para acolher a vontade divina na simplicidade cotidiana.”
+              </p>
+              <div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-xs text-on-surface-variant">
+                <span class="font-body-sm text-body-sm italic" id="mystery-meditation-author">— Meditação de São João Paulo II sobre a Virgem Mãe</span>
+                <div class="flex items-center gap-space-xs">
+                  <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                  <span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider" id="mystery-fruit">Fruto: Humildade de Coração</span>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <!-- Right Column: Guided Prayer Panel & Rosary Bead Mechanism (Cols 8-12) -->
+          <section class="lg:col-span-5 flex flex-col gap-space-md">
+            <!-- Sacred Prayer Dashboard Card -->
+            <div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-md flex flex-col gap-space-lg">
+              <!-- Decade Header & Step Progress -->
+              <div class="flex items-start justify-between">
+                <div>
+                  <div class="flex items-center gap-space-xs text-secondary mb-space-xs">
+                    <span class="material-symbols-outlined text-[16px]">brightness_high</span>
+                    <span class="font-label-caps text-label-caps uppercase tracking-widest" id="decade-ordinal">Primeira Dezena</span>
+                  </div>
+                  <h2 class="font-headline-md text-headline-md text-primary font-normal leading-snug" id="decade-heading">
+                    I Mistério Gozoso
+                  </h2>
+                </div>
+                <!-- Precise Bead Counter Display -->
+                <div class="text-right flex flex-col items-end">
+                  <span class="font-label-caps text-label-caps uppercase tracking-wider text-on-surface-variant" id="counter-label">Ave-Maria</span>
+                  <div class="flex items-baseline gap-space-xs">
+                    <span class="font-display-hero text-headline-lg text-primary font-normal leading-none" id="bead-current-num">01</span>
+                    <span class="font-headline-md text-headline-md text-outline font-light" id="bead-total-num">/ 10</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Minimalist Classical Rosary Bead Sequence Strip -->
+              <div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-sm">
+                <div class="flex items-center justify-between">
+                  <span class="font-label-caps text-label-caps uppercase tracking-widest text-secondary">Rosarium Decem</span>
+                  <span class="font-body-sm text-body-sm text-on-surface-variant font-medium" id="bead-indicator-text">Conta 1 de 10 • Em oração</span>
+                </div>
+                <div class="relative py-space-sm flex items-center justify-between gap-1 sm:gap-2">
+                  <div class="absolute left-3 right-3 h-[2px] bg-secondary-fixed-dim -z-0"></div>
+                  <button class="bead-node relative z-10 w-7 h-7 rounded-full" onclick="selectBead(1)" type="button"><span>1</span></button>
+                  <button class="bead-node relative z-10 w-7 h-7 rounded-full" onclick="selectBead(2)" type="button"><span>2</span></button>
+                  <button class="bead-node relative z-10 w-7 h-7 rounded-full" onclick="selectBead(3)" type="button"><span>3</span></button>
+                  <button class="bead-node relative z-10 w-7 h-7 rounded-full" onclick="selectBead(4)" type="button"><span>4</span></button>
+                  <button class="bead-node relative z-10 w-7 h-7 rounded-full" onclick="selectBead(5)" type="button"><span>5</span></button>
+                  <button class="bead-node relative z-10 w-7 h-7 rounded-full" onclick="selectBead(6)" type="button"><span>6</span></button>
+                  <button class="bead-node relative z-10 w-7 h-7 rounded-full" onclick="selectBead(7)" type="button"><span>7</span></button>
+                  <button class="bead-node relative z-10 w-7 h-7 rounded-full" onclick="selectBead(8)" type="button"><span>8</span></button>
+                  <button class="bead-node relative z-10 w-7 h-7 rounded-full" onclick="selectBead(9)" type="button"><span>9</span></button>
+                  <button class="bead-node relative z-10 w-7 h-7 rounded-full" onclick="selectBead(10)" type="button"><span>10</span></button>
+                </div>
+                <div class="flex items-center justify-between text-[11px] font-label-caps text-on-surface-variant pt-space-xs">
+                  <span class="flex items-center gap-space-xs text-secondary">
+                    <span class="material-symbols-outlined text-[14px]">done_all</span>
+                    <span id="beads-completed-count">0 rezadas</span>
+                  </span>
+                  <span class="uppercase tracking-wider" id="next-step-hint">Próximo: Glória &amp; Jaculatória de Fátima</span>
+                </div>
+              </div>
+
+              <!-- Language Selector for Prayer (Portuguese / Latin) -->
+              <div class="flex items-center justify-between bg-surface-container-high p-1 rounded-lg">
+                <span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest pl-space-sm">Texto da Oração</span>
+                <div class="flex items-center gap-1">
+                  <button class="px-space-md py-space-xs rounded-DEFAULT bg-primary text-on-primary font-label-md text-label-md shadow-sm transition-colors" id="lang-pt-btn" onclick="toggleLanguage('pt')" type="button">
+                    Português
+                  </button>
+                  <button class="px-space-md py-space-xs rounded-DEFAULT text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors" id="lang-la-btn" onclick="toggleLanguage('la')" type="button">
+                    Latina (Vulgata)
+                  </button>
+                </div>
+              </div>
+
+              <!-- Full Current Prayer Text Box -->
+              <div class="bg-surface-container-low p-space-lg rounded-xl relative overflow-hidden">
+                <div class="absolute -top-6 -right-6 text-surface-container-highest select-none pointer-events-none">
+                  <span class="material-symbols-outlined text-[120px] opacity-40">favorite</span>
+                </div>
+                <!-- Portuguese Prayer -->
+                <div class="relative z-10 flex flex-col gap-space-sm" id="prayer-content-pt">
+                  <div class="flex items-center gap-space-xs text-secondary">
+                    <span class="font-label-caps text-label-caps uppercase tracking-wider" id="prayer-label-pt">Ave Maria • Oração Vocal</span>
+                  </div>
+                  <p class="font-quote-sacred text-quote-sacred text-primary leading-relaxed" id="prayer-part1-pt">
+                    “Ave Maria, cheia de graça, o Senhor é convosco, bendita sois vós entre as mulheres e bendito é o fruto do vosso ventre, Jesus.”
+                  </p>
+                  <div class="w-12 h-[1px] bg-secondary-fixed my-space-xs"></div>
+                  <p class="font-quote-sacred text-quote-sacred text-on-surface-variant leading-relaxed" id="prayer-part2-pt">
+                    “Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. <span class="font-headline-sm text-primary font-normal">Amém.</span>”
+                  </p>
+                </div>
+                <!-- Latin Prayer -->
+                <div class="relative z-10 hidden flex flex-col gap-space-sm" id="prayer-content-la">
+                  <div class="flex items-center gap-space-xs text-secondary">
+                    <span class="font-label-caps text-label-caps uppercase tracking-wider" id="prayer-label-la">Ave Maria • Oratio Latina</span>
+                  </div>
+                  <p class="font-quote-sacred text-quote-sacred text-primary leading-relaxed" id="prayer-part1-la">
+                    “Ave Maria, gratia plena, Dominus tecum. Benedicta tu in mulieribus, et benedictus fructus ventris tui, Iesus.”
+                  </p>
+                  <div class="w-12 h-[1px] bg-secondary-fixed my-space-xs"></div>
+                  <p class="font-quote-sacred text-quote-sacred text-on-surface-variant leading-relaxed" id="prayer-part2-la">
+                    “Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc et in hora mortis nostrae. <span class="font-headline-sm text-primary font-normal">Amen.</span>”
+                  </p>
+                </div>
+                <!-- Collapsible Prayer Expansion Button -->
+                <div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant">
+                  <button class="text-left font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center gap-space-xs" onclick="toggleExpandGuide()" type="button">
+                    <span class="material-symbols-outlined text-[16px]" id="guide-expand-icon">unfold_more</span>
+                    <span id="guide-expand-label">Ver Jaculatória e Glória ao fim da dezena</span>
+                  </button>
+                  <span class="font-label-caps text-label-caps uppercase text-outline">Pausa de meditação</span>
+                </div>
+                <!-- Collapsible End-of-Decade Drawer -->
+                <div class="hidden mt-space-md pt-space-md bg-surface-container-highest/60 p-space-md rounded-lg flex flex-col gap-space-sm text-on-surface-variant" id="decade-extra-prayers">
+                  <div class="flex flex-col">
+                    <span class="font-label-caps text-label-caps text-primary uppercase">Glória ao Pai</span>
+                    <p class="font-body-sm text-body-sm italic">Glória ao Pai e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.</p>
+                  </div>
+                  <div class="flex flex-col mt-space-xs">
+                    <span class="font-label-caps text-label-caps text-primary uppercase">Oração de Fátima (Jaculatória)</span>
+                    <p class="font-body-sm text-body-sm italic">Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno, levai as almas todas para o Céu e socorrei principalmente as que mais precisarem.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Discrete, Reverent Action Button Row -->
+              <div class="flex items-center justify-between pt-space-xs">
+                <button class="px-space-md py-space-sm rounded-DEFAULT bg-surface-container text-on-surface-variant hover:text-primary font-label-md text-label-md flex items-center gap-space-xs transition-colors disabled:opacity-40 disabled:pointer-events-none" id="btn-prev-bead" onclick="prevBead()" type="button">
+                  <span class="material-symbols-outlined text-[16px]">west</span>
+                  <span>Anterior</span>
+                </button>
+                <button class="px-space-lg py-space-sm rounded-DEFAULT bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md flex items-center gap-space-xs shadow-sm transition-colors group" onclick="advanceBead()" type="button">
+                  <span id="btn-next-label">Avançar conta</span>
+                  <span class="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform">east</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Contemplative Audio Guidance Bar -->
+            <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex items-center justify-between gap-space-md">
+              <div class="flex items-center gap-space-sm">
+                <button aria-label="Ativar ou silenciar som contemplativo" class="w-10 h-10 rounded-full bg-surface-container text-outline flex items-center justify-center hover:bg-surface-container-high transition-colors" id="audio-play-btn" onclick="toggleAudio()" type="button">
+                  <span class="material-symbols-outlined text-[20px]">volume_off</span>
+                </button>
+                <div class="flex flex-col">
+                  <span class="font-label-md text-label-md text-primary font-medium">Tom Contemplativo • Silêncio Orante</span>
+                  <span class="font-body-sm text-body-sm text-on-surface-variant">Acorde harmônico suave para recolhimento</span>
+                </div>
+              </div>
+              <div class="hidden sm:flex items-center gap-space-xs text-secondary font-label-caps text-label-caps uppercase">
+                <span class="w-1.5 h-1.5 rounded-full bg-secondary" id="audio-ping-dot"></span>
+                <span>Áudio Litúrgico</span>
+              </div>
+            </div>
+
+            <!-- Spiritual Guidance Quote on the Mystery -->
+            <div class="bg-surface-container-low p-space-md rounded-xl flex items-start gap-space-md">
+              <span class="material-symbols-outlined text-secondary text-[24px] mt-0.5">spa</span>
+              <div class="flex flex-col">
+                <span class="font-label-caps text-label-caps uppercase tracking-wider text-secondary">Fruto Espiritual da Dezena</span>
+                <p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs leading-relaxed" id="mystery-guidance">
+                  Consagre cada Ave-Maria pelo abandono confiante à Providência. Reze em silêncio interior, fixando seu olhar nos gestos luminosos de Maria Santíssima e São Gabriel.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Persistent Liturgical Navigation Bottom Bar -->
+      <section class="w-full bg-surface-container-lowest shadow-sm mt-space-xl py-space-md">
+        <div class="max-w-7xl mx-auto px-margin flex flex-wrap items-center justify-between gap-space-md">
+          <div class="flex flex-wrap items-center gap-space-md">
+            <a class="px-space-md py-space-sm rounded-DEFAULT bg-surface-container-low text-primary hover:bg-surface-container font-label-md text-label-md flex items-center gap-space-xs transition-colors" href="terco-mariano.html#guia-liturgico">
+              <span class="material-symbols-outlined text-[18px]">menu_book</span>
+              <span>Guia do Terço Completo</span>
+            </a>
+            <a class="px-space-md py-space-sm rounded-DEFAULT bg-surface-container-low text-primary hover:bg-surface-container font-label-md text-label-md flex items-center gap-space-xs transition-colors" href="terco-mariano.html">
+              <span class="material-symbols-outlined text-[18px]">photo_library</span>
+              <span>Galeria dos 20 Mistérios</span>
+            </a>
+          </div>
+          <div class="flex items-center gap-space-sm text-on-surface-variant font-label-md text-label-md">
+            <span class="material-symbols-outlined text-secondary text-[18px]">notifications_paused</span>
+            <span>Notificações suspensas durante o momento de oração</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="w-full bg-surface-container-low">
+    <div class="h-[1px] w-full bg-gradient-to-r from-transparent via-secondary/30 to-transparent"></div>
+    <div class="max-w-7xl mx-auto px-margin py-space-xl flex flex-col items-center text-center">
+      <div class="flex items-center gap-space-xs text-secondary mb-space-sm">
+        <span class="material-symbols-outlined text-[20px]">church</span>
+      </div>
+      <span class="font-headline-md text-headline-md text-primary tracking-wide mb-space-xs">ORANTIBUS</span>
+      <p class="font-quote-sacred text-quote-sacred text-on-surface-variant max-w-2xl italic mb-space-lg">
+        “Orai sem cessar. Em tudo dai graças, porque esta é a vontade de Deus em Cristo Jesus para convosco.” — 1 Ts 5:17-18
+      </p>
+      <div class="flex flex-wrap justify-center gap-space-lg mb-space-lg">
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html">Início</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="terco-mariano.html">Santo Terço Mariano</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="terco-misericordia.html">Terço da Divina Misericórdia</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html#galeria-santos">Galeria de Santos</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html#liturgia-diaria">Leituras Bíblicas</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="sobre.html">Sobre o Portal</a>
+      </div>
+      <div class="w-16 h-[1px] bg-secondary/30 mb-space-md"></div>
+      <p class="font-body-sm text-body-sm text-outline">© 2026 ORANTIBUS. Dignitas, Contemplatio &amp; Fides. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="../js/shared.js"></script>
+  <script src="../js/rosario-data.js"></script>
+  <script src="../js/rosario-engine.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      window.OrantibusRosaryEngine.init({ mode: "completo" });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Sobre o Portal | ORANTIBUS</title>
+  <meta name="description" content="Conheça a proposta e a missão do ORANTIBUS: uma plataforma católica digital voltada à oração, contemplação e espiritualidade." />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+  <link href="../css/style.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../js/tailwind-config.js"></script>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased">
+  <!-- HEADER -->
+  <header class="fixed top-0 w-full z-50 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.03)]">
+    <div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter">
+      <a class="flex items-center gap-space-sm group" href="../index.html">
+        <img alt="Emblema ORANTIBUS" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCk9GvYnpZsN9UMdzuqJsVW8JoCGbM5QDhu9y3WYAdg8OpF7mBaJxqky69xNB657Q-Jcs-XMhI-QOhZtzREZVmXxI5_9G9wjkdlZdXNN__z51TF7X9kqJ83nh3wSEqp280IT5gG6JYHOyliwRzDnS7uscSpbBL7KZzoroyyhoZCnQXZOJBSuzWvZMF5zoKckT1ZdemGwlBTBZj1sYizmkVgFJukfF-Akbnbi1q-XT65dw" />
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-primary tracking-wide leading-none">ORANTIBUS</span>
+          <span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase mt-space-xs">Portal Litúrgico</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-space-lg">
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html">Início</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="terco-mariano.html">Terço Mariano</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="terco-misericordia.html">Divina Misericórdia</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html#galeria-santos">Santos</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html#liturgia-diaria">Liturgia &amp; Leituras</a>
+        <a aria-current="page" class="transition-colors text-primary font-semibold" href="sobre.html">Sobre</a>
+      </nav>
+
+      <div class="flex items-center gap-space-md">
+        <a class="hidden sm:flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container-low hover:bg-surface-container rounded-DEFAULT text-secondary transition-colors" href="terco-mariano.html">
+          <span class="material-symbols-outlined text-[16px]">church</span>
+          <span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Orações do Dia</span>
+        </a>
+        <button aria-label="Abrir menu de navegação" aria-expanded="false" class="lg:hidden w-9 h-9 rounded-DEFAULT bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container transition-colors" id="mobile-menu-toggle" type="button">
+          <span class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+        <div class="hidden lg:flex w-8 h-8 rounded-full bg-primary items-center justify-center">
+          <span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
+        </div>
+      </div>
+    </div>
+    <div class="hidden lg:hidden bg-surface-container-lowest border-t border-surface-container px-margin py-space-md" id="mobile-menu-panel">
+      <nav class="flex flex-col gap-space-sm">
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="../index.html">Início</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="terco-mariano.html">Terço Mariano</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="terco-misericordia.html">Divina Misericórdia</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="../index.html#galeria-santos">Santos</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="../index.html#liturgia-diaria">Liturgia &amp; Leituras</a>
+        <a aria-current="page" class="font-label-md text-label-md text-primary font-semibold py-1" href="sobre.html">Sobre</a>
+      </nav>
+    </div>
+    <div class="h-[1.5px] w-full bg-gradient-to-r from-transparent via-secondary/40 to-transparent"></div>
+  </header>
+
+  <main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]">
+    <!-- Hero Institucional -->
+    <section class="relative w-full py-space-xl bg-gradient-to-b from-surface-container-lowest via-surface-container-low to-surface overflow-hidden">
+      <div class="max-w-4xl mx-auto px-margin text-center animate-fade-sacred">
+        <div class="inline-flex items-center gap-space-xs px-space-md py-1 bg-surface-container rounded-DEFAULT mb-space-md text-secondary">
+          <span class="material-symbols-outlined text-[16px]">church</span>
+          <span class="font-label-caps text-label-caps uppercase tracking-widest">Sobre o Portal</span>
+        </div>
+        <h1 class="font-display-hero text-display-hero-mobile sm:text-display-hero text-primary tracking-tight mb-space-md">
+          ORANTIBUS
+        </h1>
+        <p class="font-quote-sacred text-quote-sacred text-on-surface-variant italic max-w-2xl mx-auto">
+          Uma plataforma católica digital voltada à oração, à contemplação e ao acesso organizado às devoções da tradição cristã.
+        </p>
+      </div>
+    </section>
+
+    <!-- Conteúdo Institucional (RF-11) -->
+    <section class="max-w-4xl mx-auto px-margin py-space-xl space-y-space-lg">
+      <article class="bg-surface-container-lowest rounded-xl p-space-lg md:p-10 shadow-sm space-y-space-md">
+        <span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block">Nossa Proposta</span>
+        <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-primary">A Oração no Centro da Experiência</h2>
+        <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          O <strong>ORANTIBUS</strong> nasceu com o propósito de oferecer um ambiente digital sereno, acolhedor e livre de distrações para quem deseja rezar o <strong>Santo Terço Mariano</strong>, o <strong>Terço da Divina Misericórdia</strong>, conhecer o testemunho dos santos e meditar diariamente a Palavra de Deus.
+        </p>
+        <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          A interface foi concebida para atender tanto fiéis que já possuem o hábito diário da oração quanto pessoas que estão aprendendo a rezar o terço e precisam acompanhar com clareza a sequência das etapas, os mistérios do dia e os textos completos das preces.
+        </p>
+      </article>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+        <div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-2">
+          <span class="material-symbols-outlined text-secondary text-[24px]">auto_awesome</span>
+          <h3 class="font-headline-sm text-headline-sm text-primary">Espiritualidade</h3>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">
+            Favorecer o recolhimento interior, dando protagonismo à arte sacra e à meditação dos mistérios de Cristo.
+          </p>
+        </div>
+        <div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-2">
+          <span class="material-symbols-outlined text-secondary text-[24px]">menu_book</span>
+          <h3 class="font-headline-sm text-headline-sm text-primary">Fidelidade</h3>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">
+            Organizar as orações vocais, passagens bíblicas e reflexões com clareza e respeito à tradição da Igreja.
+          </p>
+        </div>
+        <div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-2">
+          <span class="material-symbols-outlined text-secondary text-[24px]">accessibility_new</span>
+          <h3 class="font-headline-sm text-headline-sm text-primary">Acessibilidade</h3>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">
+            Tornar as devoções acessíveis em computadores, tablets e celulares, com leitura confortável e navegação intuitiva.
+          </p>
+        </div>
+      </div>
+
+      <article class="bg-surface-container-low rounded-xl p-space-lg border border-outline-variant/40">
+        <span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-1">Nota de Transparência</span>
+        <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          O ORANTIBUS é uma iniciativa digital independente de apoio à devoção pessoal e comunitária, não possuindo vínculo administrativo nem representando oficialmente o Vaticano, dioceses ou paróquias.
+        </p>
+      </article>
+
+      <div class="flex flex-wrap justify-center gap-space-md pt-space-md">
+        <a class="inline-flex items-center gap-2 px-space-lg py-space-md bg-primary text-on-primary hover:bg-primary-container rounded-DEFAULT font-label-md text-label-md shadow-sm transition-colors" href="terco-mariano.html">
+          <span class="material-symbols-outlined text-[18px]">church</span>
+          <span>Rezar o Santo Terço Mariano</span>
+        </a>
+        <a class="inline-flex items-center gap-2 px-space-lg py-space-md bg-surface-container text-primary hover:bg-surface-container-high rounded-DEFAULT font-label-md text-label-md transition-colors" href="terco-misericordia.html">
+          <span class="material-symbols-outlined text-[18px]">favorite</span>
+          <span>Terço da Divina Misericórdia</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="w-full bg-surface-container-low">
+    <div class="h-[1px] w-full bg-gradient-to-r from-transparent via-secondary/30 to-transparent"></div>
+    <div class="max-w-7xl mx-auto px-margin py-space-xl flex flex-col items-center text-center">
+      <div class="flex items-center gap-space-xs text-secondary mb-space-sm">
+        <span class="material-symbols-outlined text-[20px]">church</span>
+      </div>
+      <span class="font-headline-md text-headline-md text-primary tracking-wide mb-space-xs">ORANTIBUS</span>
+      <p class="font-quote-sacred text-quote-sacred text-on-surface-variant max-w-2xl italic mb-space-lg">
+        “Orai sem cessar. Em tudo dai graças, porque esta é a vontade de Deus em Cristo Jesus para convosco.” — 1 Ts 5:17-18
+      </p>
+      <div class="flex flex-wrap justify-center gap-space-lg mb-space-lg">
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html">Início</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="terco-mariano.html">Santo Terço Mariano</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="terco-misericordia.html">Terço da Divina Misericórdia</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html#galeria-santos">Galeria de Santos</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html#liturgia-diaria">Leituras Bíblicas</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="sobre.html">Sobre o Portal</a>
+      </div>
+      <div class="w-16 h-[1px] bg-secondary/30 mb-space-md"></div>
+      <p class="font-body-sm text-body-sm text-outline">© 2026 ORANTIBUS. Dignitas, Contemplatio &amp; Fides. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="../js/shared.js"></script>
+</body>
+</html>
