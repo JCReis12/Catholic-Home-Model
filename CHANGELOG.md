@@ -4,6 +4,18 @@ Todas as alterações realizadas durante a transformação do projeto inicial (*
 
 ---
 
+## [1.0.1] — 2026-11-30
+
+### Refinamento da Identidade Visual no Cabeçalho
+- **`img/escudo-orantibus.svg`** *(adicionado)*:
+  - Criado escudo vetorial limpo (azul eclesiástico `#00254B` com filete e cruz latina dourada `#C6A45B`), removendo o texto redundante que vinha embutido na imagem anterior do cabeçalho.
+- **`css/style.css`** *(atualizado)*:
+  - Adicionadas as classes `.brand-wordmark` (fonte clássica `Cinzel` com espaçamento `0.14em`) e `.brand-subtitle` para o título **ORANTIBUS** e subtítulo **PORTAL LITÚRGICO**.
+- **`index.html` e `pages/*.html`** *(atualizados)*:
+  - Carregada a família tipográfica `Cinzel` via Google Fonts em todas as 6 páginas e substituída a imagem antiga do cabeçalho pelo escudo vetorial `escudo-orantibus.svg` acompanhado da tipografia sofisticada à direita.
+
+---
+
 ## [1.0.0] — 2026-11-29
 
 ### 1. Arquitetura Base e Design System Compartilhado
