@@ -1,0 +1,77 @@
+# Changelog — ORANTIBUS
+
+Todas as alterações realizadas durante a transformação do projeto inicial (*Catholic Home*) para a plataforma completa **ORANTIBUS — Sacred Editorial**, baseada nos modelos de páginas de `stitch_orantibus_plataforma_cat_lica_de_ora_o/` e nos requisitos de `docs/orantibus_requisitos.md`.
+
+---
+
+## [1.0.0] — 2026-11-29
+
+### 1. Arquitetura Base e Design System Compartilhado
+- **`css/style.css`** *(substituído)*:
+  - Removidos os estilos antigos de protótipo (`Bona Nova SC`, `Chakra Petch`, fundo cinza/azul/roxo).
+  - Implementados estilos globais do sistema **Orantibus Sacred Editorial**: reset base, `scroll-behavior: smooth`, ocultação discreta de scrollbar, animação suave `.animate-fade-sacred` (RF-15) e componente `.orantibus-toast` para feedback discreto de ações.
+- **`js/tailwind-config.js`** *(adicionado)*:
+  - Centralizada a configuração completa do Tailwind CSS fiel ao `DESIGN.md` e aos modelos Stitch: paleta completa (`primary: #00254b`, `primary-container: #173b66`, `secondary: #765a18`, `secondary-container: #fed88a`, superfícies `surface` e variantes), tipografia (`EB Garamond` e `DM Sans`), escalas tipográficas (`display-hero`, `headline-lg`, `headline-md`, `headline-sm`, `quote-sacred`, `body-lg/md/sm`, `label-caps/md`), espaçamentos (`gutter`, `margin`, `space-xs` a `space-xl`) e raios de borda.
+- **`js/shared.js`** *(adicionado)*:
+  - Criado módulo `OrantibusShared` contendo:
+    - Regra semanal centralizada de recomendação dos Mistérios do Santo Terço (`getTodayMysteryRecommendation`) — Segundas/Sábados: Gozosos; Terças/Sextas: Dolorosos; Quartas/Domingos: Gloriosos; Quintas: Luminosos.
+    - Cálculo dinâmico da Hora Canônica atual (`getCanonicalHour`).
+    - Sistema de menu mobile responsivo (`initMobileMenu`) presente em todas as páginas.
+    - Sistema de notificações discretas em tela (`showToast`).
+
+### 2. Base de Dados Litúrgicos e Motor do Santo Terço
+- **`js/rosario-data.js`** *(adicionado)*:
+  - Estruturado o catálogo completo de dados separados da interface (§7.4 dos requisitos):
+    - Orações vocais completas em **Português** e **Latim (Vulgata)**: Sinal da Santa Cruz, Credo Apostólico, Pai Nosso, Ave Maria, Glória ao Pai + Jaculatória de Fátima e Salve Rainha.
+    - Todos os **4 grupos de mistérios** (Gozosos, Luminosos, Dolorosos e Gloriosos) totalizando **20 mistérios individuais** com título, subtítulo, citação bíblica, referência, fruto espiritual, meditação, orientação da dezena e obra sacra.
+- **`js/rosario-engine.js`** *(adicionado)*:
+  - Criado motor compartilhado `OrantibusRosaryEngine` que controla a progressão litúrgica completa do Santo Terço (Sinal da Cruz → Credo → Pai Nosso e 3 Ave Marias iniciais → 5 Dezenas com Pai Nosso, 10 contas de Ave Maria interativas e Glória/Jaculatória → Salve Rainha).
+  - Suporte a parâmetros de URL (`?grupo=gozosos|luminosos|dolorosos|gloriosos` e `?misterio=1..5`).
+  - Sincronização em tempo real do rastreador horizontal de etapas (clicável), contador `01 / 10`, contas visuais, alternância Português/Latim, gaveta recolhível de Glória & Jaculatória, alternância entre modo completo e modo contemplativo, e áudio contemplativo sintetizado via Web Audio API.
+
+### 3. Página Inicial (Home)
+- **`index.html`** *(adicionado na raiz)*:
+  - Implementação 100% fiel ao modelo `stitch_orantibus_plataforma_cat_lica_de_ora_o/orantibus_p_gina_inicial_cat_lica/code.html`:
+    - Cabeçalho fixo institucional com emblema ORANTIBUS, navegação principal e menu mobile.
+    - **Hero Editorial Nobre** com pintura mariana renascentista, citação de São Lucas 1, 38, botões de ação e metadados litúrgicos com Hora Canônica dinâmica.
+    - **Seção Orações Principais** estritamente vertical (RF-04): card de destaque do *Santo Terço Mariano* (com indicação dinâmica do mistério do dia) acima do card do *Terço da Divina Misericórdia*.
+    - **Galeria de Santos & Doutores** em grade 3 colunas com 6 santos (São Francisco de Assis, Santa Teresa de Ávila, São João Paulo II, Santa Teresinha, Santo Tomás de Aquino e Santa Faustina Kowalska) e modal acessível (mouse, teclado `Enter`/`Space` e fechamento por `Esc`/clique externo) exibindo biografia e oração tradicional.
+    - **Seção Liturgia Diária / Versículo do Dia** com Bíblia aberta, citação de São Mateus 11, 28, modal funcional de *Leituras Completas da Missa* e botão *Compartilhar* (Web Share API / cópia para área de transferência com toast).
+    - Rodapé institucional completo com links funcionais.
+- **`pages/index.html`** *(removido)*:
+  - Removido o antigo `pages/index.html` duplicado, mantendo apenas `index.html` na raiz como ponto de entrada único da aplicação.
+
+### 4. Páginas do Santo Terço Mariano
+- **`pages/terco-mariano.html`** *(adicionado)*:
+  - Implementação 100% fiel ao modelo `santo_ter_o_mariano_sele_o_dos_mist_rios/code.html`:
+    - Cabeçalho litúrgico *Sanctissimum Rosarium*.
+    - Banner **Indicação Canônica do Dia** dinâmico conforme o dia da semana atual, com botão *Iniciar Mistério do Dia* apontando diretamente para o grupo recomendado.
+    - Grade 2×2 dos 4 ciclos (Gozosos, Luminosos, Dolorosos e Gloriosos), destacando visualmente o ciclo do dia sem impedir a seleção manual de qualquer grupo.
+    - **Guia Litúrgico do Santo Terço** (6 passos do método de São Domingos) e nota sobre o *Enchiridion Indulgentiarum*.
+    - Citação de São João Paulo II (*Rosarium Virginis Mariae*) e rodapé corrigido com ícone `church`.
+- **`pages/terco-mariano-oracao.html`** *(adicionado)*:
+  - Implementação 100% fiel ao modelo `santo_ter_o_mariano_contempla_o_e_ora_o/code.html`:
+    - Barra litúrgica de contexto e rastreador horizontal clicável de todas as etapas do Terço.
+    - Layout 12 colunas (7 colunas de moldura sacra com monograma *AM* e comentário teológico + 5 colunas do painel interativo de contas, seletor Português/Latim, gaveta de Glória & Jaculatória, barra de áudio contemplativo e fruto espiritual).
+    - Integração completa com `rosario-data.js` e `rosario-engine.js`, além de botão no cabeçalho para alternar para o *Modo Contemplativo*.
+- **`pages/terco-mariano-contemplativo.html`** *(adicionado)*:
+  - Implementação 100% fiel ao modelo `santo_ter_o_mariano_ora_o_contemplativa/code.html`:
+    - Experiência imersiva 68% obra sacra / 32% painel de oração sereno, ribbon compacto de sequência clicável e total integração com `rosario-data.js` e `rosario-engine.js`.
+
+### 5. Terço da Divina Misericórdia e Página Sobre
+- **`pages/terco-misericordia.html`** *(adicionado)*:
+  - Implementação 100% fiel ao modelo `ter_o_da_divina_miseric_rdia/code.html`:
+    - Cabeçalho *Hora da Grande Misericórdia • 15h00* com citação do Diário de Santa Faustina (PJ 1541).
+    - Coluna esquerda com imagem tradicional de Jesus Misericordioso, explicação dos raios e card da Hora da Misericórdia (15:00).
+    - Coluna direita com sequência real completa (4 orações iniciais → 5 dezenas com *Eterno Pai* + 10x *Pela Sua dolorosa Paixão* → 3x *Deus Santo, Deus Forte* → *Ó Sangue e Água* → *Ato de Consagração*).
+    - Barra de progresso visual atualizada dinamicamente em todas as etapas (preliminares, 5 dezenas e conclusão), subcontador de 10 contas, modo de meditação silenciosa (*Ocultar/Exibir Texto*), sino devocional sintetizado via Web Audio API, botão de reinício e acordeão com guia da estrutura devocional.
+    - Seção *As Promessas de Nosso Senhor* (Diário 811, 687 e 300).
+- **`pages/sobre.html`** *(adicionado)*:
+  - Página institucional seguindo o sistema **Orantibus Sacred Editorial** e o requisito RF-11, apresentando a proposta da plataforma, seus pilares e nota de transparência institucional.
+
+### 6. Ajustes e Correções sobre os Modelos Brutos do Stitch
+- Substituídos todos os links estáticos `href="#"` por rotas reais entre todas as páginas e âncoras do portal.
+- Corrigido o ícone do rodapé que aparecia como `replace_video` em três modelos brutos para `church`, padronizando todas as páginas.
+- Adicionado suporte completo a navegação mobile (`#mobile-menu-toggle` e `#mobile-menu-panel`) em todas as páginas.
+- Corrigida a atualização visual dos marcadores preliminares e conclusivos (`.track-bead`) na barra de progresso do Terço da Divina Misericórdia.
+- Atualizado o ano do rodapé para `2026`.

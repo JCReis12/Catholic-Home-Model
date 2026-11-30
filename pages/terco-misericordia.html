@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Terço da Divina Misericórdia | ORANTIBUS</title>
+  <meta name="description" content="Reze o Terço da Divina Misericórdia revelado a Santa Faustina Kowalska com acompanhamento interativo de contas, modo silencioso e sino devocional." />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+  <link href="../css/style.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="../js/tailwind-config.js"></script>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased">
+  <!-- HEADER -->
+  <header class="fixed top-0 w-full z-50 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.03)]">
+    <div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter">
+      <a class="flex items-center gap-space-sm group" href="../index.html">
+        <img alt="Emblema ORANTIBUS" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCk9GvYnpZsN9UMdzuqJsVW8JoCGbM5QDhu9y3WYAdg8OpF7mBaJxqky69xNB657Q-Jcs-XMhI-QOhZtzREZVmXxI5_9G9wjkdlZdXNN__z51TF7X9kqJ83nh3wSEqp280IT5gG6JYHOyliwRzDnS7uscSpbBL7KZzoroyyhoZCnQXZOJBSuzWvZMF5zoKckT1ZdemGwlBTBZj1sYizmkVgFJukfF-Akbnbi1q-XT65dw" />
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-primary tracking-wide leading-none">ORANTIBUS</span>
+          <span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase mt-space-xs">Portal Litúrgico</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold">
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html">Início</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="terco-mariano.html">Terço Mariano</a>
+        <a aria-current="page" class="transition-colors text-primary font-semibold" href="terco-misericordia.html">Divina Misericórdia</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html#galeria-santos">Santos</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html#liturgia-diaria">Liturgia &amp; Leituras</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="sobre.html">Sobre</a>
+      </nav>
+
+      <div class="flex items-center gap-space-md">
+        <a class="hidden sm:flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container-low hover:bg-surface-container rounded-DEFAULT text-secondary transition-colors" href="terco-mariano.html">
+          <span class="material-symbols-outlined text-[16px]">church</span>
+          <span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Orações do Dia</span>
+        </a>
+        <button aria-label="Abrir menu de navegação" aria-expanded="false" class="lg:hidden w-9 h-9 rounded-DEFAULT bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container transition-colors" id="mobile-menu-toggle" type="button">
+          <span class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+        <div class="hidden lg:flex w-8 h-8 rounded-full bg-primary items-center justify-center">
+          <span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
+        </div>
+      </div>
+    </div>
+    <div class="hidden lg:hidden bg-surface-container-lowest border-t border-surface-container px-margin py-space-md" id="mobile-menu-panel">
+      <nav class="flex flex-col gap-space-sm">
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="../index.html">Início</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="terco-mariano.html">Terço Mariano</a>
+        <a aria-current="page" class="font-label-md text-label-md text-primary font-semibold py-1" href="terco-misericordia.html">Divina Misericórdia</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="../index.html#galeria-santos">Santos</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="../index.html#liturgia-diaria">Liturgia &amp; Leituras</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary py-1" href="sobre.html">Sobre</a>
+      </nav>
+    </div>
+    <div class="h-[1.5px] w-full bg-gradient-to-r from-transparent via-secondary/40 to-transparent"></div>
+  </header>
+
+  <main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]">
+    <div class="flex flex-col w-full">
+      <!-- Sacred Sanctuary Ambient Header -->
+      <section class="relative w-full bg-gradient-to-b from-surface-container-lowest via-surface-container-low to-surface px-margin pt-space-xl pb-space-lg overflow-hidden">
+        <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[800px] h-[340px] bg-gradient-to-b from-secondary-container/20 to-transparent blur-3xl pointer-events-none rounded-full"></div>
+        <div class="max-w-7xl mx-auto flex flex-col items-center text-center relative z-10 animate-fade-sacred">
+          <div class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-container shadow-sm mb-space-md">
+            <span class="material-symbols-outlined text-secondary text-[16px]">schedule</span>
+            <span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">Hora da Grande Misericórdia • 15h00</span>
+          </div>
+          <h1 class="font-display-hero text-display-hero-mobile sm:text-display-hero text-primary tracking-tight mb-space-sm">
+            Terço da Divina Misericórdia
+          </h1>
+          <p class="font-quote-sacred text-quote-sacred text-on-surface-variant max-w-3xl mb-space-lg italic">
+            “Pela recitação deste Terço agrada-Me dar tudo o que Me pedem. Quando os pecadores empedernidos o rezarem, encherei as suas almas de paz, e a hora da sua morte será feliz.”
+          </p>
+          <div class="flex items-center gap-space-sm text-outline mb-space-md">
+            <span class="h-[1px] w-12 bg-secondary-fixed-dim"></span>
+            <span class="font-label-caps text-label-caps uppercase tracking-widest text-secondary font-semibold">Diário de Santa Faustina Kowalska • PJ 1541</span>
+            <span class="h-[1px] w-12 bg-secondary-fixed-dim"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Contemplative Interface Grid -->
+      <section class="w-full px-margin pb-space-xl">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+          <!-- Left Column: Traditional Iconography & Spiritual Context -->
+          <div class="lg:col-span-5 flex flex-col gap-space-lg">
+            <!-- Sacred Icon Card -->
+            <div class="bg-surface-container-lowest rounded-xl shadow-md p-space-md flex flex-col relative overflow-hidden group">
+              <div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-primary-container shadow-inner">
+                <img alt="Imagem tradicional de Jesus Misericordioso — Jesus, eu confio em Vós" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCX3K7krdQI9nozvNxB69RlnTnOVaHUATkOrYoJh0u8LDkS0EA94UHewOhd8pV7Tgq19AYauDy3enIau0Ql7H1pKGRgrbrmNujPhfm9iy9xMhKKll4T6wuTwyphW3eVqjMe1-Lh4j3jvjrQwU7R9adudx7v_xkcPWrds8Mf28d6Gq8i1hNPWHuFc6W5esMrtY0hVR07ckM2PCpyFJiBifsw0XtdmfeC9v2NO_ddI4Ee" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent pointer-events-none"></div>
+                <div class="absolute bottom-space-md inset-x-space-md text-center">
+                  <span class="font-headline-sm text-headline-sm text-secondary-fixed tracking-wide drop-shadow-md block">
+                    “Jesus, eu confio em Vós”
+                  </span>
+                  <span class="font-label-caps text-label-caps text-surface-container-low tracking-widest uppercase opacity-90 mt-1 block">
+                    Misericordia Domini In Aeternum Cantabo
+                  </span>
+                </div>
+              </div>
+              <!-- Micro Theological Insights -->
+              <div class="pt-space-md px-space-xs flex flex-col gap-space-sm">
+                <div class="flex items-center justify-between text-on-surface-variant font-label-md text-label-md">
+                  <span class="flex items-center gap-1.5 text-secondary">
+                    <span class="material-symbols-outlined text-[18px]">verified</span>
+                    Vilnius, 1934
+                  </span>
+                  <span class="text-outline">Promessa da Alma Salva</span>
+                </div>
+                <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                  O raio pálido significa a Água que justifica as almas; o raio vermelho significa o Sangue que é a vida das almas. Ambos jorraram das entranhas da Minha Misericórdia quando o Meu Coração foi aberto pela lança na Cruz.
+                </p>
+              </div>
+            </div>
+
+            <!-- Liturgical Time Tracker Card -->
+            <div class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between shadow-sm">
+              <div class="flex items-center gap-space-md">
+                <div class="w-12 h-12 rounded-lg bg-surface-container-lowest flex items-center justify-center text-secondary shadow-sm">
+                  <span class="material-symbols-outlined text-[24px]">bedtime</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">Tríduo da Agonia</span>
+                  <span class="font-headline-sm text-headline-sm text-primary">A Hora do Calvário</span>
+                  <span class="font-body-sm text-body-sm text-on-surface-variant">Às 15h, mergulhe em Minha Paixão.</span>
+                </div>
+              </div>
+              <div class="text-right">
+                <span class="font-headline-md text-headline-md text-primary font-serif">15:00</span>
+                <span class="font-label-caps text-label-caps text-outline block">Misericórdia</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Sacred Chaplet Experience -->
+          <div class="lg:col-span-7 flex flex-col gap-space-md">
+            <!-- Interactive Progress Header Panel -->
+            <div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-md flex flex-col gap-space-md">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-space-sm">
+                  <span class="w-3 h-3 rounded-full bg-secondary-container"></span>
+                  <span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest font-semibold" id="liturgical-phase-label">
+                    Orações Iniciais
+                  </span>
+                </div>
+                <div class="flex items-center gap-space-xs">
+                  <span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Conta</span>
+                  <div class="px-space-sm py-1 bg-surface-container rounded-lg font-headline-sm text-headline-sm text-primary font-serif">
+                    <span id="bead-current-count">01</span><span class="text-outline text-body-sm font-sans mx-1">/</span><span class="text-outline text-headline-sm" id="bead-total-count">04</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Visual Chaplet Rosary Arc -->
+              <div class="w-full py-space-sm">
+                <div class="flex items-center justify-between gap-1 w-full" id="rosary-visual-track">
+                  <div class="h-2 flex-1 rounded-full bg-primary transition-all duration-300 track-bead" data-step="0"></div>
+                  <div class="h-2 flex-1 rounded-full bg-surface-container-high transition-all duration-300 track-bead" data-step="1"></div>
+                  <div class="h-2 flex-1 rounded-full bg-surface-container-high transition-all duration-300 track-bead" data-step="2"></div>
+                  <div class="h-2 flex-1 rounded-full bg-surface-container-high transition-all duration-300 track-bead" data-step="3"></div>
+                  <div class="h-3.5 w-1.5 rounded-full bg-surface-container-highest transition-all duration-300 track-decade" data-decade="1"></div>
+                  <div class="h-3.5 w-1.5 rounded-full bg-surface-container-highest transition-all duration-300 track-decade" data-decade="2"></div>
+                  <div class="h-3.5 w-1.5 rounded-full bg-surface-container-highest transition-all duration-300 track-decade" data-decade="3"></div>
+                  <div class="h-3.5 w-1.5 rounded-full bg-surface-container-highest transition-all duration-300 track-decade" data-decade="4"></div>
+                  <div class="h-3.5 w-1.5 rounded-full bg-surface-container-highest transition-all duration-300 track-decade" data-decade="5"></div>
+                  <div class="h-2 flex-1 rounded-full bg-surface-container-high transition-all duration-300 track-bead" data-step="concluding"></div>
+                </div>
+                <div class="flex justify-between items-center text-outline font-label-caps text-label-caps uppercase tracking-wider mt-2">
+                  <span>Início</span>
+                  <span>1ª Dezena</span>
+                  <span>3ª Dezena</span>
+                  <span>5ª Dezena</span>
+                  <span>Triságio</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Prayer Sanctuary Active Stage Card -->
+            <div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-md flex flex-col min-h-[380px] justify-between relative overflow-hidden">
+              <div class="flex items-center justify-between pb-space-sm">
+                <span class="px-space-sm py-1 bg-surface-container-low rounded-lg font-label-caps text-label-caps text-secondary uppercase tracking-widest" id="prayer-category-badge">
+                  Sinal da Salvação
+                </span>
+                <div class="flex items-center gap-space-sm">
+                  <button class="flex items-center gap-1 text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md px-2 py-1 rounded bg-surface-container" id="toggle-contemplation-btn" type="button">
+                    <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    <span id="toggle-label">Ocultar Texto</span>
+                  </button>
+                  <button aria-label="Tocar sino devocional" class="flex items-center gap-1 text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md px-2 py-1 rounded bg-surface-container" id="audio-chime-btn" title="Sino Devocional" type="button">
+                    <span class="material-symbols-outlined text-[18px]">notifications_active</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Main Dynamic Sacred Text Body -->
+              <div class="flex flex-col my-auto py-space-md" id="prayer-content-wrapper">
+                <h2 class="font-headline-md text-headline-md text-primary mb-space-sm font-serif" id="active-prayer-title">
+                  Pelo Sinal da Santa Cruz
+                </h2>
+                <div class="transition-opacity duration-300" id="active-prayer-body">
+                  <p class="font-headline-sm text-headline-sm text-on-surface leading-relaxed italic mb-space-md">
+                    Pelo sinal da Santa Cruz, livrai-nos, Deus Nosso Senhor, dos nossos inimigos. Em nome do Pai, do Filho e do Espírito Santo. Amém.
+                  </p>
+                </div>
+                <div class="hidden text-center py-space-lg" id="silent-meditation-view">
+                  <span class="material-symbols-outlined text-secondary text-5xl mb-space-sm animate-pulse">spa</span>
+                  <p class="font-quote-sacred text-quote-sacred text-on-surface-variant italic">
+                    Silêncio interior e recolhimento aos pés de Jesus Misericordioso...
+                  </p>
+                  <span class="font-label-caps text-label-caps text-outline uppercase tracking-widest mt-2 block">
+                    Meditação silenciosa ativa
+                  </span>
+                </div>
+              </div>
+
+              <!-- Dynamic Decades Subcounter -->
+              <div class="hidden flex-col gap-2 pt-space-sm" id="decade-ten-counter-panel">
+                <div class="flex justify-between items-center text-label-caps font-label-caps uppercase text-secondary">
+                  <span id="decade-indicator-label">1ª Dezena • Conta 1 de 10</span>
+                  <span class="text-outline">Pela Sua dolorosa Paixão</span>
+                </div>
+                <div class="grid grid-cols-10 gap-1.5" id="ten-beads-container"></div>
+              </div>
+
+              <!-- Action Controls & Navigation -->
+              <div class="flex flex-wrap items-center justify-between gap-space-md pt-space-md">
+                <button class="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container text-on-surface-variant hover:bg-surface-container-high transition-colors font-label-md text-label-md disabled:opacity-40 disabled:pointer-events-none" id="prev-prayer-btn" type="button">
+                  <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+                  <span>Anterior</span>
+                </button>
+                <div class="flex items-center gap-space-sm">
+                  <button aria-label="Reiniciar Terço" class="p-space-sm rounded-lg bg-surface-container text-outline hover:text-primary transition-colors" id="reset-chaplet-btn" title="Reiniciar Terço" type="button">
+                    <span class="material-symbols-outlined text-[20px]">restart_alt</span>
+                  </button>
+                  <button class="flex items-center gap-space-sm px-space-xl py-space-sm rounded-lg bg-primary text-on-primary hover:bg-primary-container transition-all shadow-md font-label-md text-label-md" id="next-prayer-btn" type="button">
+                    <span id="next-btn-text">Rezar &amp; Avançar</span>
+                    <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Liturgical Structure Breakdown Accordion -->
+            <div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+              <button class="w-full flex items-center justify-between text-left text-primary font-headline-sm text-headline-sm" id="toggle-manual-structure" type="button">
+                <span class="flex items-center gap-space-xs">
+                  <span class="material-symbols-outlined text-secondary">format_list_bulleted</span>
+                  Guia Completo da Estrutura Devocional
+                </span>
+                <span class="material-symbols-outlined transition-transform duration-200" id="accordion-arrow">expand_more</span>
+              </button>
+              <div class="hidden pt-space-md flex flex-col gap-space-md" id="manual-structure-content">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+                  <div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+                    <span class="font-label-caps text-label-caps text-secondary uppercase font-semibold">1. Rito Inicial</span>
+                    <span class="font-body-md text-body-md text-primary font-medium">Sinal da Cruz &amp; Orações de Abertura</span>
+                    <span class="font-body-sm text-body-sm text-on-surface-variant">Pai Nosso, Ave Maria e Símbolo dos Apóstolos (Credo).</span>
+                  </div>
+                  <div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+                    <span class="font-label-caps text-label-caps text-secondary uppercase font-semibold">2. Conta Grande (5x)</span>
+                    <span class="font-body-md text-body-md text-primary font-medium">Oferecimento ao Pai Celeste</span>
+                    <span class="font-body-sm text-body-sm text-on-surface-variant">“Eterno Pai, eu Vos ofereço o Corpo e Sangue...”</span>
+                  </div>
+                  <div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+                    <span class="font-label-caps text-label-caps text-secondary uppercase font-semibold">3. Contas Pequenas (50x)</span>
+                    <span class="font-body-md text-body-md text-primary font-medium">Invocação da Paixão</span>
+                    <span class="font-body-sm text-body-sm text-on-surface-variant">“Pela Sua dolorosa Paixão, tende misericórdia de nós...”</span>
+                  </div>
+                  <div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+                    <span class="font-label-caps text-label-caps text-secondary uppercase font-semibold">4. Rito Conclusivo</span>
+                    <span class="font-body-md text-body-md text-primary font-medium">Triságio Sacro &amp; Consagração</span>
+                    <span class="font-body-sm text-body-sm text-on-surface-variant">“Deus Santo, Deus Forte...” (3x), Sangue e Água e Ato de Confiança.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sacred Promises & Spiritual Magisterium Banner -->
+      <section class="w-full bg-surface-container-low py-space-xl px-margin" id="promessas-misericordia">
+        <div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+          <div class="text-center max-w-2xl mx-auto flex flex-col items-center">
+            <span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest font-semibold mb-space-xs">
+              Graças Extraordinárias
+            </span>
+            <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-primary">
+              As Promessas de Nosso Senhor
+            </h2>
+            <div class="w-12 h-1 bg-secondary-container my-space-sm rounded-full"></div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-sm">
+              <div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined text-[20px]">shield</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-primary">Proteção na Última Hora</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">
+                “Defenderei como Minha própria Glória toda alma que rezar este Terço na hora da morte; ou quando os outros o rezam junto de um agonizante.” (Diário, 811)
+              </p>
+            </div>
+            <div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-sm">
+              <div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined text-[20px]">favorite</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-primary">Misericórdia aos Pecadores</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">
+                “Mesmo o pecador mais empedernido, se rezar este Terço apenas uma vez, receberá a graça da Minha infinita Misericórdia.” (Diário, 687)
+              </p>
+            </div>
+            <div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-sm">
+              <div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined text-[20px]">water_drop</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-primary">Fonte Inabalável de Paz</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">
+                “A humanidade não encontrará a paz enquanto não se voltar com confiança para a Minha Misericórdia.” (Diário, 300)
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="w-full bg-surface-container-low">
+    <div class="h-[1px] w-full bg-gradient-to-r from-transparent via-secondary/30 to-transparent"></div>
+    <div class="max-w-7xl mx-auto px-margin py-space-xl flex flex-col items-center text-center">
+      <div class="flex items-center gap-space-xs text-secondary mb-space-sm">
+        <span class="material-symbols-outlined text-[20px]">church</span>
+      </div>
+      <span class="font-headline-md text-headline-md text-primary tracking-wide mb-space-xs">ORANTIBUS</span>
+      <p class="font-quote-sacred text-quote-sacred text-on-surface-variant max-w-2xl italic mb-space-lg">
+        “Orai sem cessar. Em tudo dai graças, porque esta é a vontade de Deus em Cristo Jesus para convosco.” — 1 Ts 5:17-18
+      </p>
+      <div class="flex flex-wrap justify-center gap-space-lg mb-space-lg">
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html">Início</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="terco-mariano.html">Santo Terço Mariano</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="terco-misericordia.html">Terço da Divina Misericórdia</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html#galeria-santos">Galeria de Santos</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="../index.html#liturgia-diaria">Leituras Bíblicas</a>
+        <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="sobre.html">Sobre o Portal</a>
+      </div>
+      <div class="w-16 h-[1px] bg-secondary/30 mb-space-md"></div>
+      <p class="font-body-sm text-body-sm text-outline">© 2026 ORANTIBUS. Dignitas, Contemplatio &amp; Fides. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="../js/shared.js"></script>
+  <script>
+    (function () {
+      const PRAYER_SEQUENCE = [
+        {
+          phase: "Orações Iniciais",
+          category: "Sinal da Salvação",
+          title: "Pelo Sinal da Santa Cruz",
+          body: "Pelo sinal da Santa Cruz, livrai-nos, Deus Nosso Senhor, dos nossos inimigos. Em nome do Pai, e do Filho, e do Espírito Santo. Amém.",
+          isDecade: false,
+          prelimStep: 0,
+          totalInPhase: 4,
+          indexInPhase: 1
+        },
+        {
+          phase: "Orações Iniciais",
+          category: "Oração Dominical",
+          title: "Pai Nosso",
+          body: "Pai Nosso, que estais nos Céus, santificado seja o Vosso Nome; venha a nós o Vosso Reino; seja feita a Vossa vontade, assim na terra como no Céu. O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal. Amém.",
+          isDecade: false,
+          prelimStep: 1,
+          totalInPhase: 4,
+          indexInPhase: 2
+        },
+        {
+          phase: "Orações Iniciais",
+          category: "Saudação Angélica",
+          title: "Ave Maria",
+          body: "Ave Maria, cheia de graça, o Senhor é convosco; bendita sois vós entre as mulheres e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós pecadores, agora e na hora da nossa morte. Amém.",
+          isDecade: false,
+          prelimStep: 2,
+          totalInPhase: 4,
+          indexInPhase: 3
+        },
+        {
+          phase: "Orações Iniciais",
+          category: "Profissão de Fé",
+          title: "Credo Apostólico",
+          body: "Creio em Deus Pai Todo-Poderoso, Criador do céu e da terra; e em Jesus Cristo, Seu único Filho, nosso Senhor; que foi concebido pelo poder do Espírito Santo, nasceu da Virgem Maria; padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos Céus, está sentado à direita de Deus Pai Todo-Poderoso, donde há de vir a julgar os vivos e os mortos. Creio no Espírito Santo, na Santa Igreja Católica, na comunhão dos Santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Amém.",
+          isDecade: false,
+          prelimStep: 3,
+          totalInPhase: 4,
+          indexInPhase: 4
+        }
+      ];
+
+      for (let d = 1; d <= 5; d++) {
+        PRAYER_SEQUENCE.push({
+          phase: `${d}ª Dezena da Misericórdia`,
+          category: "Conta Grande",
+          title: "Eterno Pai",
+          body: "Eterno Pai, eu Vos ofereço o Corpo e Sangue, a Alma e Divindade de Vosso diletíssimo Filho, Nosso Senhor Jesus Cristo, em expiação dos nossos pecados e dos do mundo inteiro.",
+          isDecade: false,
+          decadeNumber: d,
+          totalInPhase: 11,
+          indexInPhase: 1
+        });
+
+        for (let s = 1; s <= 10; s++) {
+          PRAYER_SEQUENCE.push({
+            phase: `${d}ª Dezena da Misericórdia`,
+            category: "Conta Pequena",
+            title: "Invocação da Misericórdia",
+            body: "Pela Sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro.",
+            isDecade: true,
+            decadeNumber: d,
+            smallIndex: s,
+            totalInPhase: 11,
+            indexInPhase: s + 1
+          });
+        }
+      }
+
+      PRAYER_SEQUENCE.push(
+        {
+          phase: "Orações Finais",
+          category: "Triságio Sacro (1 de 3)",
+          title: "Deus Santo, Deus Forte",
+          body: "Deus Santo, Deus Forte, Deus Imortal, tende piedade de nós e do mundo inteiro.",
+          isDecade: false,
+          isConcluding: true,
+          totalInPhase: 5,
+          indexInPhase: 1
+        },
+        {
+          phase: "Orações Finais",
+          category: "Triságio Sacro (2 de 3)",
+          title: "Deus Santo, Deus Forte",
+          body: "Deus Santo, Deus Forte, Deus Imortal, tende piedade de nós e do mundo inteiro.",
+          isDecade: false,
+          isConcluding: true,
+          totalInPhase: 5,
+          indexInPhase: 2
+        },
+        {
+          phase: "Orações Finais",
+          category: "Triságio Sacro (3 de 3)",
+          title: "Deus Santo, Deus Forte",
+          body: "Deus Santo, Deus Forte, Deus Imortal, tende piedade de nós e do mundo inteiro.",
+          isDecade: false,
+          isConcluding: true,
+          totalInPhase: 5,
+          indexInPhase: 3
+        },
+        {
+          phase: "Orações Finais",
+          category: "Fonte de Graça",
+          title: "Ó Sangue e Água",
+          body: "Ó Sangue e Água, que jorrastes do Coração de Jesus como fonte de misericórdia para nós, eu confio em Vós!",
+          isDecade: false,
+          isConcluding: true,
+          totalInPhase: 5,
+          indexInPhase: 4
+        },
+        {
+          phase: "Conclusão Litúrgica",
+          category: "Ato de Consagração",
+          title: "Consagração à Divina Misericórdia",
+          body: "Jesus Misericordioso, Vós sois a nossa salvação, o nosso refúgio e a nossa esperança. Neste dia consagrado, entregamos com confiança as nossas fraquezas à Vossa infinita bondade. Jesus, eu confio em Vós! Amém.",
+          isDecade: false,
+          isConcluding: true,
+          totalInPhase: 5,
+          indexInPhase: 5
+        }
+      );
+
+      let currentIndex = 0;
+      let isSilentMode = false;
+
+      const phaseLabel = document.getElementById("liturgical-phase-label");
+      const beadCurrentCount = document.getElementById("bead-current-count");
+      const beadTotalCount = document.getElementById("bead-total-count");
+      const prayerCatBadge = document.getElementById("prayer-category-badge");
+      const prayerTitle = document.getElementById("active-prayer-title");
+      const prayerBody = document.getElementById("active-prayer-body");
+      const silentView = document.getElementById("silent-meditation-view");
+      const decadeCounterPanel = document.getElementById("decade-ten-counter-panel");
+      const decadeIndicatorLabel = document.getElementById("decade-indicator-label");
+      const tenBeadsContainer = document.getElementById("ten-beads-container");
+      const nextBtn = document.getElementById("next-prayer-btn");
+      const prevBtn = document.getElementById("prev-prayer-btn");
+      const nextBtnText = document.getElementById("next-btn-text");
+      const resetBtn = document.getElementById("reset-chaplet-btn");
+      const toggleContemplationBtn = document.getElementById("toggle-contemplation-btn");
+      const toggleLabel = document.getElementById("toggle-label");
+      const accordionBtn = document.getElementById("toggle-manual-structure");
+      const accordionContent = document.getElementById("manual-structure-content");
+      const accordionArrow = document.getElementById("accordion-arrow");
+      const audioChimeBtn = document.getElementById("audio-chime-btn");
+
+      function updateView() {
+        const step = PRAYER_SEQUENCE[currentIndex];
+        phaseLabel.textContent = step.phase;
+        prayerCatBadge.textContent = step.category;
+        prayerTitle.textContent = step.title;
+        prayerBody.innerHTML = `<p class="font-headline-sm text-headline-sm text-on-surface leading-relaxed italic mb-space-md">${step.body}</p>`;
+
+        const pad = (n) => String(n).padStart(2, "0");
+        beadCurrentCount.textContent = pad(step.indexInPhase);
+        beadTotalCount.textContent = pad(step.totalInPhase);
+        prevBtn.disabled = currentIndex === 0;
+
+        if (step.isDecade) {
+          decadeCounterPanel.classList.remove("hidden");
+          decadeCounterPanel.classList.add("flex");
+          decadeIndicatorLabel.textContent = `${step.decadeNumber}ª Dezena • Conta ${step.smallIndex} de 10`;
+
+          tenBeadsContainer.innerHTML = "";
+          for (let i = 1; i <= 10; i++) {
+            const bead = document.createElement("div");
+            bead.className = `h-2.5 rounded-full transition-all duration-300 ${
+              i <= step.smallIndex ? "bg-secondary shadow-sm scale-105" : "bg-surface-container-high"
+            }`;
+            tenBeadsContainer.appendChild(bead);
+          }
+        } else {
+          decadeCounterPanel.classList.add("hidden");
+          decadeCounterPanel.classList.remove("flex");
+        }
+
+        // Update preliminary & concluding track beads
+        document.querySelectorAll(".track-bead").forEach((el) => {
+          const sAttr = el.getAttribute("data-step");
+          if (sAttr === "concluding") {
+            el.classList.toggle("bg-primary", Boolean(step.isConcluding));
+            el.classList.toggle("bg-surface-container-high", !step.isConcluding);
+          } else {
+            const idx = parseInt(sAttr, 10);
+            const active = currentIndex >= idx;
+            el.classList.toggle("bg-primary", active);
+            el.classList.toggle("bg-surface-container-high", !active);
+          }
+        });
+
+        // Update 5 decade markers
+        document.querySelectorAll(".track-decade").forEach((el) => {
+          const decNum = parseInt(el.getAttribute("data-decade"), 10);
+          const reached = Boolean(step.isConcluding) || (step.decadeNumber && step.decadeNumber >= decNum);
+          el.classList.toggle("bg-secondary", reached);
+          el.classList.toggle("bg-surface-container-highest", !reached);
+        });
+
+        nextBtnText.textContent = currentIndex === PRAYER_SEQUENCE.length - 1 ? "Concluir Terço" : "Rezar & Avançar";
+      }
+
+      nextBtn.addEventListener("click", () => {
+        if (currentIndex < PRAYER_SEQUENCE.length - 1) {
+          currentIndex++;
+          updateView();
+        } else {
+          if (window.OrantibusShared) {
+            window.OrantibusShared.showToast("Terço da Divina Misericórdia concluído! Jesus, eu confio em Vós.", "verified");
+          }
+          currentIndex = 0;
+          updateView();
+        }
+      });
+
+      prevBtn.addEventListener("click", () => {
+        if (currentIndex > 0) {
+          currentIndex--;
+          updateView();
+        }
+      });
+
+      resetBtn.addEventListener("click", () => {
+        currentIndex = 0;
+        updateView();
+        if (window.OrantibusShared) {
+          window.OrantibusShared.showToast("Terço reiniciado para as orações iniciais.", "restart_alt");
+        }
+      });
+
+      toggleContemplationBtn.addEventListener("click", () => {
+        isSilentMode = !isSilentMode;
+        if (isSilentMode) {
+          prayerBody.classList.add("hidden");
+          silentView.classList.remove("hidden");
+          toggleLabel.textContent = "Exibir Texto";
+        } else {
+          prayerBody.classList.remove("hidden");
+          silentView.classList.add("hidden");
+          toggleLabel.textContent = "Ocultar Texto";
+        }
+      });
+
+      accordionBtn.addEventListener("click", () => {
+        const isExpanded = !accordionContent.classList.contains("hidden");
+        if (isExpanded) {
+          accordionContent.classList.add("hidden");
+          accordionArrow.style.transform = "rotate(0deg)";
+        } else {
+          accordionContent.classList.remove("hidden");
+          accordionArrow.style.transform = "rotate(180deg)";
+        }
+      });
+
+      audioChimeBtn.addEventListener("click", () => {
+        try {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContext) return;
+          const ctx = new AudioContext();
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(880, ctx.currentTime);
+          osc.frequency.exponentialRampToValueAtTime(1760, ctx.currentTime + 0.1);
+          osc.frequency.exponentialRampToValueAtTime(880, ctx.currentTime + 1.2);
+          gain.gain.setValueAtTime(0.3, ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 2.5);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start();
+          osc.stop(ctx.currentTime + 2.5);
+          audioChimeBtn.classList.add("text-secondary");
+          setTimeout(() => audioChimeBtn.classList.remove("text-secondary"), 400);
+        } catch (e) {}
+      });
+
+      updateView();
+    })();
+  </script>
+</body>
+</html>
