@@ -4,6 +4,18 @@ Todas as alterações realizadas durante a transformação do projeto inicial (*
 
 ---
 
+## [1.2.6] — 2026-12-02
+
+### Inserção das Imagens Definitivas — Lote 2 (Capas dos 4 Grupos de Mistérios)
+- **`img/terco/capas/`** *(adicionados)*:
+  - Salvas as 4 capas enviadas em qualidade original sem compressão (`misterios-gozosos.jpg`, `misterios-luminosos.jpg`, `misterios-dolorosos.jpg` e `misterios-gloriosos.jpg`).
+- **`pages/terco-mariano.html`** *(atualizado)*:
+  - Substituídos os 4 marcadores das capas de mistérios pelas obras definitivas com enquadramento focal personalizado (`object-[50%_45%]`, `object-[50%_20%]` e `object-[50%_25%]`) e transição suave de zoom ao passar o mouse.
+- **`js/rosario-data.js`** *(atualizado)*:
+  - Registrada a propriedade `coverImage` nos 4 ciclos de mistérios (`gozosos`, `luminosos`, `dolorosos` e `gloriosos`).
+
+---
+
 ## [1.2.5] — 2026-12-02
 
 ### Ícones Sacros dos Mistérios e Limpeza Visual dos Cards

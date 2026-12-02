@@ -84,6 +84,7 @@ window.OrantibusRosaryData = {
       icon: "wb_sunny",
       latinSubtitle: "Gaudiosa • A Alegria da Encarnação",
       intention: "Pela Santificação das Famílias e Paz no Mundo",
+      coverImage: "../img/terco/capas/misterios-gozosos.jpg",
       coverPlaceholder: "Imagem dos Mistérios Gozosos",
       mysteries: [
         {
@@ -183,6 +184,7 @@ window.OrantibusRosaryData = {
       icon: "lightbulb",
       latinSubtitle: "Luminosa • A Luz da Vida Pública",
       intention: "Pela Evangelização, Vocações e Adoração Eucarística",
+      coverImage: "../img/terco/capas/misterios-luminosos.jpg",
       coverPlaceholder: "Imagem dos Mistérios Luminosos",
       mysteries: [
         {
@@ -282,6 +284,7 @@ window.OrantibusRosaryData = {
       icon: "filter_drama",
       latinSubtitle: "Dolorosa • A Paixão e Redenção",
       intention: "Pela Conversão dos Pecadores e Alívio dos que Sofrem",
+      coverImage: "../img/terco/capas/misterios-dolorosos.jpg",
       coverPlaceholder: "Imagem dos Mistérios Dolorosos",
       mysteries: [
         {
@@ -381,6 +384,7 @@ window.OrantibusRosaryData = {
       icon: "workspace_premium",
       latinSubtitle: "Gloriosa • O Triunfo da Ressurreição",
       intention: "Pelo Aumento da Fé, Esperança e Triunfo da Igreja",
+      coverImage: "../img/terco/capas/misterios-gloriosos.jpg",
       coverPlaceholder: "Imagem dos Mistérios Gloriosos",
       mysteries: [
         {
