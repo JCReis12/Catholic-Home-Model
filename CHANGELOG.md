@@ -4,6 +4,18 @@ Todas as alterações realizadas durante a transformação do projeto inicial (*
 
 ---
 
+## [1.2.2] — 2026-12-02
+
+### Inserção das Imagens Definitivas — Lote 1 (Página Inicial)
+- **`img/home/` e `img/santos/`** *(adicionados)*:
+  - Salvas as 10 imagens enviadas em qualidade original (`virgem-maria-oracao.jpg`, `nossa-senhora-terco.jpg`, `jesus-misericordioso.jpg`, `biblia-sagrada.jpg`, `sao-francisco.jpg`, `santa-teresa.jpg`, `sao-joao-paulo-ii.jpg`, `santa-teresinha.jpg`, `santo-tomas-aquino.jpg`, `santa-faustina.jpg`).
+- **`index.html`** *(atualizado)*:
+  - Substituídos os 10 marcadores da página inicial pelas imagens definitivas com enquadramento `object-top` para os retratos (preservando rostos e auréolas) e `object-center` para os demais quadros.
+- **`pages/terco-misericordia.html`** *(atualizado)*:
+  - Aplicada a imagem `../img/home/jesus-misericordioso.jpg` (`object-top`) no quadro principal da Divina Misericórdia.
+
+---
+
 ## [1.2.1] — 2026-12-02
 
 ### Substituição das Imagens Externas por Marcadores Descritivos

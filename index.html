@@ -98,10 +98,8 @@
             <!-- Coluna da Pintura Mariana Renascentista -->
             <div class="lg:col-span-5 relative mt-space-lg lg:mt-0 flex justify-center">
               <div class="relative w-full max-w-md aspect-[3/4] bg-surface-container rounded-DEFAULT p-space-sm shadow-xl">
-                <div class="w-full h-full relative overflow-hidden rounded-DEFAULT bg-primary/90 border border-dashed border-secondary/50">
-                  <div class="absolute inset-0 flex items-center justify-center p-space-lg pb-28 text-center">
-                    <span class="font-headline-sm text-lg text-secondary-fixed tracking-wide">Imagem da Virgem Maria em Oração</span>
-                  </div>
+                <div class="w-full h-full relative overflow-hidden rounded-DEFAULT">
+                  <img alt="Virgem Maria em Oração" class="w-full h-full object-cover object-top" src="img/home/virgem-maria-oracao.jpg" />
                   <div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent pointer-events-none"></div>
                   <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                     <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">Mater Dei · Regina Caeli</span>
@@ -135,8 +133,9 @@
           <div class="flex flex-col gap-space-xl">
             <!-- CARD 1: SANTO TERÇO MARIANO (Maior Destaque) -->
             <article class="w-full bg-surface-container-lowest rounded-xl shadow-lg overflow-hidden flex flex-col md:flex-row">
-              <div class="w-full md:w-5/12 relative min-h-[320px] md:min-h-full bg-primary/90 border-b md:border-b-0 md:border-r border-dashed border-secondary/40 flex items-center justify-center p-space-lg text-center">
-                <span class="font-headline-sm text-lg text-secondary-fixed tracking-wide">Imagem de Nossa Senhora com o Menino Jesus e o Santo Terço</span>
+              <div class="w-full md:w-5/12 relative min-h-[320px] md:min-h-full overflow-hidden">
+                <img alt="Nossa Senhora com o Menino Jesus entregando o Santo Terço" class="w-full h-full object-cover object-center absolute inset-0" src="img/home/nossa-senhora-terco.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent md:hidden pointer-events-none"></div>
                 <div class="absolute top-space-md left-space-md bg-secondary text-on-secondary px-space-sm py-space-xs rounded-DEFAULT shadow">
                   <span class="font-label-caps text-label-caps uppercase tracking-wider">Devoção Máxima</span>
                 </div>
@@ -173,9 +172,10 @@
 
             <!-- CARD 2: TERÇO DA DIVINA MISERICÓRDIA (Verticalmente Alinhado Abaixo) -->
             <article class="w-full bg-surface-container-lowest rounded-xl shadow-lg overflow-hidden flex flex-col md:flex-row">
-              <div class="w-full md:w-5/12 relative min-h-[300px] md:min-h-full bg-primary/90 border-b md:border-b-0 md:border-r border-dashed border-secondary/40 flex items-center justify-center p-space-lg text-center">
-                <span class="font-headline-sm text-lg text-secondary-fixed tracking-wide">Imagem de Jesus Misericordioso</span>
-                <div class="absolute top-space-md left-space-md bg-primary text-on-primary px-space-sm py-space-xs rounded-DEFAULT shadow border border-secondary/30">
+              <div class="w-full md:w-5/12 relative min-h-[300px] md:min-h-full overflow-hidden">
+                <img alt="Jesus Misericordioso" class="w-full h-full object-cover object-top absolute inset-0" src="img/home/jesus-misericordioso.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent md:hidden pointer-events-none"></div>
+                <div class="absolute top-space-md left-space-md bg-primary text-on-primary px-space-sm py-space-xs rounded-DEFAULT shadow">
                   <span class="font-label-caps text-label-caps uppercase tracking-wider">Hora da Misericórdia (15h)</span>
                 </div>
               </div>
@@ -231,10 +231,8 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
             <!-- São Francisco -->
             <div class="group cursor-pointer bg-surface-container rounded-DEFAULT overflow-hidden shadow hover:shadow-xl transition-all duration-300 flex flex-col h-full" onclick="openSaintModal('francisco')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSaintModal('francisco');}" role="button" tabindex="0">
-              <div class="w-full aspect-[3/4] relative overflow-hidden bg-primary/90 border-b border-dashed border-secondary/40">
-                <div class="absolute inset-0 flex items-center justify-center p-space-md pb-24 text-center">
-                  <span class="font-headline-sm text-base text-secondary-fixed tracking-wide">Imagem de São Francisco de Assis</span>
-                </div>
+              <div class="w-full aspect-[3/4] relative overflow-hidden bg-surface-dim">
+                <img alt="São Francisco de Assis" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="img/santos/sao-francisco.jpg" />
                 <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
                 <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                   <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">1181 — 1226</span>
@@ -251,10 +249,8 @@
 
             <!-- Santa Teresa de Ávila -->
             <div class="group cursor-pointer bg-surface-container rounded-DEFAULT overflow-hidden shadow hover:shadow-xl transition-all duration-300 flex flex-col h-full" onclick="openSaintModal('teresa')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSaintModal('teresa');}" role="button" tabindex="0">
-              <div class="w-full aspect-[3/4] relative overflow-hidden bg-primary/90 border-b border-dashed border-secondary/40">
-                <div class="absolute inset-0 flex items-center justify-center p-space-md pb-24 text-center">
-                  <span class="font-headline-sm text-base text-secondary-fixed tracking-wide">Imagem de Santa Teresa de Ávila</span>
-                </div>
+              <div class="w-full aspect-[3/4] relative overflow-hidden bg-surface-dim">
+                <img alt="Santa Teresa de Ávila" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="img/santos/santa-teresa.jpg" />
                 <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
                 <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                   <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">1515 — 1582</span>
@@ -271,10 +267,8 @@
 
             <!-- São João Paulo II -->
             <div class="group cursor-pointer bg-surface-container rounded-DEFAULT overflow-hidden shadow hover:shadow-xl transition-all duration-300 flex flex-col h-full" onclick="openSaintModal('joaopaulo')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSaintModal('joaopaulo');}" role="button" tabindex="0">
-              <div class="w-full aspect-[3/4] relative overflow-hidden bg-primary/90 border-b border-dashed border-secondary/40">
-                <div class="absolute inset-0 flex items-center justify-center p-space-md pb-24 text-center">
-                  <span class="font-headline-sm text-base text-secondary-fixed tracking-wide">Imagem de São João Paulo II</span>
-                </div>
+              <div class="w-full aspect-[3/4] relative overflow-hidden bg-surface-dim">
+                <img alt="São João Paulo II" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="img/santos/sao-joao-paulo-ii.jpg" />
                 <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
                 <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                   <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">1920 — 2005</span>
@@ -291,10 +285,8 @@
 
             <!-- Santa Teresinha -->
             <div class="group cursor-pointer bg-surface-container rounded-DEFAULT overflow-hidden shadow hover:shadow-xl transition-all duration-300 flex flex-col h-full" onclick="openSaintModal('teresinha')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSaintModal('teresinha');}" role="button" tabindex="0">
-              <div class="w-full aspect-[3/4] relative overflow-hidden bg-primary/90 border-b border-dashed border-secondary/40">
-                <div class="absolute inset-0 flex items-center justify-center p-space-md pb-24 text-center">
-                  <span class="font-headline-sm text-base text-secondary-fixed tracking-wide">Imagem de Santa Teresinha do Menino Jesus</span>
-                </div>
+              <div class="w-full aspect-[3/4] relative overflow-hidden bg-surface-dim">
+                <img alt="Santa Teresinha do Menino Jesus" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="img/santos/santa-teresinha.jpg" />
                 <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
                 <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                   <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">1873 — 1897</span>
@@ -311,10 +303,8 @@
 
             <!-- Santo Tomás de Aquino -->
             <div class="group cursor-pointer bg-surface-container rounded-DEFAULT overflow-hidden shadow hover:shadow-xl transition-all duration-300 flex flex-col h-full" onclick="openSaintModal('tomas')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSaintModal('tomas');}" role="button" tabindex="0">
-              <div class="w-full aspect-[3/4] relative overflow-hidden bg-primary/90 border-b border-dashed border-secondary/40">
-                <div class="absolute inset-0 flex items-center justify-center p-space-md pb-24 text-center">
-                  <span class="font-headline-sm text-base text-secondary-fixed tracking-wide">Imagem de Santo Tomás de Aquino</span>
-                </div>
+              <div class="w-full aspect-[3/4] relative overflow-hidden bg-surface-dim">
+                <img alt="Santo Tomás de Aquino" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="img/santos/santo-tomas-aquino.jpg" />
                 <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
                 <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                   <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">1225 — 1274</span>
@@ -331,10 +321,8 @@
 
             <!-- Santa Faustina Kowalska -->
             <div class="group cursor-pointer bg-surface-container rounded-DEFAULT overflow-hidden shadow hover:shadow-xl transition-all duration-300 flex flex-col h-full" onclick="openSaintModal('faustina')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSaintModal('faustina');}" role="button" tabindex="0">
-              <div class="w-full aspect-[3/4] relative overflow-hidden bg-primary/90 border-b border-dashed border-secondary/40">
-                <div class="absolute inset-0 flex items-center justify-center p-space-md pb-24 text-center">
-                  <span class="font-headline-sm text-base text-secondary-fixed tracking-wide">Imagem de Santa Faustina Kowalska</span>
-                </div>
+              <div class="w-full aspect-[3/4] relative overflow-hidden bg-surface-dim">
+                <img alt="Santa Faustina Kowalska" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="img/santos/santa-faustina.jpg" />
                 <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
                 <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                   <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">1905 — 1938</span>
@@ -358,8 +346,9 @@
           <div class="bg-surface-container-lowest rounded-xl shadow-xl overflow-hidden">
             <div class="grid grid-cols-1 lg:grid-cols-12">
               <!-- Imagem da Bíblia Clássica Encadernada Aberta -->
-              <div class="lg:col-span-5 relative min-h-[300px] lg:min-h-full bg-primary/90 border-b lg:border-b-0 lg:border-r border-dashed border-secondary/40 flex items-center justify-center p-space-lg text-center">
-                <span class="font-headline-sm text-lg text-secondary-fixed tracking-wide">Imagem da Bíblia Sagrada Aberta</span>
+              <div class="lg:col-span-5 relative min-h-[300px] lg:min-h-full overflow-hidden">
+                <img alt="Bíblia Sagrada aberta sobre estante de madeira" class="w-full h-full object-cover object-center absolute inset-0" src="img/home/biblia-sagrada.jpg" />
+                <div class="absolute inset-0 bg-primary/15 pointer-events-none"></div>
               </div>
               <!-- Conteúdo da Leitura e Reflexão -->
               <div class="lg:col-span-7 p-space-lg lg:p-12 flex flex-col justify-between">
