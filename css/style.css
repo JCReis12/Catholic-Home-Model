@@ -42,6 +42,22 @@
   animation: fadeInSacred 0.45s ease-out both;
 }
 
+/* Tipografia sofisticada da marca no cabeçalho */
+.brand-wordmark {
+  font-family: 'Cinzel', 'EB Garamond', serif;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.05;
+}
+
+.brand-subtitle {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  line-height: 1.2;
+}
+
 /* Toast discreto para feedback de ações (compartilhar, conclusão, etc.) */
 .orantibus-toast {
   position: fixed;

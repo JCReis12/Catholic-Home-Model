@@ -7,7 +7,7 @@
   <meta name="description" content="ORANTIBUS é uma plataforma católica digital voltada à oração guiada do Santo Terço Mariano, Terço da Divina Misericórdia, Galeria de Santos e Liturgia Diária." />
   <link href="https://fonts.googleapis.com" rel="preconnect" />
   <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
   <link href="css/style.css" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -17,11 +17,11 @@
   <!-- HEADER INSTITUCIONAL -->
   <header class="fixed top-0 w-full z-50 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.03)]">
     <div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter">
-      <a class="flex items-center gap-space-sm group" href="index.html">
-        <img alt="Emblema ORANTIBUS" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCk9GvYnpZsN9UMdzuqJsVW8JoCGbM5QDhu9y3WYAdg8OpF7mBaJxqky69xNB657Q-Jcs-XMhI-QOhZtzREZVmXxI5_9G9wjkdlZdXNN__z51TF7X9kqJ83nh3wSEqp280IT5gG6JYHOyliwRzDnS7uscSpbBL7KZzoroyyhoZCnQXZOJBSuzWvZMF5zoKckT1ZdemGwlBTBZj1sYizmkVgFJukfF-Akbnbi1q-XT65dw" />
+      <a class="flex items-center gap-3 group" href="index.html">
+        <img alt="Escudo ORANTIBUS" class="h-10 w-auto object-contain" src="img/escudo-orantibus.svg" />
         <div class="flex flex-col">
-          <span class="font-headline-sm text-headline-sm text-primary tracking-wide leading-none">ORANTIBUS</span>
-          <span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase mt-space-xs">Portal Litúrgico</span>
+          <span class="brand-wordmark text-[20px] text-primary">ORANTIBUS</span>
+          <span class="brand-subtitle text-secondary uppercase mt-0.5">Portal Litúrgico</span>
         </div>
       </a>
 
@@ -35,15 +35,13 @@
       </nav>
 
       <div class="flex items-center gap-space-md">
-        <a class="hidden sm:flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container-low hover:bg-surface-container rounded-DEFAULT text-secondary transition-colors" href="pages/terco-mariano.html">
-          <span class="material-symbols-outlined text-[16px]">church</span>
-          <span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Orações do Dia</span>
+        <a class="hidden sm:flex items-center gap-space-xs px-space-sm py-space-xs bg-surface-container-low hover:bg-surface-container rounded-DEFAULT text-secondary transition-colors" href="pages/terco-mariano.html"> <span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Orações do Dia</span>
         </a>
         <button aria-label="Abrir menu de navegação" aria-expanded="false" class="lg:hidden w-9 h-9 rounded-DEFAULT bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container transition-colors" id="mobile-menu-toggle" type="button">
-          <span class="material-symbols-outlined text-[22px]">menu</span>
+          <span class="font-label-caps text-sm font-bold leading-none">I</span>
         </button>
         <div class="hidden lg:flex w-8 h-8 rounded-full bg-primary items-center justify-center" title="Espaço do Fiel">
-          <span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
+          <span class="font-label-caps text-sm font-bold leading-none">I</span>
         </div>
       </div>
     </div>
@@ -72,24 +70,16 @@
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
             <!-- Coluna Tipográfica Editorial -->
             <div class="lg:col-span-7 flex flex-col items-start pr-0 lg:pr-8 animate-fade-sacred">
-              <div class="inline-flex items-center gap-space-xs px-space-md py-space-xs bg-surface-container rounded-DEFAULT mb-space-lg shadow-sm">
-                <span class="material-symbols-outlined text-[16px] text-secondary">flare</span>
-                <span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">Portal de Devoção &amp; Contemplação</span>
+              <div class="inline-flex items-center gap-space-xs px-space-md py-space-xs bg-surface-container rounded-DEFAULT mb-space-lg shadow-sm"> <span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">Portal de Devoção &amp; Contemplação</span>
               </div>
-              <h1 class="font-display-hero text-display-hero-mobile sm:text-display-hero text-primary tracking-tight leading-tight mb-space-md">
-                ORANTIBUS: Onde o Coração se Eleva na Oração
+              <h1 class="font-display-hero text-display-hero-mobile sm:text-display-hero text-primary tracking-tight leading-tight mb-space-md">ORANTIBUS: Onde o Coração se Eleva na Oração
               </h1>
-              <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-space-xl">
-                Uma experiência serena de espiritualidade, tradição e contemplação católica guiada pela beleza sagrada dos santos mistérios.
+              <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-space-xl">Uma experiência serena de espiritualidade, tradição e contemplação católica guiada pela beleza sagrada dos santos mistérios.
               </p>
               <div class="flex flex-wrap items-center gap-space-md w-full sm:w-auto">
                 <a class="inline-flex items-center justify-center gap-space-sm bg-primary text-on-primary font-label-md text-label-md px-space-lg py-space-md rounded-DEFAULT shadow-md hover:bg-primary-container transition-all group" href="#oracoes-principais">
-                  <span>Iniciar a Oração do Dia</span>
-                  <span class="material-symbols-outlined text-[18px] text-secondary-fixed transition-transform group-hover:translate-x-1">north_east</span>
-                </a>
-                <a class="inline-flex items-center justify-center gap-space-xs font-label-md text-label-md text-primary hover:text-secondary transition-colors px-space-md py-space-md" href="#liturgia-diaria">
-                  <span class="material-symbols-outlined text-[18px] text-secondary">menu_book</span>
-                  <span>Ver Liturgia de Hoje</span>
+                  <span>Iniciar a Oração do Dia</span> </a>
+                <a class="inline-flex items-center justify-center gap-space-xs font-label-md text-label-md text-primary hover:text-secondary transition-colors px-space-md py-space-md" href="#liturgia-diaria"> <span>Ver Liturgia de Hoje</span>
                 </a>
               </div>
               <!-- Metadados Litúrgicos Discretos -->
@@ -113,15 +103,14 @@
                   <div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent"></div>
                   <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                     <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">Mater Dei · Regina Caeli</span>
-                    <p class="font-quote-sacred text-quote-sacred text-on-primary italic leading-snug mt-space-xs">
-                      “Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra.”
+                    <p class="font-quote-sacred text-quote-sacred text-on-primary italic leading-snug mt-space-xs">“Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra.”
                     </p>
                     <span class="font-body-sm text-body-sm text-surface-container-high block mt-space-xs font-light">São Lucas 1, 38</span>
                   </div>
                 </div>
                 <!-- Moldura e Ornamento Sacro Flutuante -->
                 <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center shadow-md">
-                  <span class="material-symbols-outlined text-[18px] text-on-secondary-container">auto_awesome</span>
+                  <span class="font-label-caps text-sm font-bold leading-none">I</span>
                 </div>
               </div>
             </div>
@@ -134,13 +123,10 @@
         <div class="max-w-4xl mx-auto px-margin">
           <!-- Cabeçalho de Seção -->
           <div class="text-center mb-space-xl">
-            <div class="inline-flex items-center gap-space-xs mb-space-xs text-secondary">
-              <span class="material-symbols-outlined text-[18px]">adjust</span>
-              <span class="font-label-caps text-label-caps uppercase tracking-widest">Devoções Centrais</span>
+            <div class="inline-flex items-center gap-space-xs mb-space-xs text-secondary"> <span class="font-label-caps text-label-caps uppercase tracking-widest">Devoções Centrais</span>
             </div>
             <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-primary">As Santas Orações da Tradição</h2>
-            <p class="font-body-md text-body-md text-on-surface-variant max-w-lg mx-auto mt-space-xs">
-              Instrumentos insignes de graça e renovação do espírito humano na presença da Santíssima Trindade.
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-lg mx-auto mt-space-xs">Instrumentos insignes de graça e renovação do espírito humano na presença da Santíssima Trindade.
             </p>
           </div>
           <!-- Container Vertical (Um abaixo do outro obrigatoriamente) -->
@@ -158,20 +144,16 @@
                 <div>
                   <div class="flex items-center justify-between gap-space-sm mb-space-xs">
                     <span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">Contemplação Evangélica</span>
-                    <span class="font-body-sm text-body-sm text-outline flex items-center gap-1">
-                      <span class="material-symbols-outlined text-[16px]">schedule</span> ~20 min
+                    <span class="font-body-sm text-body-sm text-outline flex items-center gap-1"> ~20 min
                     </span>
                   </div>
                   <h3 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-primary mb-space-sm">Santo Terço Mariano</h3>
-                  <p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
-                    A contemplação dos mistérios salutares da vida, morte e ressurreição de Nosso Senhor Jesus Cristo sob o olhar maternal da Virgem Maria. O Santo Terço é a escola dos humildes e a âncora perpétua da paz no lar.
+                  <p class="font-body-md text-body-md text-on-surface-variant mb-space-md">A contemplação dos mistérios salutares da vida, morte e ressurreição de Nosso Senhor Jesus Cristo sob o olhar maternal da Virgem Maria. O Santo Terço é a escola dos humildes e a âncora perpétua da paz no lar.
                   </p>
                   <!-- Indicação dos mistérios para hoje (Atualizada dinamicamente) -->
                   <div class="bg-surface-container rounded-DEFAULT p-space-md mb-space-lg">
                     <div class="flex items-center justify-between gap-2">
-                      <div class="flex items-center gap-space-sm">
-                        <span class="material-symbols-outlined text-secondary text-[22px]">auto_stories</span>
-                        <div>
+                      <div class="flex items-center gap-space-sm"> <div>
                           <span class="font-label-caps text-label-caps text-on-surface-variant block uppercase">Recomendado para Hoje</span>
                           <strong class="font-headline-sm text-headline-sm text-primary" id="home-recommended-mystery">Mistérios Dolorosos</strong>
                         </div>
@@ -181,9 +163,7 @@
                   </div>
                 </div>
                 <div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-sm">
-                  <a class="inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary font-label-md text-label-md px-space-lg py-space-md rounded-DEFAULT shadow hover:bg-primary-container transition-all" href="pages/terco-mariano.html">
-                    <span class="material-symbols-outlined text-[18px]">church</span>
-                    <span>Rezar o Santo Terço</span>
+                  <a class="inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary font-label-md text-label-md px-space-lg py-space-md rounded-DEFAULT shadow hover:bg-primary-container transition-all" href="pages/terco-mariano.html"> <span>Rezar o Santo Terço</span>
                   </a>
                   <span class="font-label-md text-label-md text-outline">Contemplação Diária</span>
                 </div>
@@ -203,21 +183,16 @@
                 <div>
                   <div class="flex items-center justify-between gap-space-sm mb-space-xs">
                     <span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">Promessa a Santa Faustina</span>
-                    <span class="font-body-sm text-body-sm text-outline flex items-center gap-1">
-                      <span class="material-symbols-outlined text-[16px]">schedule</span> ~10 min
+                    <span class="font-body-sm text-body-sm text-outline flex items-center gap-1"> ~10 min
                     </span>
                   </div>
                   <h3 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-primary mb-space-sm">Terço da Divina Misericórdia</h3>
-                  <p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
-                    Revelado por Nosso Senhor a Santa Maria Faustina Kowalska em 1935 como refúgio impetratório aos pecadores e moribundos: <em>“Pela recitação deste Terço agrada-Me dar tudo o que Me pedirem, se for conforme à Minha vontade.”</em>
+                  <p class="font-body-md text-body-md text-on-surface-variant mb-space-md">Revelado por Nosso Senhor a Santa Maria Faustina Kowalska em 1935 como refúgio impetratório aos pecadores e moribundos: <em>“Pela recitação deste Terço agrada-Me dar tudo o que Me pedirem, se for conforme à Minha vontade.”</em>
                   </p>
                   <!-- Citação Sacra da Promessa -->
                   <div class="bg-surface-container rounded-DEFAULT p-space-md mb-space-lg">
-                    <div class="flex items-start gap-space-sm">
-                      <span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">favorite</span>
-                      <div>
-                        <span class="font-quote-sacred text-quote-sacred text-primary block leading-relaxed italic">
-                          “Jesus, eu confio em Vós!”
+                    <div class="flex items-start gap-space-sm"> <div>
+                        <span class="font-quote-sacred text-quote-sacred text-primary block leading-relaxed italic">“Jesus, eu confio em Vós!”
                         </span>
                         <span class="font-body-sm text-body-sm text-on-surface-variant block mt-1">Eterno Pai, eu Vos ofereço o Corpo e Sangue, Alma e Divindade de Vosso diletíssimo Filho...</span>
                       </div>
@@ -225,13 +200,9 @@
                   </div>
                 </div>
                 <div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-sm">
-                  <a class="inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary font-label-md text-label-md px-space-lg py-space-md rounded-DEFAULT shadow hover:bg-primary-container transition-all" href="pages/terco-misericordia.html">
-                    <span class="material-symbols-outlined text-[18px]">church</span>
-                    <span>Rezar o Terço da Misericórdia</span>
+                  <a class="inline-flex items-center justify-center gap-space-xs bg-primary text-on-primary font-label-md text-label-md px-space-lg py-space-md rounded-DEFAULT shadow hover:bg-primary-container transition-all" href="pages/terco-misericordia.html"> <span>Rezar o Terço da Misericórdia</span>
                   </a>
-                  <a class="font-label-md text-label-md text-secondary hover:text-primary flex items-center gap-1 transition-colors" href="pages/terco-misericordia.html#promessas-misericordia">
-                    <span class="material-symbols-outlined text-[18px]">menu_book</span>
-                    <span class="hidden sm:inline">Diário de Santa Faustina</span>
+                  <a class="font-label-md text-label-md text-secondary hover:text-primary flex items-center gap-1 transition-colors" href="pages/terco-misericordia.html#promessas-misericordia"> <span class="hidden sm:inline">Diário de Santa Faustina</span>
                   </a>
                 </div>
               </div>
@@ -245,13 +216,10 @@
         <div class="max-w-7xl mx-auto px-margin">
           <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-md">
             <div>
-              <div class="inline-flex items-center gap-space-xs mb-space-xs text-secondary">
-                <span class="material-symbols-outlined text-[18px]">workspace_premium</span>
-                <span class="font-label-caps text-label-caps uppercase tracking-widest">Nuvem de Testemunhas</span>
+              <div class="inline-flex items-center gap-space-xs mb-space-xs text-secondary"> <span class="font-label-caps text-label-caps uppercase tracking-widest">Nuvem de Testemunhas</span>
               </div>
               <h2 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-primary">Galeria de Santos &amp; Doutores</h2>
-              <p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
-                Mestres espirituais da oração mística, teologia sagrada e zelo apostólico. Clique para contemplar a vida e preces.
+              <p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Mestres espirituais da oração mística, teologia sagrada e zelo apostólico. Clique para contemplar a vida e preces.
               </p>
             </div>
             <div class="hidden md:flex items-center gap-space-sm">
@@ -275,9 +243,7 @@
               <div class="p-space-md flex flex-col justify-between flex-grow">
                 <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Patrono da reconciliação, despojamento evangélico radical e amor incondicional a Cristo Crucificado.</p>
                 <div class="mt-space-md pt-space-sm flex items-center justify-between text-secondary">
-                  <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors">Ver biografia e oração</span>
-                  <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
-                </div>
+                  <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors">Ver biografia e oração</span> </div>
               </div>
             </div>
 
@@ -295,9 +261,7 @@
               <div class="p-space-md flex flex-col justify-between flex-grow">
                 <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Reformadora do Carmelo e mestra do Castelo Interior, definindo a oração como íntimo trato de amizade com Deus.</p>
                 <div class="mt-space-md pt-space-sm flex items-center justify-between text-secondary">
-                  <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors">Ver biografia e oração</span>
-                  <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
-                </div>
+                  <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors">Ver biografia e oração</span> </div>
               </div>
             </div>
 
@@ -315,9 +279,7 @@
               <div class="p-space-md flex flex-col justify-between flex-grow">
                 <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">O Pontífice do Terceiro Milênio que consagrou o mundo à Virgem Maria e instituiu os Mistérios Luminosos.</p>
                 <div class="mt-space-md pt-space-sm flex items-center justify-between text-secondary">
-                  <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors">Ver biografia e oração</span>
-                  <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
-                </div>
+                  <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors">Ver biografia e oração</span> </div>
               </div>
             </div>
 
@@ -335,9 +297,7 @@
               <div class="p-space-md flex flex-col justify-between flex-grow">
                 <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Padroeira universal das missões, ensinou o caminho da infância espiritual e a chuva de rosas do Céu.</p>
                 <div class="mt-space-md pt-space-sm flex items-center justify-between text-secondary">
-                  <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors">Ver biografia e oração</span>
-                  <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
-                </div>
+                  <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors">Ver biografia e oração</span> </div>
               </div>
             </div>
 
@@ -355,9 +315,7 @@
               <div class="p-space-md flex flex-col justify-between flex-grow">
                 <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Luz intelectual da Igreja, harmonizou fé e razão e compôs os solenes hinos do Santíssimo Sacramento.</p>
                 <div class="mt-space-md pt-space-sm flex items-center justify-between text-secondary">
-                  <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors">Ver biografia e oração</span>
-                  <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
-                </div>
+                  <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors">Ver biografia e oração</span> </div>
               </div>
             </div>
 
@@ -375,9 +333,7 @@
               <div class="p-space-md flex flex-col justify-between flex-grow">
                 <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Mensageira confidencial de Jesus para os últimos tempos, registrou as infinitas profundezas da Misericórdia divina.</p>
                 <div class="mt-space-md pt-space-sm flex items-center justify-between text-secondary">
-                  <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors">Ver biografia e oração</span>
-                  <span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
-                </div>
+                  <span class="font-label-md text-label-md text-primary group-hover:text-secondary transition-colors">Ver biografia e oração</span> </div>
               </div>
             </div>
           </div>
@@ -398,9 +354,7 @@
               <div class="lg:col-span-7 p-space-lg lg:p-12 flex flex-col justify-between">
                 <div>
                   <div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md">
-                    <div class="inline-flex items-center gap-space-xs bg-surface-container px-space-sm py-space-xs rounded-DEFAULT">
-                      <span class="material-symbols-outlined text-[16px] text-secondary">church</span>
-                      <span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Liturgia Diária</span>
+                    <div class="inline-flex items-center gap-space-xs bg-surface-container px-space-sm py-space-xs rounded-DEFAULT"> <span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Liturgia Diária</span>
                     </div>
                     <span class="font-label-md text-label-md text-on-surface-variant font-medium" id="liturgy-date-label">Segunda-feira da III Semana da Quaresma</span>
                   </div>
@@ -414,29 +368,22 @@
                   </div>
                   <!-- Versículo em Destaque Serifado -->
                   <blockquote class="my-space-md">
-                    <p class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-primary italic leading-relaxed" id="daily-verse-text">
-                      “Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.”
+                    <p class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-primary italic leading-relaxed" id="daily-verse-text">“Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.”
                     </p>
-                    <footer class="mt-space-sm font-label-md text-label-md text-secondary tracking-widest uppercase font-semibold" id="daily-verse-ref">
-                      — Evangelho segundo São Mateus 11, 28
+                    <footer class="mt-space-sm font-label-md text-label-md text-secondary tracking-widest uppercase font-semibold" id="daily-verse-ref">— Evangelho segundo São Mateus 11, 28
                     </footer>
                   </blockquote>
-                  <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mt-space-md">
-                    Neste tempo fecundo de Quaresma, Cristo não nos convida ao desespero das nossas fraquezas, mas ao refúgio seguro de Seu Coração manso e humilde. A verdadeira oração é o repouso da alma fatigada diante da glória imutável do Redentor.
+                  <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mt-space-md" id="liturgy-summary-text">Neste tempo fecundo de Quaresma, Cristo não nos convida ao desespero das nossas fraquezas, mas ao refúgio seguro de Seu Coração manso e humilde. A verdadeira oração é o repouso da alma fatigada diante da glória imutável do Redentor.
                   </p>
                 </div>
                 <div class="mt-space-lg pt-space-md flex flex-wrap items-center justify-between gap-space-md">
                   <div class="flex items-center gap-space-sm">
-                    <button class="inline-flex items-center gap-space-xs bg-primary text-on-primary font-label-md text-label-md px-space-md py-space-sm rounded-DEFAULT shadow hover:bg-primary-container transition-all" onclick="openLiturgyModal()" type="button">
-                      <span class="material-symbols-outlined text-[16px]">menu_book</span>
-                      <span>Leituras Completas da Missa</span>
+                    <button class="inline-flex items-center gap-space-xs bg-primary text-on-primary font-label-md text-label-md px-space-md py-space-sm rounded-DEFAULT shadow hover:bg-primary-container transition-all" onclick="openLiturgyModal()" type="button"> <span>Leituras Completas da Missa</span>
                     </button>
-                    <button class="inline-flex items-center gap-space-xs bg-surface-container font-label-md text-label-md text-primary px-space-md py-space-sm rounded-DEFAULT hover:bg-surface-container-high transition-colors" onclick="shareDailyVerse()" type="button">
-                      <span class="material-symbols-outlined text-[16px]">share</span>
-                      <span>Compartilhar</span>
+                    <button class="inline-flex items-center gap-space-xs bg-surface-container font-label-md text-label-md text-primary px-space-md py-space-sm rounded-DEFAULT hover:bg-surface-container-high transition-colors" onclick="shareDailyVerse()" type="button"> <span>Compartilhar</span>
                     </button>
                   </div>
-                  <span class="font-body-sm text-body-sm text-outline italic">Ano B · Ciclo II</span>
+                  <span class="font-body-sm text-body-sm text-outline italic" id="liturgy-meta-label">Ano B · Ciclo II</span>
                 </div>
               </div>
             </div>
@@ -454,28 +401,25 @@
               <h3 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-primary" id="modal-saint-name">São Tomás de Aquino</h3>
             </div>
             <button aria-label="Fechar modal" class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-surface-variant hover:text-primary transition-colors" onclick="closeSaintModal()" type="button">
-              <span class="material-symbols-outlined">close</span>
+              <span class="font-label-caps text-sm font-bold leading-none">I</span>
             </button>
           </div>
           <!-- Corpo do Modal -->
           <div class="p-space-lg overflow-y-auto space-y-space-md">
             <div>
               <h4 class="font-label-caps text-label-caps text-secondary uppercase tracking-widest mb-1">Importância para a Tradição Católica</h4>
-              <p class="font-body-md text-body-md text-on-surface-variant" id="modal-saint-bio">
-                Biografia e testemunho de santidade para a edificação espiritual dos fiéis católicos.
+              <p class="font-body-md text-body-md text-on-surface-variant" id="modal-saint-bio">Biografia e testemunho de santidade para a edificação espiritual dos fiéis católicos.
               </p>
             </div>
             <div class="p-space-md bg-surface-container rounded-DEFAULT">
               <h4 class="font-label-caps text-label-caps text-secondary uppercase tracking-widest mb-1">Oração Tradicional</h4>
-              <p class="font-quote-sacred text-quote-sacred text-primary italic" id="modal-saint-prayer">
-                Prece milenar preservada nos breviários e manuais de devoção da Igreja.
+              <p class="font-quote-sacred text-quote-sacred text-primary italic" id="modal-saint-prayer">Prece milenar preservada nos breviários e manuais de devoção da Igreja.
               </p>
             </div>
           </div>
           <!-- Rodapé do Modal -->
           <div class="p-space-md bg-surface-container-low flex justify-end gap-space-sm">
-            <button class="px-space-md py-space-sm bg-primary text-on-primary font-label-md text-label-md rounded-DEFAULT shadow hover:bg-primary-container transition-all" onclick="closeSaintModal()" type="button">
-              Concluir Meditação
+            <button class="px-space-md py-space-sm bg-primary text-on-primary font-label-md text-label-md rounded-DEFAULT shadow hover:bg-primary-container transition-all" onclick="closeSaintModal()" type="button">Concluir Meditação
             </button>
           </div>
         </div>
@@ -486,29 +430,27 @@
         <div class="bg-surface-container-lowest max-w-2xl w-full rounded-xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
           <div class="relative bg-primary text-on-primary p-space-lg flex items-center justify-between">
             <div>
-              <span class="font-label-caps text-label-caps text-secondary-fixed uppercase tracking-widest block">Liturgia da Palavra</span>
+              <span class="font-label-caps text-label-caps text-secondary-fixed uppercase tracking-widest block" id="liturgy-modal-subtitle">Liturgia da Palavra</span>
               <h3 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-primary" id="liturgy-modal-title">Evangelho &amp; Meditação do Dia</h3>
             </div>
             <button aria-label="Fechar leituras" class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-surface-variant hover:text-primary transition-colors" onclick="closeLiturgyModal()" type="button">
-              <span class="material-symbols-outlined">close</span>
+              <span class="font-label-caps text-sm font-bold leading-none">I</span>
             </button>
           </div>
-          <div class="p-space-lg overflow-y-auto space-y-space-md">
+          <div class="p-space-lg overflow-y-auto space-y-space-md" id="liturgy-modal-body">
             <div class="p-space-md bg-surface-container rounded-DEFAULT">
               <span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-1">Salmo Responsorial • Salmo 22(23)</span>
               <p class="font-quote-sacred text-quote-sacred text-primary italic">“O Senhor é o pastor que me conduz; não me falta coisa alguma.”</p>
             </div>
             <div>
               <span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-1">Proclamação do Evangelho (Mt 11, 28-30)</span>
-              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-                Naquele tempo, disse Jesus: “Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei. Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e encontrareis descanso para as vossas almas. Pois o meu jugo é suave e o meu fardo é leve.”
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Naquele tempo, disse Jesus: “Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei. Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e encontrareis descanso para as vossas almas. Pois o meu jugo é suave e o meu fardo é leve.”
               </p>
               <p class="font-label-caps text-label-caps text-primary uppercase tracking-widest mt-space-sm">Palavra da Salvação. — Glória a vós, Senhor.</p>
             </div>
           </div>
           <div class="p-space-md bg-surface-container-low flex justify-end gap-space-sm">
-            <button class="px-space-md py-space-sm bg-primary text-on-primary font-label-md text-label-md rounded-DEFAULT shadow hover:bg-primary-container transition-all" onclick="closeLiturgyModal()" type="button">
-              Fechar Leitura
+            <button class="px-space-md py-space-sm bg-primary text-on-primary font-label-md text-label-md rounded-DEFAULT shadow hover:bg-primary-container transition-all" onclick="closeLiturgyModal()" type="button">Fechar Leitura
             </button>
           </div>
         </div>
@@ -521,11 +463,10 @@
     <div class="h-[1px] w-full bg-gradient-to-r from-transparent via-secondary/30 to-transparent"></div>
     <div class="max-w-7xl mx-auto px-margin py-space-xl flex flex-col items-center text-center">
       <div class="flex items-center gap-space-xs text-secondary mb-space-sm">
-        <span class="material-symbols-outlined text-[20px]">church</span>
+        <span class="font-label-caps text-sm font-bold leading-none">I</span>
       </div>
       <span class="font-headline-md text-headline-md text-primary tracking-wide mb-space-xs">ORANTIBUS</span>
-      <p class="font-quote-sacred text-quote-sacred text-on-surface-variant max-w-2xl italic mb-space-lg">
-        “Orai sem cessar. Em tudo dai graças, porque esta é a vontade de Deus em Cristo Jesus para convosco.” — 1 Ts 5:17-18
+      <p class="font-quote-sacred text-quote-sacred text-on-surface-variant max-w-2xl italic mb-space-lg">“Orai sem cessar. Em tudo dai graças, porque esta é a vontade de Deus em Cristo Jesus para convosco.” — 1 Ts 5:17-18
       </p>
       <div class="flex flex-wrap justify-center gap-space-lg mb-space-lg">
         <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" data-path="inicio" href="index.html">Início</a>
@@ -541,8 +482,8 @@
   </footer>
 
   <script src="js/shared.js"></script>
-  <script>
-    const saintsData = {
+  <script src="js/liturgia-service.js"></script>
+  <script>const saintsData = {
       francisco: {
         name: "São Francisco de Assis",
         title: "O Pobrezinho de Assis (1181 - 1226)",
@@ -642,7 +583,7 @@
       }
     });
 
-    // Atualizar recomendação do dia e hora canônica
+    // Atualizar recomendação do dia, hora canônica e Liturgia Diária (API v3)
     document.addEventListener("DOMContentLoaded", function () {
       if (window.OrantibusShared) {
         const rec = window.OrantibusShared.getTodayMysteryRecommendation();
@@ -652,6 +593,9 @@
         if (recTitle) recTitle.textContent = rec.name;
         if (recDay) recDay.textContent = rec.shortDay;
         if (hourEl) hourEl.textContent = window.OrantibusShared.getCanonicalHour();
+      }
+      if (window.OrantibusLiturgia) {
+        window.OrantibusLiturgia.initHomeLiturgia();
       }
     });
   </script>

@@ -421,7 +421,7 @@ window.OrantibusRosaryEngine = (function () {
       const ping = document.getElementById("audio-ping-dot");
       if (isAudioPlaying) {
         if (btn) {
-          btn.innerHTML = '<span class="material-symbols-outlined text-[20px]">volume_up</span>';
+          btn.innerHTML = '<span class="font-label-caps text-sm font-bold">I</span>';
           btn.className = "w-10 h-10 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center hover:bg-secondary hover:text-on-secondary transition-colors";
         }
         if (ping) ping.classList.add("animate-ping");
@@ -448,7 +448,7 @@ window.OrantibusRosaryEngine = (function () {
         } catch (e) {}
       } else {
         if (btn) {
-          btn.innerHTML = '<span class="material-symbols-outlined text-[20px]">volume_off</span>';
+          btn.innerHTML = '<span class="font-label-caps text-sm font-bold">I</span>';
           btn.className = "w-10 h-10 rounded-full bg-surface-container text-outline flex items-center justify-center hover:bg-surface-container-high transition-colors";
         }
         if (ping) ping.classList.remove("animate-ping");

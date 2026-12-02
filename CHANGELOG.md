@@ -4,6 +4,41 @@ Todas as alterações realizadas durante a transformação do projeto inicial (*
 
 ---
 
+## [1.1.0] — 2026-12-02
+
+### Integração Real da API Liturgia Diária v3
+- **`js/shared.js`** *(atualizado)*:
+  - Adicionada a função centralizada `getLiturgicalDate(dateObj)`, que extrai e formata de forma padronizada `dia`, `mes` (`getMonth() + 1` com zero à esquerda) e `ano` para consumo de APIs litúrgicas.
+- **`js/liturgia-service.js`** *(adicionado)*:
+  - Criado o módulo `OrantibusLiturgia` integrado ao endpoint oficial `https://liturgia.up.railway.app/v3/?dia={dia}&mes={mes}&ano={ano}`.
+  - Implementado cache diário no `localStorage` (com limpeza automática de chaves de dias anteriores), timeout de segurança de 8s via `AbortController`, seleção da celebração principal (`principal: true`), higienização de símbolos decorativos vindos da API (`✠`) e formatação legível de números de versículos.
+  - Renderização automática no card **Liturgia Diária** (celebração do dia, trecho de destaque do Evangelho, referência bíblica, Oração Coleta, data e cor litúrgica) e no modal **Leituras Completas da Missa** (Oração Coleta, 1ª Leitura, Salmo Responsorial com refrão, 2ª Leitura quando aplicável e Evangelho completo).
+- **`index.html`** *(atualizado)*:
+  - Vinculados os IDs dinâmicos (`#liturgy-summary-text`, `#liturgy-meta-label`, `#liturgy-modal-subtitle`, `#liturgy-modal-body`) mantendo o texto anterior como fallback offline seguro, carregado `js/liturgia-service.js` e inicializado `OrantibusLiturgia.initHomeLiturgia()` no `DOMContentLoaded`.
+
+---
+
+## [1.0.2] — 2026-11-30
+
+### Remoção de Ícones/Símbolos Decorativos e Sinalização de Componentes de Ícone
+- **Todas as páginas HTML (`index.html`, `pages/*.html`) e scripts (`js/shared.js`, `js/rosario-engine.js`)** *(atualizados)*:
+  - Removidos todos os ícones inline decorativos (`material-symbols-outlined`) e símbolos ornamentais (`✦`, `❖`) que acompanhavam textos (ex.: *Sanctissimum Rosarium*, *Orações do Dia*, botões e títulos de seção), deixando apenas texto limpo.
+  - Nos componentes que representam espaços dedicados a ícones (botões de ação apenas com ícone, avatares, medalhões, caixas de destaque de mistério/promessas, botão de menu mobile, botão de fechar modal, sino devocional, reiniciar e ícone central do rodapé), foi inserida a letra **`I`** maiúscula para sinalizar onde os ícones definitivos serão aplicados.
+
+---
+
+## [1.0.1] — 2026-11-30
+
+### Refinamento da Identidade Visual no Cabeçalho
+- **`img/escudo-orantibus.svg`** *(adicionado)*:
+  - Criado escudo vetorial limpo (azul eclesiástico `#00254B` com filete e cruz latina dourada `#C6A45B`), removendo o texto redundante que vinha embutido na imagem anterior do cabeçalho.
+- **`css/style.css`** *(atualizado)*:
+  - Adicionadas as classes `.brand-wordmark` (fonte clássica `Cinzel` com espaçamento `0.14em`) e `.brand-subtitle` para o título **ORANTIBUS** e subtítulo **PORTAL LITÚRGICO**.
+- **`index.html` e `pages/*.html`** *(atualizados)*:
+  - Carregada a família tipográfica `Cinzel` via Google Fonts em todas as 6 páginas e substituída a imagem antiga do cabeçalho pelo escudo vetorial `escudo-orantibus.svg` acompanhado da tipografia sofisticada à direita.
+
+---
+
 ## [1.0.0] — 2026-11-29
 
 ### 1. Arquitetura Base e Design System Compartilhado
