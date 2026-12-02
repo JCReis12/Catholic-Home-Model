@@ -65,6 +65,28 @@ window.OrantibusShared = (function () {
     return MYSTERY_SCHEDULE[now.getDay()];
   }
 
+  function getLiturgicalDate(dateObj) {
+    const now = dateObj || new Date();
+    const diaInt = now.getDate();
+    const mesInt = now.getMonth() + 1;
+    const anoInt = now.getFullYear();
+
+    const dia = String(diaInt).padStart(2, "0");
+    const mes = String(mesInt).padStart(2, "0");
+    const ano = String(anoInt);
+
+    return {
+      dia,
+      mes,
+      ano,
+      diaInt,
+      mesInt,
+      anoInt,
+      isoKey: `${ano}-${mes}-${dia}`,
+      formattedBR: `${dia}/${mes}/${ano}`
+    };
+  }
+
   function getCanonicalHour(dateObj) {
     const hour = (dateObj || new Date()).getHours();
     if (hour >= 4 && hour < 6) return "Ofício das Leituras";
@@ -110,6 +132,7 @@ window.OrantibusShared = (function () {
 
   return {
     getTodayMysteryRecommendation,
+    getLiturgicalDate,
     getCanonicalHour,
     showToast
   };
