@@ -4,6 +4,22 @@ Todas as alterações realizadas durante a transformação do projeto inicial (*
 
 ---
 
+## [1.2.0] — 2026-12-02
+
+### Redesign Imersivo e Fluxo Completo do Santo Terço Mariano
+- **`js/rosario-data.js`** *(atualizado)*:
+  - Adicionada a oração `gloriaSimples` (PT/LA) para o Glória ao Pai das contas iniciais, preservando `gloria` (Glória + Jaculatória de Fátima) para o encerramento de cada dezena.
+- **`js/rosario-engine.js`** *(atualizado)*:
+  - Corrigido o ponto de partida da oração: o terço agora inicia sempre no **Sinal da Cruz** (seguido por Credo, Pai-Nosso inicial, 3 Ave-Marias, Glória ao Pai, os 5 Mistérios, Salve Rainha e Sinal da Cruz final — total de 74 passos completos).
+  - Inserida a etapa de **Tela de Anúncio do Mistério** (`isAnnouncement: true`) antes das contas de cada um dos 5 mistérios (*"Neste [primeiro..quinto] mistério [grupo], contemplamos: [Título]"*), ocultando a barra de contas no topo durante o anúncio e removendo completamente o texto central ao avançar para o Pai-Nosso.
+  - Adicionada renderização dinâmica das bolinhas simples clicáveis no topo da imagem (`renderDots`), gerenciamento do painel lateral `<aside>` recolhido por padrão (`togglePrayerAside`) e atalhos de teclado (`←`, `→`, `O` e `Esc`).
+- **`pages/terco-mariano-oracao.html` e `pages/terco-mariano-contemplativo.html`** *(redesenhados)*:
+  - Removida a poluição visual (player de áudio, cards múltiplos, texto bíblico/fruto sobre a obra sacra), dando protagonismo à imagem ocupando ~90% da tela (`h-[calc(100vh-80px)]`).
+  - Adicionada a pílula superior central com a oração da vez + fileira minimalista de contas circulares sobre a imagem limpa.
+  - Movida a oração escrita (com alternância Português/Latim, meditação do mistério e navegação de etapas) para um `<aside>` lateral expansível que inicia fechado por padrão.
+
+---
+
 ## [1.1.0] — 2026-12-02
 
 ### Integração Real da API Liturgia Diária v3
