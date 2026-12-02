@@ -316,17 +316,26 @@ window.OrantibusRosaryEngine = (function () {
       // Cabeçalho / pill do grupo
       setText("header-group-pill", groupData.name);
 
-      // Imagem sacra de fundo (limpa, protagonista)
+      // Imagem sacra de fundo ou marcador descritivo (limpo, protagonista)
       const imgEl = document.getElementById("mystery-artwork");
       const targetImgSrc = mystery ? mystery.image : groupData.coverImage;
       const targetImgAlt = mystery ? mystery.title : groupData.name;
-      if (imgEl && imgEl.src !== targetImgSrc) {
+      if (imgEl && targetImgSrc && imgEl.src !== targetImgSrc) {
         imgEl.style.opacity = "0.75";
         imgEl.src = targetImgSrc;
         imgEl.alt = targetImgAlt;
         requestAnimationFrame(() => {
           imgEl.style.opacity = "1";
         });
+      }
+
+      const artworkLabelEl = document.getElementById("mystery-artwork-label");
+      const targetPlaceholder = mystery
+        ? mystery.imagePlaceholder || `Imagem: ${mystery.title}`
+        : groupData.coverPlaceholder || `Imagem dos ${groupData.name}`;
+      if (artworkLabelEl) {
+        artworkLabelEl.textContent = targetPlaceholder;
+        artworkLabelEl.classList.toggle("opacity-0", Boolean(step.isAnnouncement));
       }
 
       // Alternância entre Tela de Anúncio do Mistério vs Tela de Oração/Contas

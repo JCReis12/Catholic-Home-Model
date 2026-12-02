@@ -84,7 +84,7 @@ window.OrantibusRosaryData = {
       icon: "wb_sunny",
       latinSubtitle: "Gaudiosa • A Alegria da Encarnação",
       intention: "Pela Santificação das Famílias e Paz no Mundo",
-      coverImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuBhyawhXz9bryIajNGtDhKblC1A2GHuyiXbQhYM0FLN3mDfShdJTPSaqtffCTZI9e6HCWEjb-4Iia7LnIKBqLS1f2kf3e1QROr2zvhW9XHtHGiNpkggKUtYxXmYN12yXuAEkqy4fiTlff-iSUJ-AsgHdmXavQpXBkzadwCl63cM6-a8T9J7hwJdDGdRGgYZC3hxLKtbRzxu6cJgvmieaOQVkl4sUq0MmCkIUMVJLUvy",
+      coverPlaceholder: "Imagem dos Mistérios Gozosos",
       mysteries: [
         {
           roman: "I",
@@ -101,7 +101,7 @@ window.OrantibusRosaryData = {
           guidance: "Consagre cada Ave-Maria pelo abandono confiante à Providência. Reze em silêncio interior, fixando seu olhar nos gestos luminosos de Maria Santíssima e São Gabriel.",
           artworkCaption: "Fra Angelico — c. 1438",
           artworkTitle: "Fra Angelico • A Anunciação (c. 1438)",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBhyawhXz9bryIajNGtDhKblC1A2GHuyiXbQhYM0FLN3mDfShdJTPSaqtffCTZI9e6HCWEjb-4Iia7LnIKBqLS1f2kf3e1QROr2zvhW9XHtHGiNpkggKUtYxXmYN12yXuAEkqy4fiTlff-iSUJ-AsgHdmXavQpXBkzadwCl63cM6-a8T9J7hwJdDGdRGgYZC3hxLKtbRzxu6cJgvmieaOQVkl4sUq0MmCkIUMVJLUvy"
+          imagePlaceholder: "Imagem: Gaudiosa • A Alegria da Encarnação"
         },
         {
           roman: "II",
@@ -118,7 +118,7 @@ window.OrantibusRosaryData = {
           guidance: "Ofereça esta dezena por todos os que necessitam de amparo e consolo, pedindo a Maria um coração atento às necessidades dos outros.",
           artworkCaption: "Arte Sacra Renascentista",
           artworkTitle: "A Visitação de Maria a Isabel",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBARlETN3-RzYyX9EkkuGW1UyBFcqcLr5sWiCxAa9s0p8L9FUEO9r-2--DfE1lCc5RtwbOUof2Qe8RNKnXyFmdoOM1q_4IIv2rGxEZuaQYxko3ryQw2PR-OtSYP8i3BcGqTX0PAE2mTxwwK8eh1kQOeks0ckLh_zZsQ7RhwxAXd4XJZUK9x0DTrLhBC9zHLbEzV2VVLOopQ2GIRIr-hrwIsqm8fwJeJ8XPvZeb4HIYE"
+          imagePlaceholder: "Imagem: A Visitação de Nossa Senhora a sua prima Santa Isabel"
         },
         {
           roman: "III",
@@ -135,7 +135,7 @@ window.OrantibusRosaryData = {
           guidance: "A cada Ave-Maria, adore o Menino Jesus nos braços de Maria e peça a graça da simplicidade e do desapego dos bens terrenos.",
           artworkCaption: "Arte Sacra Clássica",
           artworkTitle: "Natividade do Senhor em Belém",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDqtnvI2DGxzduYhhcQaX_Pc6PFNPa8HC4tAWo6Mf9QVYQTcxLITom_ZiWeBkEF_gfIRkXdOouZoffo7EEF5civkowbt9xoFprkusYWSuT8gjWQHoN9Qm_Ptd9D3UTPfSDbl8UE6uOURG66K-8Ahy9-xB2-ATIJ6kUCzeqwizsRDojfh-C9dPWnB9HIPsy1z8x5TdEP9jtQuAMewfaaidNKwA_5gcn3I6z3cz51X4N8"
+          imagePlaceholder: "Imagem: O Nascimento de Nosso Senhor Jesus Cristo em Belém"
         },
         {
           roman: "IV",
@@ -152,7 +152,7 @@ window.OrantibusRosaryData = {
           guidance: "Consagre sua vida, sua família e seus projetos a Deus Pai, unindo sua oferta à de Cristo no Templo.",
           artworkCaption: "Tradição Pictórica Sacra",
           artworkTitle: "Apresentação de Jesus no Templo",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCm6p55yarn5Zf671By00hrrHMInBLcqcjKkaqjPlgpp1p8gQtEZMCtnwAcHX3w9T7m_6pog-lkGqDballEziAno9GvE0DygKqrztxgv8evrIw1GNpZ30LytEnsSsKroG0uvJ8OH-BjCaO2xjVu0Sb-b4Z2leihCTFEfs8IgVN3ejXOMuvWRFkToDOWQP9cttgRh3ydESgAuEuDakB6QrkBJgTCbCX5geWga1LvpzsA"
+          imagePlaceholder: "Imagem: A Apresentação do Menino Jesus no Templo"
         },
         {
           roman: "V",
@@ -169,7 +169,7 @@ window.OrantibusRosaryData = {
           guidance: "Reze esta última dezena pedindo a graça de nunca nos afastarmos de Jesus e de reencontrá-Lo sempre na oração e nos sacramentos.",
           artworkCaption: "Iconografia Mariana Clássica",
           artworkTitle: "O Encontro de Jesus entre os Doutores",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBARlETN3-RzYyX9EkkuGW1UyBFcqcLr5sWiCxAa9s0p8L9FUEO9r-2--DfE1lCc5RtwbOUof2Qe8RNKnXyFmdoOM1q_4IIv2rGxEZuaQYxko3ryQw2PR-OtSYP8i3BcGqTX0PAE2mTxwwK8eh1kQOeks0ckLh_zZsQ7RhwxAXd4XJZUK9x0DTrLhBC9zHLbEzV2VVLOopQ2GIRIr-hrwIsqm8fwJeJ8XPvZeb4HIYE"
+          imagePlaceholder: "Imagem: A Perda e o Encontro do Menino Jesus no Templo"
         }
       ]
     },
@@ -183,7 +183,7 @@ window.OrantibusRosaryData = {
       icon: "lightbulb",
       latinSubtitle: "Luminosa • A Luz da Vida Pública",
       intention: "Pela Evangelização, Vocações e Adoração Eucarística",
-      coverImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuDgeCUzAOwzqTdY8xn5oRIBROR8l3IYfsWGpZu444HgBTd56pmjmDrBb-1nGjHFd3h3gJMt478JhVcrdLYConAVaGc1wcsTs9sZbZmU3zmV1C9aVhSBXzNqrIWZMN7p7lzSSd5_rZR5k4Fc_D9dJ9sMxkBtltDrncCEr1PKsoAQa6RE2c09KEmoeWjHSbIyUA9vyqJz_AiverATqq2P47l-9lxrPtAPmYc4gEMjdj9E",
+      coverPlaceholder: "Imagem dos Mistérios Luminosos",
       mysteries: [
         {
           roman: "I",
@@ -200,7 +200,7 @@ window.OrantibusRosaryData = {
           guidance: "Agradeça o dom do seu Batismo e peça a renovação do Espírito Santo em sua vida cristã.",
           artworkCaption: "Arte Sacra Barroca",
           artworkTitle: "O Batismo no Rio Jordão",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDgeCUzAOwzqTdY8xn5oRIBROR8l3IYfsWGpZu444HgBTd56pmjmDrBb-1nGjHFd3h3gJMt478JhVcrdLYConAVaGc1wcsTs9sZbZmU3zmV1C9aVhSBXzNqrIWZMN7p7lzSSd5_rZR5k4Fc_D9dJ9sMxkBtltDrncCEr1PKsoAQa6RE2c09KEmoeWjHSbIyUA9vyqJz_AiverATqq2P47l-9lxrPtAPmYc4gEMjdj9E"
+          imagePlaceholder: "Imagem: Luminosa • A Luz da Vida Pública"
         },
         {
           roman: "II",
@@ -217,7 +217,7 @@ window.OrantibusRosaryData = {
           guidance: "Apresente a Nossa Senhora as faltas e necessidades da sua casa, confiando plenamente na sua intercessão.",
           artworkCaption: "Pintura Sacra Clássica",
           artworkTitle: "As Bodas de Caná",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDgeCUzAOwzqTdY8xn5oRIBROR8l3IYfsWGpZu444HgBTd56pmjmDrBb-1nGjHFd3h3gJMt478JhVcrdLYConAVaGc1wcsTs9sZbZmU3zmV1C9aVhSBXzNqrIWZMN7p7lzSSd5_rZR5k4Fc_D9dJ9sMxkBtltDrncCEr1PKsoAQa6RE2c09KEmoeWjHSbIyUA9vyqJz_AiverATqq2P47l-9lxrPtAPmYc4gEMjdj9E"
+          imagePlaceholder: "Imagem: A Autorrevelação de Jesus nas Bodas de Caná"
         },
         {
           roman: "III",
@@ -234,7 +234,7 @@ window.OrantibusRosaryData = {
           guidance: "Peça perdão pelas próprias falhas e reze pela conversão de todos os corações distantes de Deus.",
           artworkCaption: "Tradição Evangélica",
           artworkTitle: "O Anúncio do Reino de Deus",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAmyjs9l-SoQq_P4hKXWsWee2iVsfDCTDtgK01bUDhZhcllaCnd_P6eK1MW8eA1qlhe2NJzBjBJR4UOdLxkBdOMD30tP1AbUvE_dl27nT3W2eOfxjSqddW2U_RLcZ5qKYBiZV8iqE43Grhs4OPvQEJ0kHn8gK2R_D3z4b5avSjFCIpRrNzcYL3dSVGWulmVErWRwa8F94hpfCLWCVC4z0S9pTQBECXDfMQYf-Z4SHpt"
+          imagePlaceholder: "Imagem: O Anúncio do Reino de Deus com o Convite à Conversão"
         },
         {
           roman: "IV",
@@ -251,7 +251,7 @@ window.OrantibusRosaryData = {
           guidance: "Reze em recolhimento, pedindo olhos de fé para reconhecer a glória de Deus mesmo nas provações.",
           artworkCaption: "Arte Sacra Clássica",
           artworkTitle: "A Transfiguração no Monte Tabor",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA1jZOkr5iT7-MgyaUEXhrUN0tO-xbs2_rUI-kvDwJAdrFeRslODNvQwsgt38wc08bUOMTzC8C7z18YtLLMUJGNegXI6Bsh4iHa7o4d90mOX9Gf876EiCgIm8B8UhW6dajmiN20dotmZ_LK8Ns45CBaicY6MssvXHk0tIQAevqzfXCNjUBTiEl_tH6zbP_mxL64lbnHPq9Ohuhrp_5qBuM8bGudmC8YVGkKlBm0XT_0"
+          imagePlaceholder: "Imagem: A Transfiguração de Nosso Senhor no Monte Tabor"
         },
         {
           roman: "V",
@@ -268,7 +268,7 @@ window.OrantibusRosaryData = {
           guidance: "Ofereça esta dezena em adoração a Jesus Sacramentado e pelos sacerdotes da Santa Igreja.",
           artworkCaption: "Arte Sacra Eucarística",
           artworkTitle: "A Instituição da Eucaristia",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDgeCUzAOwzqTdY8xn5oRIBROR8l3IYfsWGpZu444HgBTd56pmjmDrBb-1nGjHFd3h3gJMt478JhVcrdLYConAVaGc1wcsTs9sZbZmU3zmV1C9aVhSBXzNqrIWZMN7p7lzSSd5_rZR5k4Fc_D9dJ9sMxkBtltDrncCEr1PKsoAQa6RE2c09KEmoeWjHSbIyUA9vyqJz_AiverATqq2P47l-9lxrPtAPmYc4gEMjdj9E"
+          imagePlaceholder: "Imagem: A Instituição da Sagrada Eucaristia"
         }
       ]
     },
@@ -282,7 +282,7 @@ window.OrantibusRosaryData = {
       icon: "filter_drama",
       latinSubtitle: "Dolorosa • A Paixão e Redenção",
       intention: "Pela Conversão dos Pecadores e Alívio dos que Sofrem",
-      coverImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuDuTtoNUFMuKulNhoATfxj_jnAEbaSo6UUTR--7nOrjW9Pe9IjNFKCCStBmB_4NL6ZDUpee2XcSittOSqAN8WBfm7BlIgSKJkDcQy9BNbDlcZKoHBnYFn1-_KNSdrcsEywqMpn_KMDaRUhT9hLL-0eojo4yHzS-uMHOBV9ruNjEXQ-yUYGCG6t5X6I2SQI95QvZo_DjEVadbm3ShMZBdeFJI6jU6Jws9PtolVZCXEO5",
+      coverPlaceholder: "Imagem dos Mistérios Dolorosos",
       mysteries: [
         {
           roman: "I",
@@ -299,7 +299,7 @@ window.OrantibusRosaryData = {
           guidance: "Una suas dores e angústias à oração de Cristo no Getsêmani, dizendo com Ele: faça-se a Vossa vontade.",
           artworkCaption: "Arte Sacra Renascentista",
           artworkTitle: "Agonia de Cristo no Getsêmani",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDuTtoNUFMuKulNhoATfxj_jnAEbaSo6UUTR--7nOrjW9Pe9IjNFKCCStBmB_4NL6ZDUpee2XcSittOSqAN8WBfm7BlIgSKJkDcQy9BNbDlcZKoHBnYFn1-_KNSdrcsEywqMpn_KMDaRUhT9hLL-0eojo4yHzS-uMHOBV9ruNjEXQ-yUYGCG6t5X6I2SQI95QvZo_DjEVadbm3ShMZBdeFJI6jU6Jws9PtolVZCXEO5"
+          imagePlaceholder: "Imagem: Dolorosa • A Paixão e Redenção"
         },
         {
           roman: "II",
@@ -316,7 +316,7 @@ window.OrantibusRosaryData = {
           guidance: "Ofereça esta dezena em reparação pelos pecados contra a pureza e pela santificação do corpo, templo do Espírito Santo.",
           artworkCaption: "Arte Sacra Clássica",
           artworkTitle: "A Flagelação do Senhor",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDuTtoNUFMuKulNhoATfxj_jnAEbaSo6UUTR--7nOrjW9Pe9IjNFKCCStBmB_4NL6ZDUpee2XcSittOSqAN8WBfm7BlIgSKJkDcQy9BNbDlcZKoHBnYFn1-_KNSdrcsEywqMpn_KMDaRUhT9hLL-0eojo4yHzS-uMHOBV9ruNjEXQ-yUYGCG6t5X6I2SQI95QvZo_DjEVadbm3ShMZBdeFJI6jU6Jws9PtolVZCXEO5"
+          imagePlaceholder: "Imagem: A Flagelação de Nosso Senhor Jesus Cristo"
         },
         {
           roman: "III",
@@ -333,7 +333,7 @@ window.OrantibusRosaryData = {
           guidance: "Peça a graça de vencer o orgulho, a vaidade e os maus pensamentos, coroando Cristo como Rei da sua mente.",
           artworkCaption: "Arte Sacra Clássica",
           artworkTitle: "A Coroação de Espinhos",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDuTtoNUFMuKulNhoATfxj_jnAEbaSo6UUTR--7nOrjW9Pe9IjNFKCCStBmB_4NL6ZDUpee2XcSittOSqAN8WBfm7BlIgSKJkDcQy9BNbDlcZKoHBnYFn1-_KNSdrcsEywqMpn_KMDaRUhT9hLL-0eojo4yHzS-uMHOBV9ruNjEXQ-yUYGCG6t5X6I2SQI95QvZo_DjEVadbm3ShMZBdeFJI6jU6Jws9PtolVZCXEO5"
+          imagePlaceholder: "Imagem: A Coroação de Espinhos de Nosso Senhor"
         },
         {
           roman: "IV",
@@ -350,7 +350,7 @@ window.OrantibusRosaryData = {
           guidance: "Reze por todos os que carregam cruzes pesadas de enfermidade, luto ou desânimo, pedindo fortaleza.",
           artworkCaption: "Arte Sacra da Via Crucis",
           artworkTitle: "Jesus a Caminho do Calvário",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDuTtoNUFMuKulNhoATfxj_jnAEbaSo6UUTR--7nOrjW9Pe9IjNFKCCStBmB_4NL6ZDUpee2XcSittOSqAN8WBfm7BlIgSKJkDcQy9BNbDlcZKoHBnYFn1-_KNSdrcsEywqMpn_KMDaRUhT9hLL-0eojo4yHzS-uMHOBV9ruNjEXQ-yUYGCG6t5X6I2SQI95QvZo_DjEVadbm3ShMZBdeFJI6jU6Jws9PtolVZCXEO5"
+          imagePlaceholder: "Imagem: Jesus Carrega a Cruz até o Monte Calvário"
         },
         {
           roman: "V",
@@ -367,7 +367,7 @@ window.OrantibusRosaryData = {
           guidance: "Ao pé da Cruz, ao lado de Maria e São João, agradeça a redenção e reze pelos agonizantes.",
           artworkCaption: "Arte Sacra do Calvário",
           artworkTitle: "A Crucificação no Monte Calvário",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDuTtoNUFMuKulNhoATfxj_jnAEbaSo6UUTR--7nOrjW9Pe9IjNFKCCStBmB_4NL6ZDUpee2XcSittOSqAN8WBfm7BlIgSKJkDcQy9BNbDlcZKoHBnYFn1-_KNSdrcsEywqMpn_KMDaRUhT9hLL-0eojo4yHzS-uMHOBV9ruNjEXQ-yUYGCG6t5X6I2SQI95QvZo_DjEVadbm3ShMZBdeFJI6jU6Jws9PtolVZCXEO5"
+          imagePlaceholder: "Imagem: A Crucificação e Morte de Nosso Senhor Jesus Cristo"
         }
       ]
     },
@@ -381,7 +381,7 @@ window.OrantibusRosaryData = {
       icon: "workspace_premium",
       latinSubtitle: "Gloriosa • O Triunfo da Ressurreição",
       intention: "Pelo Aumento da Fé, Esperança e Triunfo da Igreja",
-      coverImage: "https://lh3.googleusercontent.com/aida-public/AB6AXuA1jZOkr5iT7-MgyaUEXhrUN0tO-xbs2_rUI-kvDwJAdrFeRslODNvQwsgt38wc08bUOMTzC8C7z18YtLLMUJGNegXI6Bsh4iHa7o4d90mOX9Gf876EiCgIm8B8UhW6dajmiN20dotmZ_LK8Ns45CBaicY6MssvXHk0tIQAevqzfXCNjUBTiEl_tH6zbP_mxL64lbnHPq9Ohuhrp_5qBuM8bGudmC8YVGkKlBm0XT_0",
+      coverPlaceholder: "Imagem dos Mistérios Gloriosos",
       mysteries: [
         {
           roman: "I",
@@ -398,7 +398,7 @@ window.OrantibusRosaryData = {
           guidance: "Reze com alegria pascal, pedindo uma fé firme e inabalável na presença viva de Jesus Ressuscitado.",
           artworkCaption: "Alta Renascença Italiana",
           artworkTitle: "A Ressurreição de Nosso Senhor",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA1jZOkr5iT7-MgyaUEXhrUN0tO-xbs2_rUI-kvDwJAdrFeRslODNvQwsgt38wc08bUOMTzC8C7z18YtLLMUJGNegXI6Bsh4iHa7o4d90mOX9Gf876EiCgIm8B8UhW6dajmiN20dotmZ_LK8Ns45CBaicY6MssvXHk0tIQAevqzfXCNjUBTiEl_tH6zbP_mxL64lbnHPq9Ohuhrp_5qBuM8bGudmC8YVGkKlBm0XT_0"
+          imagePlaceholder: "Imagem: Gloriosa • O Triunfo da Ressurreição"
         },
         {
           roman: "II",
@@ -415,7 +415,7 @@ window.OrantibusRosaryData = {
           guidance: "Eleve o coração às realidades do alto, pedindo a virtude da esperança em meio às peregrinações deste mundo.",
           artworkCaption: "Arte Sacra Clássica",
           artworkTitle: "A Ascensão do Senhor aos Céus",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA1jZOkr5iT7-MgyaUEXhrUN0tO-xbs2_rUI-kvDwJAdrFeRslODNvQwsgt38wc08bUOMTzC8C7z18YtLLMUJGNegXI6Bsh4iHa7o4d90mOX9Gf876EiCgIm8B8UhW6dajmiN20dotmZ_LK8Ns45CBaicY6MssvXHk0tIQAevqzfXCNjUBTiEl_tH6zbP_mxL64lbnHPq9Ohuhrp_5qBuM8bGudmC8YVGkKlBm0XT_0"
+          imagePlaceholder: "Imagem: A Ascensão de Nosso Senhor Jesus Cristo aos Céus"
         },
         {
           roman: "III",
@@ -432,7 +432,7 @@ window.OrantibusRosaryData = {
           guidance: "Invoque o Espírito Santo sobre a Igreja, sobre sua família e sobre suas decisões diárias.",
           artworkCaption: "Arte Sacra de Pentecostes",
           artworkTitle: "A Vinda do Espírito Santo",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA1jZOkr5iT7-MgyaUEXhrUN0tO-xbs2_rUI-kvDwJAdrFeRslODNvQwsgt38wc08bUOMTzC8C7z18YtLLMUJGNegXI6Bsh4iHa7o4d90mOX9Gf876EiCgIm8B8UhW6dajmiN20dotmZ_LK8Ns45CBaicY6MssvXHk0tIQAevqzfXCNjUBTiEl_tH6zbP_mxL64lbnHPq9Ohuhrp_5qBuM8bGudmC8YVGkKlBm0XT_0"
+          imagePlaceholder: "Imagem: A Descida do Espírito Santo sobre Nossa Senhora e os Apóstolos"
         },
         {
           roman: "IV",
@@ -449,7 +449,7 @@ window.OrantibusRosaryData = {
           guidance: "Peça a Nossa Senhora a graça de uma vida santa e de uma morte serena na amizade de Deus.",
           artworkCaption: "Arte Sacra Mariana",
           artworkTitle: "A Assunção da Virgem Maria",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCm6p55yarn5Zf671By00hrrHMInBLcqcjKkaqjPlgpp1p8gQtEZMCtnwAcHX3w9T7m_6pog-lkGqDballEziAno9GvE0DygKqrztxgv8evrIw1GNpZ30LytEnsSsKroG0uvJ8OH-BjCaO2xjVu0Sb-b4Z2leihCTFEfs8IgVN3ejXOMuvWRFkToDOWQP9cttgRh3ydESgAuEuDakB6QrkBJgTCbCX5geWga1LvpzsA"
+          imagePlaceholder: "Imagem: A Assunção de Nossa Senhora em Corpo e Alma ao Céu"
         },
         {
           roman: "V",
@@ -466,7 +466,7 @@ window.OrantibusRosaryData = {
           guidance: "Consagre sua vida à Rainha do Céu e da Terra, agradecendo todas as graças recebidas ao longo deste Terço.",
           artworkCaption: "Alta Renascença Italiana",
           artworkTitle: "A Coroação da Virgem Maria",
-          image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA1jZOkr5iT7-MgyaUEXhrUN0tO-xbs2_rUI-kvDwJAdrFeRslODNvQwsgt38wc08bUOMTzC8C7z18YtLLMUJGNegXI6Bsh4iHa7o4d90mOX9Gf876EiCgIm8B8UhW6dajmiN20dotmZ_LK8Ns45CBaicY6MssvXHk0tIQAevqzfXCNjUBTiEl_tH6zbP_mxL64lbnHPq9Ohuhrp_5qBuM8bGudmC8YVGkKlBm0XT_0"
+          imagePlaceholder: "Imagem: A Coroação de Nossa Senhora como Rainha do Céu e da Terra"
         }
       ]
     }

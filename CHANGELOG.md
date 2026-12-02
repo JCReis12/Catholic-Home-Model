@@ -4,6 +4,18 @@ Todas as alterações realizadas durante a transformação do projeto inicial (*
 
 ---
 
+## [1.2.1] — 2026-12-02
+
+### Substituição das Imagens Externas por Marcadores Descritivos
+- **`index.html`** *(atualizado)*:
+  - Removidas todas as 10 imagens externas (`lh3.googleusercontent.com`) do Hero, cards de devoções, Galeria de Santos e Liturgia Diária, substituídas por quadros descritivos em destaque (*"Imagem da Virgem Maria em Oração"*, *"Imagem de São Francisco de Assis"*, etc.) preservando as proporções do layout.
+- **`pages/terco-mariano.html`, `pages/terco-misericordia.html`, `pages/terco-mariano-oracao.html` e `pages/terco-mariano-contemplativo.html`** *(atualizados)*:
+  - Substituídas todas as imagens externas por marcadores textuais indicando exatamente qual arte sacra deve ser inserida em cada espaço (mantido apenas o escudo vetorial `img/escudo-orantibus.svg` no cabeçalho).
+- **`js/rosario-data.js` e `js/rosario-engine.js`** *(atualizados)*:
+  - Substituídas todas as URLs externas de `coverImage` e `image` por `coverPlaceholder` e `imagePlaceholder`, atualizando dinamicamente `#mystery-artwork-label` durante o Terço Mariano (e ocultando o marcador na tela de anúncio do mistério para evitar sobreposição).
+
+---
+
 ## [1.2.0] — 2026-12-02
 
 ### Redesign Imersivo e Fluxo Completo do Santo Terço Mariano
