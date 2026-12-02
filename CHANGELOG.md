@@ -4,6 +4,15 @@ Todas as alterações realizadas durante a transformação do projeto inicial (*
 
 ---
 
+## [1.2.5] — 2026-12-02
+
+### Ícones Sacros dos Mistérios e Limpeza Visual dos Cards
+- **`pages/terco-mariano.html`** *(atualizado)*:
+  - Removido o gradiente branco inferior sobre a área das imagens dos 4 grupos de mistérios, deixando o espaço das obras totalmente limpo.
+  - Substituídos os marcadores `"I"` por ícones vetoriais uniformes em SVG (`text-secondary`) inspirados nos modelos fornecidos: **Estrela de Belém** (Gozosos), **Cálice e Hóstia com Cruz** (Luminosos), **Coroa de Espinhos** (Dolorosos), **Coroa Real com Cruz** (Gloriosos) e **Terço/Cruz** no banner de indicação canônica do dia.
+
+---
+
 ## [1.2.4] — 2026-12-02
 
 ### Moldura Clássica Dourada no Hero Principal
