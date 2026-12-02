@@ -1,128 +1,206 @@
-// ORANTIBUS — Motor de Progressão do Santo Terço Mariano
-// Compartilhado entre terco-mariano-oracao.html e terco-mariano-contemplativo.html
+// ORANTIBUS — Motor Imersivo de Progressão do Santo Terço Mariano
+// Fluxo: Sinal da Cruz -> Credo -> Preliminares -> 5 Mistérios (Anúncio + Contas) -> Salve Rainha -> Sinal da Cruz
 
 window.OrantibusRosaryEngine = (function () {
+  const ORDINAL_WORDS = ["primeiro", "segundo", "terceiro", "quarto", "quinto"];
+
   function buildSequence(groupData) {
+    const groupAdjectiveLower = (groupData.shortName || "gozoso").toLowerCase();
     const steps = [
       {
         stageId: "sinal",
         stageIndex: 0,
-        mysteryIndex: 0,
+        mysteryIndex: -1,
+        isAnnouncement: false,
         prayerKey: "sinalDaCruz",
-        decadeLabel: "Orações Iniciais",
-        heading: "Sinal da Santa Cruz",
-        counterLabel: "Rito Inicial",
-        beadNum: 1,
-        beadMax: 1,
-        isAveDecade: false,
-        nextHint: "Próximo: Credo Apostólico"
+        pillPrompt: "Faça o Sinal da Cruz",
+        asideTitle: "Sinal da Santa Cruz",
+        asideSubtitle: "Orações Iniciais",
+        dotsLabels: ["Sinal da Cruz"],
+        dotIndex: 0,
+        nextLabel: "Avançar"
       },
       {
         stageId: "credo",
         stageIndex: 1,
-        mysteryIndex: 0,
+        mysteryIndex: -1,
+        isAnnouncement: false,
         prayerKey: "credo",
-        decadeLabel: "Orações Iniciais",
-        heading: "Símbolo dos Apóstolos",
-        counterLabel: "Profissão de Fé",
-        beadNum: 1,
-        beadMax: 1,
-        isAveDecade: false,
-        nextHint: "Próximo: Pai Nosso & 3 Ave Marias"
-      },
-      {
-        stageId: "preliminares",
-        stageIndex: 2,
-        mysteryIndex: 0,
-        prayerKey: "paiNosso",
-        decadeLabel: "Contas Iniciais",
-        heading: "Pai Nosso Inicial",
-        counterLabel: "Preliminar",
-        beadNum: 1,
-        beadMax: 4,
-        isAveDecade: false,
-        nextHint: "Próximo: 3 Ave Marias (Fé, Esperança, Caridade)"
+        pillPrompt: "Reze o Credo",
+        asideTitle: "Símbolo dos Apóstolos (Credo)",
+        asideSubtitle: "Orações Iniciais",
+        dotsLabels: ["Credo"],
+        dotIndex: 0,
+        nextLabel: "Avançar"
       }
     ];
+
+    const prelimLabels = [
+      "Pai-Nosso Inicial",
+      "1ª Ave-Maria (pelo aumento da Fé)",
+      "2ª Ave-Maria (pelo aumento da Esperança)",
+      "3ª Ave-Maria (pelo aumento da Caridade)",
+      "Glória ao Pai"
+    ];
+
+    steps.push({
+      stageId: "preliminares",
+      stageIndex: 2,
+      mysteryIndex: -1,
+      isAnnouncement: false,
+      prayerKey: "paiNosso",
+      pillPrompt: "Reze um Pai-Nosso",
+      asideTitle: "Pai-Nosso Inicial",
+      asideSubtitle: "Contas Iniciais • 1 de 5",
+      dotsLabels: prelimLabels,
+      dotIndex: 0,
+      nextLabel: "Avançar"
+    });
 
     const virtues = ["pelo aumento da Fé", "pelo aumento da Esperança", "pelo aumento da Caridade"];
     for (let i = 1; i <= 3; i++) {
       steps.push({
         stageId: "preliminares",
         stageIndex: 2,
-        mysteryIndex: 0,
+        mysteryIndex: -1,
+        isAnnouncement: false,
         prayerKey: "aveMaria",
-        decadeLabel: "Contas Iniciais",
-        heading: `${i}ª Ave-Maria (${virtues[i - 1]})`,
-        counterLabel: "Preliminar",
-        beadNum: i + 1,
-        beadMax: 4,
-        isAveDecade: false,
-        nextHint: i < 3 ? `Próximo: ${i + 1}ª Ave-Maria` : "Próximo: I Mistério"
+        pillPrompt: "Reze uma Ave-Maria",
+        asideTitle: `${i}ª Ave-Maria (${virtues[i - 1]})`,
+        asideSubtitle: `Contas Iniciais • ${i + 1} de 5`,
+        dotsLabels: prelimLabels,
+        dotIndex: i,
+        nextLabel: "Avançar"
       });
     }
 
-    // 5 Mistérios (Pai Nosso + 10 Ave Marias + Glória & Jaculatória)
+    steps.push({
+      stageId: "preliminares",
+      stageIndex: 2,
+      mysteryIndex: -1,
+      isAnnouncement: false,
+      prayerKey: "gloriaSimples",
+      pillPrompt: "Reze o Glória ao Pai",
+      asideTitle: "Glória ao Pai",
+      asideSubtitle: "Contas Iniciais • 5 de 5",
+      dotsLabels: prelimLabels,
+      dotIndex: 4,
+      nextLabel: "Ir ao 1º Mistério"
+    });
+
+    // 5 Mistérios: Tela de Anúncio + Pai-Nosso + 10 Ave-Marias + Glória & Jaculatória
+    const decadeDotLabels = [
+      "Pai-Nosso",
+      "1ª Ave-Maria",
+      "2ª Ave-Maria",
+      "3ª Ave-Maria",
+      "4ª Ave-Maria",
+      "5ª Ave-Maria",
+      "6ª Ave-Maria",
+      "7ª Ave-Maria",
+      "8ª Ave-Maria",
+      "9ª Ave-Maria",
+      "10ª Ave-Maria",
+      "Glória ao Pai e Ó meu Jesus"
+    ];
+
     groupData.mysteries.forEach((m, idx) => {
       const stageIndex = 3 + idx;
+      const ordWord = ORDINAL_WORDS[idx] || `${idx + 1}º`;
+
+      // 1. Tela de Anúncio do Mistério (sem contas no topo, texto centralizado sobre a imagem)
       steps.push({
         stageId: `misterio-${idx + 1}`,
         stageIndex,
         mysteryIndex: idx,
-        prayerKey: "paiNosso",
-        decadeLabel: m.ordinal,
-        heading: `${m.roman} Mistério ${groupData.shortName}`,
-        counterLabel: "Pai Nosso",
-        beadNum: 0,
-        beadMax: 10,
-        isAveDecade: true,
-        nextHint: "Próximo: 1ª Ave-Maria da Dezena"
+        isAnnouncement: true,
+        prayerKey: null,
+        announcementLead: `Neste ${ordWord} mistério ${groupAdjectiveLower}, contemplamos:`,
+        announcementTitle: m.title,
+        pillPrompt: "",
+        asideTitle: `${m.roman} Mistério ${groupData.shortName}`,
+        asideSubtitle: m.ordinal,
+        dotsLabels: [],
+        dotIndex: -1,
+        nextLabel: "Iniciar Mistério"
       });
 
+      // 2. Pai-Nosso da Dezena (imagem limpa + pílula e bolinhas no topo)
+      steps.push({
+        stageId: `misterio-${idx + 1}`,
+        stageIndex,
+        mysteryIndex: idx,
+        isAnnouncement: false,
+        prayerKey: "paiNosso",
+        pillPrompt: "Reze um Pai-Nosso",
+        asideTitle: `Pai-Nosso • ${m.roman} Mistério`,
+        asideSubtitle: `${m.ordinal} • Conta 1 de 12`,
+        dotsLabels: decadeDotLabels,
+        dotIndex: 0,
+        nextLabel: "Avançar"
+      });
+
+      // 3. 10 Ave-Marias
       for (let b = 1; b <= 10; b++) {
         steps.push({
           stageId: `misterio-${idx + 1}`,
           stageIndex,
           mysteryIndex: idx,
+          isAnnouncement: false,
           prayerKey: "aveMaria",
-          decadeLabel: m.ordinal,
-          heading: `${m.roman} Mistério ${groupData.shortName}`,
-          counterLabel: "Ave-Maria",
-          beadNum: b,
-          beadMax: 10,
-          isAveDecade: true,
-          nextHint: b < 10 ? `Próximo: Conta ${b + 1} de 10` : "Próximo: Glória & Jaculatória de Fátima"
+          pillPrompt: "Reze uma Ave-Maria",
+          asideTitle: `${b}ª Ave-Maria • ${m.roman} Mistério`,
+          asideSubtitle: `${m.ordinal} • ${b} de 10 Ave-Marias`,
+          dotsLabels: decadeDotLabels,
+          dotIndex: b,
+          nextLabel: "Avançar"
         });
       }
 
+      // 4. Glória ao Pai & Jaculatória de Fátima
       steps.push({
         stageId: `misterio-${idx + 1}`,
         stageIndex,
         mysteryIndex: idx,
+        isAnnouncement: false,
         prayerKey: "gloria",
-        decadeLabel: m.ordinal,
-        heading: `${m.roman} Mistério — Encerramento`,
-        counterLabel: "Glória",
-        beadNum: 10,
-        beadMax: 10,
-        isAveDecade: true,
-        nextHint: idx < 4 ? `Próximo: ${groupData.mysteries[idx + 1].roman} Mistério` : "Próximo: Salve Rainha"
+        pillPrompt: "Reze o Glória ao Pai",
+        asideTitle: `Glória & Jaculatória • ${m.roman} Mistério`,
+        asideSubtitle: `${m.ordinal} • Encerramento da Dezena`,
+        dotsLabels: decadeDotLabels,
+        dotIndex: 11,
+        nextLabel: idx < 4 ? `Ir ao ${idx + 2}º Mistério` : "Ir à Salve Rainha"
       });
     });
 
-    // Salve Rainha
+    // Encerramento: Salve Rainha + Sinal da Cruz
+    const closingLabels = ["Salve Rainha", "Sinal da Cruz Final"];
     steps.push({
       stageId: "salve",
       stageIndex: 8,
       mysteryIndex: 4,
+      isAnnouncement: false,
       prayerKey: "salveRainha",
-      decadeLabel: "Encerramento do Terço",
-      heading: "Salve Rainha",
-      counterLabel: "Conclusão",
-      beadNum: 1,
-      beadMax: 1,
-      isAveDecade: false,
-      nextHint: "Concluir o Santo Terço"
+      pillPrompt: "Reze a Salve Rainha",
+      asideTitle: "Salve Rainha",
+      asideSubtitle: "Encerramento do Terço • 1 de 2",
+      dotsLabels: closingLabels,
+      dotIndex: 0,
+      nextLabel: "Avançar"
+    });
+
+    steps.push({
+      stageId: "salve",
+      stageIndex: 8,
+      mysteryIndex: 4,
+      isAnnouncement: false,
+      prayerKey: "sinalDaCruz",
+      pillPrompt: "Faça o Sinal da Cruz",
+      asideTitle: "Sinal da Santa Cruz",
+      asideSubtitle: "Encerramento do Terço • 2 de 2",
+      dotsLabels: closingLabels,
+      dotIndex: 1,
+      nextLabel: "Concluir Terço"
     });
 
     return steps;
@@ -132,194 +210,246 @@ window.OrantibusRosaryEngine = (function () {
     const params = new URLSearchParams(window.location.search);
     const defaultGroupKey =
       (window.OrantibusShared && window.OrantibusShared.getTodayMysteryRecommendation().key) || "gozosos";
-    const groupKey = params.get("grupo") && window.OrantibusRosaryData.groups[params.get("grupo")]
-      ? params.get("grupo")
-      : defaultGroupKey;
+    const groupKey =
+      params.get("grupo") && window.OrantibusRosaryData.groups[params.get("grupo")]
+        ? params.get("grupo")
+        : defaultGroupKey;
 
     const groupData = window.OrantibusRosaryData.groups[groupKey];
     const sequence = buildSequence(groupData);
 
-    // Start directly on 1st Mystery, Bead 1 (or specified ?misterio=1..5)
-    const reqMystery = parseInt(params.get("misterio") || "1", 10);
-    const safeMystery = Math.min(5, Math.max(1, isNaN(reqMystery) ? 1 : reqMystery));
-    let currentStepIndex = sequence.findIndex(
-      (s) => s.stageId === `misterio-${safeMystery}` && s.prayerKey === "aveMaria" && s.beadNum === 1
-    );
-    if (currentStepIndex < 0) currentStepIndex = 0;
+    // Por padrão inicia SEMPRE no Sinal da Cruz (índice 0).
+    // Somente se vier ?misterio=1..5 explícito na URL, abre na tela de anúncio daquele mistério.
+    let currentStepIndex = 0;
+    const rawMysteryParam = params.get("misterio");
+    if (rawMysteryParam) {
+      const reqMystery = parseInt(rawMysteryParam, 10);
+      if (!isNaN(reqMystery) && reqMystery >= 1 && reqMystery <= 5) {
+        const idx = sequence.findIndex(
+          (s) => s.stageId === `misterio-${reqMystery}` && s.isAnnouncement === true
+        );
+        if (idx >= 0) currentStepIndex = idx;
+      }
+    }
 
     let currentLang = "pt";
-    let isGuideExpanded = false;
-    let isAudioPlaying = false;
-    let audioNodes = null;
+    let isAsideOpen = false; // Fechado por padrão para não obstruir a imagem
 
-    function pad2(n) {
-      return n < 10 ? "0" + n : String(n);
+    function setText(id, val) {
+      const el = document.getElementById(id);
+      if (el) el.textContent = val;
+    }
+
+    function setHTML(id, val) {
+      const el = document.getElementById(id);
+      if (el) el.innerHTML = val;
+    }
+
+    function renderDots(step) {
+      const container = document.getElementById("top-bead-dots");
+      if (!container) return;
+
+      container.innerHTML = "";
+      if (!step.dotsLabels || step.dotsLabels.length === 0) return;
+
+      const isDecade = step.dotsLabels.length === 12;
+
+      step.dotsLabels.forEach((label, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.title = label;
+        btn.setAttribute("aria-label", label);
+        btn.onclick = () => selectStageDot(idx);
+
+        // Micro-espaçamento discreto entre Pai-Nosso, 10 Ave-Marias e Glória
+        const extraMargin = isDecade && (idx === 1 || idx === 11) ? " ml-1.5 sm:ml-2" : "";
+
+        if (idx < step.dotIndex) {
+          btn.className = `w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-secondary-container shadow-sm transition-all duration-200 hover:scale-125${extraMargin}`;
+        } else if (idx === step.dotIndex) {
+          btn.className = `w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full bg-white ring-2 ring-secondary-container shadow-md scale-110 transition-all duration-200${extraMargin}`;
+          btn.setAttribute("aria-current", "step");
+        } else {
+          btn.className = `w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-white/50 hover:bg-white/85 transition-all duration-200 hover:scale-125${extraMargin}`;
+        }
+
+        container.appendChild(btn);
+      });
+    }
+
+    function updateAsideVisibility() {
+      const aside = document.getElementById("prayer-aside");
+      const backdrop = document.getElementById("prayer-aside-backdrop");
+      const toggleBtn = document.getElementById("btn-toggle-aside");
+      const toggleLabel = document.getElementById("btn-toggle-aside-label");
+
+      if (!aside) return;
+
+      if (isAsideOpen) {
+        aside.classList.remove("translate-x-full", "pointer-events-none");
+        aside.classList.add("translate-x-0");
+        aside.setAttribute("aria-hidden", "false");
+        if (backdrop) {
+          backdrop.classList.remove("opacity-0", "pointer-events-none");
+          backdrop.classList.add("opacity-100");
+        }
+        if (toggleBtn) toggleBtn.setAttribute("aria-expanded", "true");
+        if (toggleLabel) toggleLabel.textContent = "Ocultar Oração";
+      } else {
+        aside.classList.add("translate-x-full", "pointer-events-none");
+        aside.classList.remove("translate-x-0");
+        aside.setAttribute("aria-hidden", "true");
+        if (backdrop) {
+          backdrop.classList.add("opacity-0", "pointer-events-none");
+          backdrop.classList.remove("opacity-100");
+        }
+        if (toggleBtn) toggleBtn.setAttribute("aria-expanded", "false");
+        if (toggleLabel) toggleLabel.textContent = "Oração";
+      }
     }
 
     function render() {
       const step = sequence[currentStepIndex];
-      const mystery = groupData.mysteries[step.mysteryIndex];
-      const prayer = window.OrantibusRosaryData.prayers[step.prayerKey];
+      const mystery = step.mysteryIndex >= 0 ? groupData.mysteries[step.mysteryIndex] : null;
+      const prayer = step.prayerKey ? window.OrantibusRosaryData.prayers[step.prayerKey] : null;
 
-      // Group header / breadcrumb
-      const setText = (id, val) => {
-        const el = document.getElementById(id);
-        if (el) el.textContent = val;
-      };
-      const setHTML = (id, val) => {
-        const el = document.getElementById(id);
-        if (el) el.innerHTML = val;
-      };
-
-      setText("group-banner-title", `${groupData.name} — ${groupData.daysLabel}`);
-      setText("group-banner-intention", `Intenção: ${groupData.intention}`);
+      // Cabeçalho / pill do grupo
       setText("header-group-pill", groupData.name);
 
-      // Artwork & mystery metadata
+      // Imagem sacra de fundo (limpa, protagonista)
       const imgEl = document.getElementById("mystery-artwork");
-      if (imgEl && imgEl.src !== mystery.image) {
-        imgEl.src = mystery.image;
-        imgEl.alt = mystery.title;
+      const targetImgSrc = mystery ? mystery.image : groupData.coverImage;
+      const targetImgAlt = mystery ? mystery.title : groupData.name;
+      if (imgEl && imgEl.src !== targetImgSrc) {
+        imgEl.style.opacity = "0.75";
+        imgEl.src = targetImgSrc;
+        imgEl.alt = targetImgAlt;
+        requestAnimationFrame(() => {
+          imgEl.style.opacity = "1";
+        });
       }
-      setText("mystery-artwork-badge", config.mode === "contemplativo" ? mystery.artworkTitle : mystery.artworkCaption);
-      setText("mystery-top-inscription", `${mystery.roman} Mistério ${groupData.shortName}`);
-      setText("mystery-subtitle", mystery.subtitle);
-      setText("mystery-title", mystery.title);
-      setText("mystery-quote", mystery.quote);
-      setText("mystery-reference", mystery.reference);
-      setText("mystery-virtue", config.mode === "contemplativo" ? `Fruto: ${mystery.virtueShort}` : mystery.virtueShort);
-      setText("mystery-meditation", mystery.meditation);
-      setText("mystery-meditation-author", `— ${mystery.meditationAuthor}`);
-      setText("mystery-fruit", `Fruto: ${mystery.fruit}`);
-      setText("mystery-guidance", mystery.guidance);
 
-      // Right panel header
-      setText("decade-ordinal", step.decadeLabel);
-      setText("decade-heading", step.heading);
-      setText("counter-label", step.counterLabel);
-      setText("bead-current-num", pad2(step.beadNum));
-      setText("bead-total-num", `/ ${step.beadMax}`);
-      setText("decade-type-label", `Dezena ${groupData.adjective}`);
+      // Alternância entre Tela de Anúncio do Mistério vs Tela de Oração/Contas
+      const announcementOverlay = document.getElementById("mystery-announcement-overlay");
+      const topBeadBar = document.getElementById("top-bead-bar");
+      const topGradient = document.getElementById("top-subtle-gradient");
 
-      const indicatorText = step.isAveDecade
-        ? step.prayerKey === "paiNosso"
-          ? "Pai Nosso da Dezena • Em oração"
-          : step.prayerKey === "gloria"
-            ? "Glória & Jaculatória • Encerrando dezena"
-            : `Conta ${step.beadNum} de 10 • Em oração`
-        : `${step.heading} • Em oração`;
-      setText("bead-indicator-text", indicatorText);
-
-      const completedCount = step.isAveDecade ? Math.max(0, step.beadNum - (step.prayerKey === "aveMaria" ? 1 : 0)) : 0;
-      setText("beads-completed-count", config.mode === "contemplativo" ? `${completedCount} concluídas` : `${completedCount} rezadas`);
-      setText("next-step-hint", step.nextHint);
-
-      // Update 10 bead nodes
-      const nodes = document.querySelectorAll(".bead-node");
-      nodes.forEach((node, idx) => {
-        const bNum = idx + 1;
-        if (config.mode === "contemplativo") {
-          node.className = "bead-node relative z-10 rounded-full flex items-center justify-center font-label-caps transition-transform";
-          if (step.isAveDecade && step.prayerKey === "aveMaria" && bNum < step.beadNum) {
-            node.classList.add("w-6", "h-6", "bg-secondary", "text-on-primary", "text-[10px]", "hover:scale-110");
-            node.innerHTML = "✓";
-          } else if (step.isAveDecade && step.prayerKey === "gloria") {
-            node.classList.add("w-6", "h-6", "bg-secondary", "text-on-primary", "text-[10px]", "hover:scale-110");
-            node.innerHTML = "✓";
-          } else if (step.isAveDecade && step.prayerKey === "aveMaria" && bNum === step.beadNum) {
-            node.classList.add("active", "w-7", "h-7", "bg-primary", "text-on-primary", "text-[11px]", "font-bold", "shadow-md", "ring-2", "ring-secondary", "ring-offset-2", "ring-offset-surface-container-lowest", "scale-110");
-            node.innerHTML = String(bNum);
-          } else {
-            node.classList.add("w-6", "h-6", "bg-surface-container-high", "text-on-surface-variant", "border", "border-outline-variant/50", "text-[10px]", "hover:scale-110", "hover:border-secondary");
-            node.innerHTML = String(bNum);
-          }
-        } else {
-          node.className = "bead-node relative z-10 rounded-full flex items-center justify-center font-label-caps transition-all";
-          if ((step.isAveDecade && step.prayerKey === "aveMaria" && bNum < step.beadNum) || (step.isAveDecade && step.prayerKey === "gloria")) {
-            node.classList.add("w-7", "h-7", "bg-secondary", "text-on-primary", "text-[10px]", "shadow-sm", "hover:scale-110");
-            node.innerHTML = `<span>${bNum}</span>`;
-          } else if (step.isAveDecade && step.prayerKey === "aveMaria" && bNum === step.beadNum) {
-            node.classList.add("active", "w-9", "h-9", "bg-primary", "text-on-primary", "text-[12px]", "font-bold", "shadow-lg", "ring-4", "ring-secondary-container", "scale-110");
-            node.innerHTML = `<span class="animate-pulse">${bNum}</span>`;
-          } else {
-            node.classList.add("w-7", "h-7", "bg-surface-container-highest", "text-on-surface-variant", "text-[10px]", "hover:scale-110", "hover:bg-secondary-fixed");
-            node.innerHTML = `<span>${bNum}</span>`;
-          }
+      if (step.isAnnouncement) {
+        if (announcementOverlay) {
+          announcementOverlay.classList.remove("hidden");
+          announcementOverlay.classList.add("flex");
         }
-      });
+        if (topBeadBar) topBeadBar.classList.add("hidden");
+        if (topGradient) topGradient.classList.add("opacity-0");
 
-      // Prayer texts PT & LA
-      setText("prayer-label-pt", prayer.labelPt);
-      setHTML("prayer-part1-pt", prayer.part1Pt);
-      setHTML("prayer-part2-pt", prayer.part2Pt);
-      setText("prayer-label-la", prayer.labelLa);
-      setHTML("prayer-part1-la", prayer.part1La);
-      setHTML("prayer-part2-la", prayer.part2La);
+        setText("announcement-lead", step.announcementLead);
+        setText("announcement-title", step.announcementTitle);
+      } else {
+        if (announcementOverlay) {
+          announcementOverlay.classList.add("hidden");
+          announcementOverlay.classList.remove("flex");
+        }
+        if (topBeadBar) topBeadBar.classList.remove("hidden");
+        if (topGradient) topGradient.classList.remove("opacity-0");
 
-      // Update sequence tracker items
-      const trackerNodes = document.querySelectorAll("[data-stage-index]");
-      trackerNodes.forEach((el) => {
-        const sIdx = parseInt(el.getAttribute("data-stage-index"), 10);
+        setText("top-prayer-pill", step.pillPrompt);
+        renderDots(step);
+      }
+
+      // Conteúdo do Aside Lateral (Oração Escrita)
+      setText("aside-step-subtitle", step.asideSubtitle);
+      setText("aside-step-title", step.asideTitle);
+
+      const vocalBlock = document.getElementById("aside-vocal-prayer-block");
+      const announceBlock = document.getElementById("aside-announcement-block");
+      const langSelector = document.getElementById("aside-lang-selector");
+
+      if (prayer) {
+        if (vocalBlock) vocalBlock.classList.remove("hidden");
+        if (langSelector) langSelector.classList.remove("hidden");
+        if (announceBlock) announceBlock.classList.add("hidden");
+
+        setText("prayer-label-pt", prayer.labelPt);
+        setHTML("prayer-part1-pt", prayer.part1Pt);
+        setHTML("prayer-part2-pt", prayer.part2Pt);
+        setText("prayer-label-la", prayer.labelLa);
+        setHTML("prayer-part1-la", prayer.part1La);
+        setHTML("prayer-part2-la", prayer.part2La);
+      } else {
+        if (vocalBlock) vocalBlock.classList.add("hidden");
+        if (langSelector) langSelector.classList.add("hidden");
+        if (announceBlock) announceBlock.classList.remove("hidden");
+      }
+
+      // Bloco de contexto do Mistério dentro do aside (oculto nas orações iniciais)
+      const mysteryContextBox = document.getElementById("aside-mystery-context");
+      if (mysteryContextBox) {
+        if (mystery) {
+          mysteryContextBox.classList.remove("hidden");
+          setText("aside-mystery-title", mystery.title);
+          setText("aside-mystery-quote", mystery.quote);
+          setText("aside-mystery-reference", mystery.reference);
+          setText("aside-mystery-fruit", `Fruto: ${mystery.fruit}`);
+          setText("aside-mystery-meditation", mystery.meditation);
+        } else {
+          mysteryContextBox.classList.add("hidden");
+        }
+      }
+
+      // Lista de etapas dentro do aside
+      const stageButtons = document.querySelectorAll("[data-stage-index]");
+      stageButtons.forEach((btn) => {
+        const sIdx = parseInt(btn.getAttribute("data-stage-index"), 10);
         const mysterySlot = sIdx - 3;
         if (mysterySlot >= 0 && mysterySlot < 5) {
           const m = groupData.mysteries[mysterySlot];
-          const labelSpan = el.querySelector("[data-stage-label]");
+          const labelSpan = btn.querySelector("[data-stage-label]");
           if (labelSpan) {
-            if (config.mode === "contemplativo") {
-              labelSpan.textContent = sIdx === step.stageIndex ? `${m.roman} Mistério: ${m.shortTitle}` : `${m.roman} ${m.shortTitle}`;
-            } else {
-              labelSpan.textContent = sIdx === step.stageIndex ? `${mysterySlot + 1}º Mistério` : m.shortTitle;
-            }
+            labelSpan.textContent = `${m.roman} Mistério: ${m.shortTitle}`;
           }
         }
 
-        if (config.mode === "contemplativo") {
-          el.classList.remove("line-through", "text-outline", "font-bold", "text-primary", "bg-secondary-fixed/40", "px-2", "py-0.5", "rounded", "text-on-surface-variant");
-          if (sIdx < step.stageIndex) {
-            el.classList.add("text-outline", "line-through");
-          } else if (sIdx === step.stageIndex) {
-            el.classList.add("font-bold", "text-primary", "bg-secondary-fixed/40", "px-2", "py-0.5", "rounded");
-          } else {
-            el.classList.add("text-on-surface-variant");
-          }
+        btn.classList.remove(
+          "bg-primary",
+          "text-on-primary",
+          "font-semibold",
+          "bg-surface-container-low",
+          "text-on-surface-variant",
+          "text-outline",
+          "line-through"
+        );
+
+        if (sIdx < step.stageIndex) {
+          btn.classList.add("bg-surface-container-low", "text-outline", "line-through");
+        } else if (sIdx === step.stageIndex) {
+          btn.classList.add("bg-primary", "text-on-primary", "font-semibold");
         } else {
-          const badge = el.querySelector("[data-stage-badge]");
-          el.classList.remove("opacity-60", "opacity-40", "bg-primary-fixed/30", "px-space-sm", "py-space-xs", "rounded-xl");
-          if (sIdx < step.stageIndex) {
-            el.classList.add("opacity-60");
-            if (badge) {
-              badge.className = "w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center text-primary text-[11px] font-label-caps";
-              badge.textContent = "✓";
-            }
-          } else if (sIdx === step.stageIndex) {
-            el.classList.add("bg-primary-fixed/30", "px-space-sm", "py-space-xs", "rounded-xl");
-            if (badge) {
-              badge.className = "w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center text-[10px] font-label-caps font-bold";
-              badge.textContent = el.getAttribute("data-stage-symbol") || "•";
-            }
-          } else {
-            el.classList.add("opacity-40");
-            if (badge) {
-              badge.className = "w-5 h-5 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant text-[10px] font-label-caps";
-              badge.textContent = el.getAttribute("data-stage-symbol") || "•";
-            }
-          }
+          btn.classList.add("bg-surface-container-low", "text-on-surface-variant");
         }
       });
 
-      // Update Prev/Next button states
+      // Botões de navegação Anterior / Avançar
       const prevBtn = document.getElementById("btn-prev-bead");
       const nextBtnLabel = document.getElementById("btn-next-label");
-      if (prevBtn) prevBtn.disabled = currentStepIndex === 0;
-      if (nextBtnLabel) {
-        nextBtnLabel.textContent = currentStepIndex === sequence.length - 1 ? "Concluir Terço" : "Avançar conta";
-      }
+      const stagePillBottom = document.getElementById("bottom-stage-indicator");
 
-      // Sync switch-mode link
-      const switchLink = document.getElementById("switch-prayer-mode-link");
-      if (switchLink) {
-        const targetPage = config.mode === "contemplativo" ? "terco-mariano-oracao.html" : "terco-mariano-contemplativo.html";
-        switchLink.href = `${targetPage}?grupo=${groupKey}&misterio=${step.mysteryIndex + 1}`;
+      if (prevBtn) prevBtn.disabled = currentStepIndex === 0;
+      if (nextBtnLabel) nextBtnLabel.textContent = step.nextLabel || "Avançar";
+
+      if (stagePillBottom) {
+        if (step.isAnnouncement && mystery) {
+          stagePillBottom.textContent = `${mystery.roman} Mistério ${groupData.shortName}`;
+        } else if (mystery && step.stageIndex >= 3 && step.stageIndex <= 7) {
+          const counterTxt =
+            step.prayerKey === "paiNosso"
+              ? "Pai-Nosso"
+              : step.prayerKey === "gloria"
+                ? "Glória"
+                : `${step.dotIndex}/10`;
+          stagePillBottom.textContent = `${mystery.roman} Mistério · ${counterTxt}`;
+        } else {
+          stagePillBottom.textContent = step.asideTitle;
+        }
       }
     }
 
@@ -329,7 +459,7 @@ window.OrantibusRosaryEngine = (function () {
         render();
       } else {
         if (window.OrantibusShared) {
-          window.OrantibusShared.showToast("Santo Terço concluído! Que Nossa Senhora interceda por vós.", "verified");
+          window.OrantibusShared.showToast("Santo Terço concluído! Que Nossa Senhora interceda por vós.");
         }
         currentStepIndex = 0;
         render();
@@ -343,10 +473,10 @@ window.OrantibusRosaryEngine = (function () {
       }
     }
 
-    function selectBead(num) {
-      const step = sequence[currentStepIndex];
+    function selectStageDot(dotIdx) {
+      const current = sequence[currentStepIndex];
       const target = sequence.findIndex(
-        (s) => s.mysteryIndex === step.mysteryIndex && s.prayerKey === "aveMaria" && s.beadNum === num
+        (s) => s.stageId === current.stageId && !s.isAnnouncement && s.dotIndex === dotIdx
       );
       if (target >= 0) {
         currentStepIndex = target;
@@ -362,22 +492,23 @@ window.OrantibusRosaryEngine = (function () {
       }
     }
 
+    function togglePrayerAside(forceState) {
+      isAsideOpen = typeof forceState === "boolean" ? forceState : !isAsideOpen;
+      updateAsideVisibility();
+    }
+
     function toggleLanguage(lang) {
       currentLang = lang;
       const ptContent = document.getElementById("prayer-content-pt");
       const laContent = document.getElementById("prayer-content-la");
       const ptBtn = document.getElementById("lang-pt-btn");
       const laBtn = document.getElementById("lang-la-btn");
-      if (!ptContent || !laContent) return;
+      if (!ptContent || !laContent || !ptBtn || !laBtn) return;
 
       const activeClass =
-        config.mode === "contemplativo"
-          ? "px-2.5 py-1 rounded bg-primary text-on-primary font-label-caps uppercase tracking-wider text-[10px] transition-colors"
-          : "px-space-md py-space-xs rounded-DEFAULT bg-primary text-on-primary font-label-md text-label-md shadow-sm transition-colors";
+        "px-3 py-1 rounded bg-primary text-on-primary font-label-caps uppercase tracking-wider text-[11px] transition-colors";
       const idleClass =
-        config.mode === "contemplativo"
-          ? "px-2.5 py-1 rounded text-on-surface-variant hover:text-primary font-label-caps uppercase tracking-wider text-[10px] transition-colors"
-          : "px-space-md py-space-xs rounded-DEFAULT text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors";
+        "px-3 py-1 rounded text-on-surface-variant hover:text-primary font-label-caps uppercase tracking-wider text-[11px] transition-colors";
 
       if (lang === "la") {
         ptContent.classList.add("hidden");
@@ -392,89 +523,35 @@ window.OrantibusRosaryEngine = (function () {
       }
     }
 
-    function toggleExpandGuide() {
-      isGuideExpanded = !isGuideExpanded;
-      const drawer = document.getElementById("decade-extra-prayers");
-      const icon = document.getElementById("guide-expand-icon");
-      const label = document.getElementById("guide-expand-label");
-      if (!drawer) return;
+    // Atalhos de teclado contemplativos
+    document.addEventListener("keydown", function (e) {
+      const tag = (e.target && e.target.tagName) || "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
 
-      if (isGuideExpanded) {
-        drawer.classList.remove("hidden");
-        if (icon) icon.textContent = config.mode === "contemplativo" ? "expand_less" : "unfold_less";
-        if (label) label.textContent = "Ocultar orações de encerramento";
-      } else {
-        drawer.classList.add("hidden");
-        if (icon) icon.textContent = config.mode === "contemplativo" ? "expand_more" : "unfold_more";
-        if (label) {
-          label.textContent =
-            config.mode === "contemplativo"
-              ? "Ver orações de encerramento da dezena"
-              : "Ver Jaculatória e Glória ao fim da dezena";
-        }
+      if (e.key === "ArrowRight") {
+        e.preventDefault();
+        advanceBead();
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        prevBead();
+      } else if (e.key === "Escape" && isAsideOpen) {
+        togglePrayerAside(false);
+      } else if (e.key === "o" || e.key === "O") {
+        togglePrayerAside();
       }
-    }
+    });
 
-    function toggleAudio() {
-      isAudioPlaying = !isAudioPlaying;
-      const btn = document.getElementById("audio-play-btn");
-      const ping = document.getElementById("audio-ping-dot");
-      if (isAudioPlaying) {
-        if (btn) {
-          btn.innerHTML = '<span class="font-label-caps text-sm font-bold">I</span>';
-          btn.className = "w-10 h-10 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center hover:bg-secondary hover:text-on-secondary transition-colors";
-        }
-        if (ping) ping.classList.add("animate-ping");
-        try {
-          const AudioCtx = window.AudioContext || window.webkitAudioContext;
-          if (AudioCtx) {
-            const ctx = new AudioCtx();
-            const osc1 = ctx.createOscillator();
-            const osc2 = ctx.createOscillator();
-            const gain = ctx.createGain();
-            osc1.type = "sine";
-            osc2.type = "sine";
-            osc1.frequency.value = 220; // A3
-            osc2.frequency.value = 329.63; // E4 fifth drone
-            gain.gain.setValueAtTime(0.001, ctx.currentTime);
-            gain.gain.linearRampToValueAtTime(0.04, ctx.currentTime + 1.5);
-            osc1.connect(gain);
-            osc2.connect(gain);
-            gain.connect(ctx.destination);
-            osc1.start();
-            osc2.start();
-            audioNodes = { ctx, osc1, osc2, gain };
-          }
-        } catch (e) {}
-      } else {
-        if (btn) {
-          btn.innerHTML = '<span class="font-label-caps text-sm font-bold">I</span>';
-          btn.className = "w-10 h-10 rounded-full bg-surface-container text-outline flex items-center justify-center hover:bg-surface-container-high transition-colors";
-        }
-        if (ping) ping.classList.remove("animate-ping");
-        if (audioNodes) {
-          try {
-            audioNodes.osc1.stop();
-            audioNodes.osc2.stop();
-            audioNodes.ctx.close();
-          } catch (e) {}
-          audioNodes = null;
-        }
-      }
-    }
-
-    // Expose globally for onclick handlers
+    // Expõe globalmente para os handlers HTML
     window.advanceBead = advanceBead;
     window.prevBead = prevBead;
-    window.selectBead = selectBead;
+    window.selectStageDot = selectStageDot;
     window.jumpToStage = jumpToStage;
+    window.togglePrayerAside = togglePrayerAside;
     window.toggleLanguage = toggleLanguage;
-    window.toggleExpandGuide = toggleExpandGuide;
-    window.toggleAudio = toggleAudio;
 
-    // Initial render
+    updateAsideVisibility();
     render();
   }
 
-  return { init };
+  return { init, buildSequence };
 })();

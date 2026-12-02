@@ -42,6 +42,16 @@ window.OrantibusRosaryData = {
       part1La: "“Ave Maria, gratia plena, Dominus tecum. Benedicta tu in mulieribus, et benedictus fructus ventris tui, Iesus.”",
       part2La: "“Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc et in hora mortis nostrae. <span class=\"font-headline-sm text-primary font-normal\">Amen.</span>”"
     },
+    gloriaSimples: {
+      titlePt: "Glória ao Pai",
+      titleLa: "Gloria Patri",
+      labelPt: "Glória ao Pai • Doxologia",
+      labelLa: "Gloria Patri • Doxologia",
+      part1Pt: "“Glória ao Pai e ao Filho e ao Espírito Santo.”",
+      part2Pt: "“Como era no princípio, agora e sempre. <span class=\"font-headline-sm text-primary font-normal\">Amém.</span>”",
+      part1La: "“Gloria Patri, et Filio, et Spiritui Sancto.”",
+      part2La: "“Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. <span class=\"font-headline-sm text-primary font-normal\">Amen.</span>”"
+    },
     gloria: {
       titlePt: "Glória ao Pai & Jaculatória de Fátima",
       titleLa: "Gloria Patri & Oratio Fatimensis",
