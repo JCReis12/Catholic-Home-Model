@@ -86,7 +86,7 @@ window.OrantibusShared = (function () {
       toast.setAttribute("aria-live", "polite");
       document.body.appendChild(toast);
     }
-    toast.innerHTML = `<span class="material-symbols-outlined text-[18px] text-secondary-fixed">${icon || "check_circle"}</span><span>${message}</span>`;
+    toast.innerHTML = `<span>${message}</span>`;
     toast.classList.add("show");
     clearTimeout(toast._hideTimer);
     toast._hideTimer = setTimeout(() => {
@@ -103,8 +103,6 @@ window.OrantibusShared = (function () {
       const isHidden = mobileMenu.classList.contains("hidden");
       mobileMenu.classList.toggle("hidden", !isHidden);
       toggleBtn.setAttribute("aria-expanded", String(isHidden));
-      const icon = toggleBtn.querySelector(".material-symbols-outlined");
-      if (icon) icon.textContent = isHidden ? "close" : "menu";
     });
   }
 
