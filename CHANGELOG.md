@@ -4,6 +4,20 @@ Todas as alterações realizadas durante a transformação do projeto inicial (*
 
 ---
 
+## [1.1.0] — 2026-12-02
+
+### Integração Real da API Liturgia Diária v3
+- **`js/shared.js`** *(atualizado)*:
+  - Adicionada a função centralizada `getLiturgicalDate(dateObj)`, que extrai e formata de forma padronizada `dia`, `mes` (`getMonth() + 1` com zero à esquerda) e `ano` para consumo de APIs litúrgicas.
+- **`js/liturgia-service.js`** *(adicionado)*:
+  - Criado o módulo `OrantibusLiturgia` integrado ao endpoint oficial `https://liturgia.up.railway.app/v3/?dia={dia}&mes={mes}&ano={ano}`.
+  - Implementado cache diário no `localStorage` (com limpeza automática de chaves de dias anteriores), timeout de segurança de 8s via `AbortController`, seleção da celebração principal (`principal: true`), higienização de símbolos decorativos vindos da API (`✠`) e formatação legível de números de versículos.
+  - Renderização automática no card **Liturgia Diária** (celebração do dia, trecho de destaque do Evangelho, referência bíblica, Oração Coleta, data e cor litúrgica) e no modal **Leituras Completas da Missa** (Oração Coleta, 1ª Leitura, Salmo Responsorial com refrão, 2ª Leitura quando aplicável e Evangelho completo).
+- **`index.html`** *(atualizado)*:
+  - Vinculados os IDs dinâmicos (`#liturgy-summary-text`, `#liturgy-meta-label`, `#liturgy-modal-subtitle`, `#liturgy-modal-body`) mantendo o texto anterior como fallback offline seguro, carregado `js/liturgia-service.js` e inicializado `OrantibusLiturgia.initHomeLiturgia()` no `DOMContentLoaded`.
+
+---
+
 ## [1.0.2] — 2026-11-30
 
 ### Remoção de Ícones/Símbolos Decorativos e Sinalização de Componentes de Ícone
