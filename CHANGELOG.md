@@ -4,6 +4,15 @@ Todas as alterações realizadas durante a transformação do projeto inicial (*
 
 ---
 
+## [1.0.2] — 2026-11-30
+
+### Remoção de Ícones/Símbolos Decorativos e Sinalização de Componentes de Ícone
+- **Todas as páginas HTML (`index.html`, `pages/*.html`) e scripts (`js/shared.js`, `js/rosario-engine.js`)** *(atualizados)*:
+  - Removidos todos os ícones inline decorativos (`material-symbols-outlined`) e símbolos ornamentais (`✦`, `❖`) que acompanhavam textos (ex.: *Sanctissimum Rosarium*, *Orações do Dia*, botões e títulos de seção), deixando apenas texto limpo.
+  - Nos componentes que representam espaços dedicados a ícones (botões de ação apenas com ícone, avatares, medalhões, caixas de destaque de mistério/promessas, botão de menu mobile, botão de fechar modal, sino devocional, reiniciar e ícone central do rodapé), foi inserida a letra **`I`** maiúscula para sinalizar onde os ícones definitivos serão aplicados.
+
+---
+
 ## [1.0.1] — 2026-11-30
 
 ### Refinamento da Identidade Visual no Cabeçalho
