@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
@@ -373,7 +373,7 @@
                     <footer class="mt-space-sm font-label-md text-label-md text-secondary tracking-widest uppercase font-semibold" id="daily-verse-ref">— Evangelho segundo São Mateus 11, 28
                     </footer>
                   </blockquote>
-                  <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mt-space-md">Neste tempo fecundo de Quaresma, Cristo não nos convida ao desespero das nossas fraquezas, mas ao refúgio seguro de Seu Coração manso e humilde. A verdadeira oração é o repouso da alma fatigada diante da glória imutável do Redentor.
+                  <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mt-space-md" id="liturgy-summary-text">Neste tempo fecundo de Quaresma, Cristo não nos convida ao desespero das nossas fraquezas, mas ao refúgio seguro de Seu Coração manso e humilde. A verdadeira oração é o repouso da alma fatigada diante da glória imutável do Redentor.
                   </p>
                 </div>
                 <div class="mt-space-lg pt-space-md flex flex-wrap items-center justify-between gap-space-md">
@@ -383,7 +383,7 @@
                     <button class="inline-flex items-center gap-space-xs bg-surface-container font-label-md text-label-md text-primary px-space-md py-space-sm rounded-DEFAULT hover:bg-surface-container-high transition-colors" onclick="shareDailyVerse()" type="button"> <span>Compartilhar</span>
                     </button>
                   </div>
-                  <span class="font-body-sm text-body-sm text-outline italic">Ano B · Ciclo II</span>
+                  <span class="font-body-sm text-body-sm text-outline italic" id="liturgy-meta-label">Ano B · Ciclo II</span>
                 </div>
               </div>
             </div>
@@ -430,14 +430,14 @@
         <div class="bg-surface-container-lowest max-w-2xl w-full rounded-xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
           <div class="relative bg-primary text-on-primary p-space-lg flex items-center justify-between">
             <div>
-              <span class="font-label-caps text-label-caps text-secondary-fixed uppercase tracking-widest block">Liturgia da Palavra</span>
+              <span class="font-label-caps text-label-caps text-secondary-fixed uppercase tracking-widest block" id="liturgy-modal-subtitle">Liturgia da Palavra</span>
               <h3 class="font-headline-lg text-headline-lg-mobile sm:text-headline-lg text-on-primary" id="liturgy-modal-title">Evangelho &amp; Meditação do Dia</h3>
             </div>
             <button aria-label="Fechar leituras" class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-surface-variant hover:text-primary transition-colors" onclick="closeLiturgyModal()" type="button">
               <span class="font-label-caps text-sm font-bold leading-none">I</span>
             </button>
           </div>
-          <div class="p-space-lg overflow-y-auto space-y-space-md">
+          <div class="p-space-lg overflow-y-auto space-y-space-md" id="liturgy-modal-body">
             <div class="p-space-md bg-surface-container rounded-DEFAULT">
               <span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-1">Salmo Responsorial • Salmo 22(23)</span>
               <p class="font-quote-sacred text-quote-sacred text-primary italic">“O Senhor é o pastor que me conduz; não me falta coisa alguma.”</p>
@@ -482,6 +482,7 @@
   </footer>
 
   <script src="js/shared.js"></script>
+  <script src="js/liturgia-service.js"></script>
   <script>const saintsData = {
       francisco: {
         name: "São Francisco de Assis",
@@ -582,7 +583,7 @@
       }
     });
 
-    // Atualizar recomendação do dia e hora canônica
+    // Atualizar recomendação do dia, hora canônica e Liturgia Diária (API v3)
     document.addEventListener("DOMContentLoaded", function () {
       if (window.OrantibusShared) {
         const rec = window.OrantibusShared.getTodayMysteryRecommendation();
@@ -592,6 +593,9 @@
         if (recTitle) recTitle.textContent = rec.name;
         if (recDay) recDay.textContent = rec.shortDay;
         if (hourEl) hourEl.textContent = window.OrantibusShared.getCanonicalHour();
+      }
+      if (window.OrantibusLiturgia) {
+        window.OrantibusLiturgia.initHomeLiturgia();
       }
     });
   </script>
