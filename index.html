@@ -40,9 +40,6 @@
         <button aria-label="Abrir menu de navegação" aria-expanded="false" class="lg:hidden w-9 h-9 rounded-DEFAULT bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container transition-colors" id="mobile-menu-toggle" type="button">
           <span class="font-label-caps text-sm font-bold leading-none">I</span>
         </button>
-        <div class="hidden lg:flex w-8 h-8 rounded-full bg-primary items-center justify-center" title="Espaço do Fiel">
-          <span class="font-label-caps text-sm font-bold leading-none">I</span>
-        </div>
       </div>
     </div>
     <!-- Menu Mobile -->
@@ -96,21 +93,117 @@
               </div>
             </div>
             <!-- Coluna da Pintura Mariana Renascentista -->
-            <div class="lg:col-span-5 relative mt-space-lg lg:mt-0 flex justify-center">
-              <div class="relative w-full max-w-md aspect-[3/4] bg-surface-container rounded-DEFAULT p-space-sm shadow-xl">
-                <div class="w-full h-full relative overflow-hidden rounded-DEFAULT">
-                  <img alt="Virgem Maria em Oração" class="w-full h-full object-cover object-top" src="img/home/virgem-maria-oracao.jpg" />
-                  <div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent pointer-events-none"></div>
-                  <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
-                    <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">Mater Dei · Regina Caeli</span>
-                    <p class="font-quote-sacred text-quote-sacred text-on-primary italic leading-snug mt-space-xs">“Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra.”
-                    </p>
-                    <span class="font-body-sm text-body-sm text-surface-container-high block mt-space-xs font-light">São Lucas 1, 38</span>
+            <div class="lg:col-span-5 relative mt-space-lg lg:mt-0 px-3 py-4 flex justify-center">
+              <!-- Definições SVG compartilhadas da moldura clássica (ouro esculpido, cantoneiras e frisos de acanto) -->
+              <svg aria-hidden="true" class="absolute w-0 h-0 overflow-hidden pointer-events-none" focusable="false">
+                <defs>
+                  <linearGradient id="orantibus-gold-carved" x1="0%" x2="100%" y1="0%" y2="100%">
+                    <stop offset="0%" stop-color="#fff6d4" />
+                    <stop offset="24%" stop-color="#e3be60" />
+                    <stop offset="52%" stop-color="#876113" />
+                    <stop offset="78%" stop-color="#f5db90" />
+                    <stop offset="100%" stop-color="#65460a" />
+                  </linearGradient>
+                  <linearGradient id="orantibus-gold-light" x1="0%" x2="100%" y1="0%" y2="100%">
+                    <stop offset="0%" stop-color="#fffae4" />
+                    <stop offset="48%" stop-color="#e8c46d" />
+                    <stop offset="100%" stop-color="#9c731e" />
+                  </linearGradient>
+
+                  <!-- Cantoneira Clássica Esculpida (acanto em leque + volutas duplas simétricas) -->
+                  <symbol id="orantibus-acanthus-corner" viewBox="0 0 110 110">
+                    <!-- Folha de acanto diagonal principal no vértice -->
+                    <path d="M5 5 C19 2, 31 8, 35 19 C28 16, 22 19, 22 22 C19 22, 16 28, 19 35 C8 31, 2 19, 5 5 Z" fill="url(#orantibus-gold-carved)" stroke="#523807" stroke-width="1" />
+                    <!-- Lobos internos da folha de acanto -->
+                    <path d="M11 11 C20 10, 27 14, 30 22 C24 21, 21 24, 22 30 C14 27, 10 20, 11 11 Z" fill="url(#orantibus-gold-light)" stroke="#6c4d0e" stroke-width="0.7" />
+                    <path d="M8 8 C16 7, 23 11, 26 17 M8 8 C7 16, 11 23, 17 26" fill="none" stroke="#fff8dc" stroke-linecap="round" stroke-opacity="0.82" stroke-width="1" />
+
+                    <!-- Voluta superior dupla (acanto barroco minimalista) -->
+                    <path d="M22 9 C35 2, 52 3, 66 10 C75 14, 86 14, 98 9 C90 18, 77 20, 64 15 C54 12, 42 12, 31 17 C26 18, 22 14, 22 9 Z" fill="url(#orantibus-gold-carved)" stroke="#523807" stroke-width="0.95" />
+                    <path d="M26 10 C39 5, 53 6, 65 12 C75 16, 85 15, 93 11" fill="none" stroke="#fff7d8" stroke-linecap="round" stroke-opacity="0.78" stroke-width="0.95" />
+                    <!-- Folhas secundárias sob a voluta superior -->
+                    <path d="M44 14 C48 20, 56 22, 62 18 C57 24, 48 24, 42 18 Z" fill="url(#orantibus-gold-light)" stroke="#62440b" stroke-width="0.7" />
+                    <path d="M68 15 C73 20, 80 20, 86 16 C81 22, 73 22, 67 18 Z" fill="url(#orantibus-gold-light)" stroke="#62440b" stroke-width="0.65" />
+                    <circle cx="98" cy="9" fill="url(#orantibus-gold-light)" r="2.2" stroke="#5c4009" stroke-width="0.65" />
+
+                    <!-- Voluta lateral esquerda simétrica -->
+                    <path d="M9 22 C2 35, 3 52, 10 66 C14 75, 14 86, 9 98 C18 90, 20 77, 15 64 C12 54, 12 42, 17 31 C18 26, 14 22, 9 22 Z" fill="url(#orantibus-gold-carved)" stroke="#523807" stroke-width="0.95" />
+                    <path d="M10 26 C5 39, 6 53, 12 65 C16 75, 15 85, 11 93" fill="none" stroke="#fff7d8" stroke-linecap="round" stroke-opacity="0.78" stroke-width="0.95" />
+                    <!-- Folhas secundárias ao lado da voluta esquerda -->
+                    <path d="M14 44 C20 48, 22 56, 18 62 C24 57, 24 48, 18 42 Z" fill="url(#orantibus-gold-light)" stroke="#62440b" stroke-width="0.7" />
+                    <path d="M15 68 C20 73, 20 80, 16 86 C22 81, 22 73, 18 67 Z" fill="url(#orantibus-gold-light)" stroke="#62440b" stroke-width="0.65" />
+                    <circle cx="9" cy="98" fill="url(#orantibus-gold-light)" r="2.2" stroke="#5c4009" stroke-width="0.65" />
+
+                    <!-- Florão interno no encontro do canal rebaixado -->
+                    <path d="M22 22 C28 22, 33 25, 35 31 C29 30, 26 32, 25 36 C21 31, 20 26, 22 22 Z" fill="url(#orantibus-gold-light)" stroke="#5c4009" stroke-width="0.7" />
+                    <circle cx="17" cy="17" fill="url(#orantibus-gold-light)" r="3" stroke="#5c4009" stroke-width="0.8" />
+                    <circle cx="17" cy="17" fill="#fff9e2" r="1.1" />
+                  </symbol>
+
+                  <!-- Ornamento Clássico de Acanto Horizontal (centro discreto das bordas superior/inferior) -->
+                  <symbol id="orantibus-acanthus-edge-h" viewBox="0 0 120 26">
+                    <path d="M60 4 C54 7, 50 13, 45 14 C36 16, 25 10, 14 14 C23 19, 36 20, 48 18 C54 17, 57 20, 60 22 C63 20, 66 17, 72 18 C84 20, 97 19, 106 14 C95 10, 84 16, 75 14 C70 13, 66 7, 60 4 Z" fill="url(#orantibus-gold-carved)" stroke="#523807" stroke-width="0.9" />
+                    <path d="M60 7 C56 10, 52 14, 46 15 C38 17, 29 13, 20 15 M60 7 C64 10, 68 14, 74 15 C82 17, 91 13, 100 15" fill="none" stroke="#fff7d8" stroke-linecap="round" stroke-opacity="0.78" stroke-width="0.85" />
+                    <circle cx="60" cy="13" fill="url(#orantibus-gold-light)" r="2.6" stroke="#5c4009" stroke-width="0.7" />
+                    <circle cx="14" cy="14" fill="url(#orantibus-gold-light)" r="1.8" stroke="#5c4009" stroke-width="0.6" />
+                    <circle cx="106" cy="14" fill="url(#orantibus-gold-light)" r="1.8" stroke="#5c4009" stroke-width="0.6" />
+                  </symbol>
+
+                  <!-- Ornamento Clássico de Acanto Vertical (centro discreto das bordas laterais) -->
+                  <symbol id="orantibus-acanthus-edge-v" viewBox="0 0 26 120">
+                    <path d="M4 60 C7 54, 13 50, 14 45 C16 36, 10 25, 14 14 C19 23, 20 36, 18 48 C17 54, 20 57, 22 60 C20 63, 17 66, 18 72 C20 84, 19 97, 14 106 C10 95, 16 84, 14 75 C13 70, 7 66, 4 60 Z" fill="url(#orantibus-gold-carved)" stroke="#523807" stroke-width="0.9" />
+                    <path d="M7 60 C10 56, 14 52, 15 46 C17 38, 13 29, 15 20 M7 60 C10 64, 14 68, 15 74 C17 82, 13 91, 15 100" fill="none" stroke="#fff7d8" stroke-linecap="round" stroke-opacity="0.78" stroke-width="0.85" />
+                    <circle cx="13" cy="60" fill="url(#orantibus-gold-light)" r="2.6" stroke="#5c4009" stroke-width="0.7" />
+                    <circle cx="14" cy="14" fill="url(#orantibus-gold-light)" r="1.8" stroke="#5c4009" stroke-width="0.6" />
+                    <circle cx="14" cy="106" fill="url(#orantibus-gold-light)" r="1.8" stroke="#5c4009" stroke-width="0.6" />
+                  </symbol>
+                </defs>
+              </svg>
+
+              <!-- Moldura Clássica Dourada expandindo pelo espaço externo (sem reduzir a área da imagem) -->
+              <div class="sacred-hero-frame w-full max-w-[calc(28rem+45px)]">
+                <!-- Cantoneiras Clássicas de Acanto (4 cantos externos) -->
+                <svg aria-hidden="true" class="sacred-corner-ornament -top-3 -left-3" focusable="false">
+                  <use href="#orantibus-acanthus-corner" />
+                </svg>
+                <svg aria-hidden="true" class="sacred-corner-ornament -top-3 -right-3 -scale-x-100" focusable="false">
+                  <use href="#orantibus-acanthus-corner" />
+                </svg>
+                <svg aria-hidden="true" class="sacred-corner-ornament -bottom-3 -left-3 -scale-y-100" focusable="false">
+                  <use href="#orantibus-acanthus-corner" />
+                </svg>
+                <svg aria-hidden="true" class="sacred-corner-ornament -bottom-3 -right-3 -scale-x-100 -scale-y-100" focusable="false">
+                  <use href="#orantibus-acanthus-corner" />
+                </svg>
+
+                <!-- Palmetas de Acanto Sutis nos Centros das 4 Bordas (sem ícone) -->
+                <svg aria-hidden="true" class="sacred-edge-ornament-h -top-[10px]" focusable="false">
+                  <use href="#orantibus-acanthus-edge-h" />
+                </svg>
+                <svg aria-hidden="true" class="sacred-edge-ornament-h -bottom-[10px] -scale-y-100" focusable="false">
+                  <use href="#orantibus-acanthus-edge-h" />
+                </svg>
+                <svg aria-hidden="true" class="sacred-edge-ornament-v -left-[10px]" focusable="false">
+                  <use href="#orantibus-acanthus-edge-v" />
+                </svg>
+                <svg aria-hidden="true" class="sacred-edge-ornament-v -right-[10px] -scale-x-100" focusable="false">
+                  <use href="#orantibus-acanthus-edge-v" />
+                </svg>
+
+                <!-- Canal rebaixado clássico + Friso perolado interno + Tela da Virgem Maria em tamanho pleno -->
+                <div class="sacred-hero-frame-cove">
+                  <div class="sacred-hero-frame-inner">
+                    <div class="sacred-hero-canvas w-full aspect-[3/4] relative overflow-hidden rounded-[1px]">
+                      <img alt="Virgem Maria em Oração" class="w-full h-full object-cover object-top" src="img/home/virgem-maria-oracao.jpg" />
+                      <div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent pointer-events-none"></div>
+                      <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
+                        <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">Mater Dei · Regina Caeli</span>
+                        <p class="font-quote-sacred text-quote-sacred text-on-primary italic leading-snug mt-space-xs">“Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra.”
+                        </p>
+                        <span class="font-body-sm text-body-sm text-surface-container-high block mt-space-xs font-light">São Lucas 1, 38</span>
+                      </div>
+                    </div>
                   </div>
-                </div>
-                <!-- Moldura e Ornamento Sacro Flutuante -->
-                <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center shadow-md">
-                  <span class="font-label-caps text-sm font-bold leading-none">I</span>
                 </div>
               </div>
             </div>

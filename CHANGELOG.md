@@ -4,6 +4,24 @@ Todas as alterações realizadas durante a transformação do projeto inicial (*
 
 ---
 
+## [1.2.4] — 2026-12-02
+
+### Moldura Clássica Dourada no Hero Principal
+- **`css/style.css`** *(atualizado)*:
+  - Criados os estilos `.sacred-hero-frame`, `.sacred-hero-frame-cove`, `.sacred-hero-frame-inner`, `.sacred-hero-canvas`, `.sacred-corner-ornament`, `.sacred-edge-ornament-h` e `.sacred-edge-ornament-v` compondo uma moldura clássica dourada em degraus (cornija externa metálica, canal côncavo com micro-entalhe em ouro envelhecido, friso perolado interno e rebaixo escuro de galeria).
+- **`index.html`** *(atualizado)*:
+  - Aplicada a moldura clássica detalhada ao redor da imagem da Virgem Maria no Hero principal, expandindo pelo espaço externo (`max-w-[calc(28rem+45px)]`) sem reduzir a área útil da pintura, com 4 cantoneiras esculpidas de folhas de acanto, volutas duplas e florão interno em SVG dourado, além de palmetas discretas de acanto no centro das 4 bordas (sem ícone no topo central).
+
+---
+
+## [1.2.3] — 2026-12-02
+
+### Remoção do Elemento de Conta/Usuário dos Cabeçalhos
+- **`index.html`**, **`pages/terco-mariano.html`**, **`pages/terco-misericordia.html`** e **`pages/sobre.html`** *(atualizados)*:
+  - Removido o elemento de avatar/ícone de usuário (`Espaço do Fiel`) do cabeçalho, mantendo o header limpo e focado na navegação e atalhos de oração, visto que a plataforma não requer login nem cadastro de usuários.
+
+---
+
 ## [1.2.2] — 2026-12-02
 
 ### Inserção das Imagens Definitivas — Lote 1 (Página Inicial)
