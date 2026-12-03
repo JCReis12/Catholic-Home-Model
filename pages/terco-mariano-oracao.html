@@ -56,7 +56,9 @@
   <!-- PALCO IMERSIVO DO SANTO TERÇO (~90% DA TELA) -->
   <main class="w-full pt-20 h-screen min-h-[600px] bg-primary relative overflow-hidden">
     <section aria-label="Contemplação do Santo Terço" class="relative w-full h-full overflow-hidden bg-primary select-none">
-      <!-- Espaço reservado para Arte Sacra em Tela Cheia (90% da viewport abaixo do header) -->
+      <!-- Arte Sacra em Tela Cheia (90% da viewport abaixo do header) -->
+      <img alt="Arte Sacra do Santo Terço" class="hidden absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-500" id="mystery-artwork" src="" />
+      <!-- Marcador descritivo exibido apenas quando a imagem do mistério ainda não foi inserida -->
       <div class="absolute inset-0 w-full h-full bg-primary flex items-center justify-center p-8 text-center" id="mystery-artwork-placeholder">
         <span class="font-headline-md text-xl sm:text-2xl text-secondary-fixed/90 tracking-wide max-w-2xl transition-opacity duration-300" id="mystery-artwork-label">Imagem dos Mistérios Gozosos</span>
       </div>

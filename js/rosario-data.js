@@ -102,6 +102,7 @@ window.OrantibusRosaryData = {
           guidance: "Consagre cada Ave-Maria pelo abandono confiante à Providência. Reze em silêncio interior, fixando seu olhar nos gestos luminosos de Maria Santíssima e São Gabriel.",
           artworkCaption: "Fra Angelico — c. 1438",
           artworkTitle: "Fra Angelico • A Anunciação (c. 1438)",
+          image: "../img/terco/gozosos/1-anunciacao.jpg",
           imagePlaceholder: "Imagem: Gaudiosa • A Alegria da Encarnação"
         },
         {
@@ -119,6 +120,7 @@ window.OrantibusRosaryData = {
           guidance: "Ofereça esta dezena por todos os que necessitam de amparo e consolo, pedindo a Maria um coração atento às necessidades dos outros.",
           artworkCaption: "Arte Sacra Renascentista",
           artworkTitle: "A Visitação de Maria a Isabel",
+          image: "../img/terco/gozosos/2-visitacao.jpg",
           imagePlaceholder: "Imagem: A Visitação de Nossa Senhora a sua prima Santa Isabel"
         },
         {
@@ -136,6 +138,7 @@ window.OrantibusRosaryData = {
           guidance: "A cada Ave-Maria, adore o Menino Jesus nos braços de Maria e peça a graça da simplicidade e do desapego dos bens terrenos.",
           artworkCaption: "Arte Sacra Clássica",
           artworkTitle: "Natividade do Senhor em Belém",
+          image: "../img/terco/gozosos/3-nascimento.jpg",
           imagePlaceholder: "Imagem: O Nascimento de Nosso Senhor Jesus Cristo em Belém"
         },
         {
@@ -153,6 +156,7 @@ window.OrantibusRosaryData = {
           guidance: "Consagre sua vida, sua família e seus projetos a Deus Pai, unindo sua oferta à de Cristo no Templo.",
           artworkCaption: "Tradição Pictórica Sacra",
           artworkTitle: "Apresentação de Jesus no Templo",
+          image: "../img/terco/gozosos/4-apresentacao.jpg",
           imagePlaceholder: "Imagem: A Apresentação do Menino Jesus no Templo"
         },
         {
@@ -170,6 +174,7 @@ window.OrantibusRosaryData = {
           guidance: "Reze esta última dezena pedindo a graça de nunca nos afastarmos de Jesus e de reencontrá-Lo sempre na oração e nos sacramentos.",
           artworkCaption: "Iconografia Mariana Clássica",
           artworkTitle: "O Encontro de Jesus entre os Doutores",
+          image: "../img/terco/gozosos/5-encontro-doutores.jpg",
           imagePlaceholder: "Imagem: A Perda e o Encontro do Menino Jesus no Templo"
         }
       ]

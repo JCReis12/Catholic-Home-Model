@@ -318,15 +318,26 @@ window.OrantibusRosaryEngine = (function () {
 
       // Imagem sacra de fundo ou marcador descritivo (limpo, protagonista)
       const imgEl = document.getElementById("mystery-artwork");
+      const placeholderEl = document.getElementById("mystery-artwork-placeholder");
       const targetImgSrc = mystery ? mystery.image : groupData.coverImage;
       const targetImgAlt = mystery ? mystery.title : groupData.name;
-      if (imgEl && targetImgSrc && imgEl.src !== targetImgSrc) {
-        imgEl.style.opacity = "0.75";
-        imgEl.src = targetImgSrc;
-        imgEl.alt = targetImgAlt;
-        requestAnimationFrame(() => {
-          imgEl.style.opacity = "1";
-        });
+      if (imgEl && targetImgSrc) {
+        imgEl.classList.remove("hidden");
+        if (placeholderEl) placeholderEl.classList.add("hidden");
+        if (imgEl.getAttribute("src") !== targetImgSrc) {
+          imgEl.style.opacity = "0.75";
+          imgEl.setAttribute("src", targetImgSrc);
+          imgEl.alt = targetImgAlt;
+          requestAnimationFrame(() => {
+            imgEl.style.opacity = "1";
+          });
+        }
+      } else {
+        if (imgEl) {
+          imgEl.classList.add("hidden");
+          imgEl.removeAttribute("src");
+        }
+        if (placeholderEl) placeholderEl.classList.remove("hidden");
       }
 
       const artworkLabelEl = document.getElementById("mystery-artwork-label");

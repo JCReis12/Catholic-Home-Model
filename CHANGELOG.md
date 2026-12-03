@@ -4,6 +4,18 @@ Todas as alterações realizadas durante a transformação do projeto inicial (*
 
 ---
 
+## [1.2.7] — 2026-12-02
+
+### Inserção das Imagens Definitivas — Lote 3 (Mistérios Gozosos)
+- **`img/terco/gozosos/`** *(adicionados)*:
+  - Salvas as imagens dos 5 Mistérios Gozosos em qualidade original (`1-anunciacao.jpg`, `2-visitacao.jpg`, `3-nascimento.jpg`, `4-apresentacao.jpg` e `5-encontro-doutores.jpg`).
+- **`js/rosario-data.js`** *(atualizado)*:
+  - Vinculada a propriedade `image` nos 5 Mistérios Gozosos.
+- **`pages/terco-mariano-oracao.html`**, **`pages/terco-mariano-contemplativo.html`** e **`js/rosario-engine.js`** *(atualizados)*:
+  - Reativada a tag `<img id="mystery-artwork">` em tela cheia com alternância automática: exibe a obra sacra sempre que disponível e mantém o marcador descritivo apenas nos mistérios ainda pendentes.
+
+---
+
 ## [1.2.6] — 2026-12-02
 
 ### Inserção das Imagens Definitivas — Lote 2 (Capas dos 4 Grupos de Mistérios)
