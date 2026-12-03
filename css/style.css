@@ -86,3 +86,150 @@
   transform: translateY(0);
   pointer-events: auto;
 }
+
+/* Moldura Clássica Dourada (Hero Virgem Maria)
+ * Inspiração renascentista/barroca detalhada e equilibrada, expandindo pelo espaço externo
+ * sem reduzir a área útil da pintura
+ */
+.sacred-hero-frame {
+  position: relative;
+  padding: 8px;
+  border-radius: 3px;
+  background:
+    linear-gradient(
+      135deg,
+      #fbf0c4 0%,
+      #d4ab4e 16%,
+      #7c5912 38%,
+      #d6b058 62%,
+      #f8e4a8 82%,
+      #6f4e0d 100%
+    );
+  box-shadow:
+    0 32px 68px -16px rgba(0, 37, 75, 0.32),
+    0 14px 30px -8px rgba(96, 68, 12, 0.30),
+    inset 0 2px 0 rgba(255, 251, 235, 0.94),
+    inset 0 -2px 0 rgba(56, 38, 5, 0.88),
+    inset 2px 0 0 rgba(255, 246, 214, 0.82),
+    inset -2px 0 0 rgba(68, 46, 7, 0.84);
+}
+
+@media (min-width: 640px) {
+  .sacred-hero-frame {
+    padding: 9px;
+  }
+}
+
+/* Filete duplo dourado externo para acabamento clássico de galeria */
+.sacred-hero-frame::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border: 1px solid rgba(196, 158, 76, 0.52);
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 2px rgba(255, 244, 206, 0.16);
+  pointer-events: none;
+}
+
+/* Canal rebaixado clássico (friso côncavo com micro-entalhe em ouro envelhecido) */
+.sacred-hero-frame-cove {
+  position: relative;
+  padding: 6px;
+  border-radius: 2px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 244, 206, 0.14) 0px,
+      rgba(255, 244, 206, 0.14) 2px,
+      rgba(48, 32, 4, 0.16) 2px,
+      rgba(48, 32, 4, 0.16) 5px
+    ),
+    linear-gradient(
+      145deg,
+      #68490c 0%,
+      #b38b34 28%,
+      #7c5812 58%,
+      #cda449 85%,
+      #5c3f09 100%
+    );
+  box-shadow:
+    inset 0 2px 5px rgba(32, 20, 2, 0.65),
+    inset 0 -1.5px 2px rgba(255, 243, 204, 0.5),
+    0 1px 0 rgba(255, 247, 222, 0.55);
+}
+
+@media (min-width: 640px) {
+  .sacred-hero-frame-cove {
+    padding: 7px;
+  }
+}
+
+/* Friso interno perolado clássico (contas esculpidas) + filete dourado */
+.sacred-hero-frame-inner {
+  position: relative;
+  padding: 5px;
+  border-radius: 2px;
+  background: linear-gradient(
+    135deg,
+    #f6de99 0%,
+    #bc9135 28%,
+    #5a3e08 62%,
+    #e0ba60 88%,
+    #886215 100%
+  );
+  box-shadow:
+    inset 0 0 0 1px rgba(48, 32, 4, 0.62),
+    0 1px 3px rgba(36, 23, 2, 0.5);
+}
+
+.sacred-hero-frame-inner::before {
+  content: "";
+  position: absolute;
+  inset: 1.5px;
+  border: 2px dotted rgba(255, 246, 212, 0.85);
+  border-radius: 1px;
+  pointer-events: none;
+}
+
+.sacred-hero-canvas {
+  border: 1.5px solid #422c05;
+  box-shadow:
+    0 0 0 1px rgba(247, 224, 160, 0.55),
+    inset 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Cantoneiras clássicas de folhas de acanto e volutas em ouro esculpido */
+.sacred-corner-ornament {
+  position: absolute;
+  width: 78px;
+  height: 78px;
+  pointer-events: none;
+  z-index: 20;
+  filter: drop-shadow(0 2px 4px rgba(32, 20, 2, 0.42));
+}
+
+@media (min-width: 640px) {
+  .sacred-corner-ornament {
+    width: 92px;
+    height: 92px;
+  }
+}
+
+/* Ornamentos sutis de acanto no centro das bordas (topo, base e laterais) */
+.sacred-edge-ornament-h {
+  position: absolute;
+  width: 96px;
+  height: 22px;
+  pointer-events: none;
+  z-index: 20;
+  filter: drop-shadow(0 2px 3px rgba(32, 20, 2, 0.38));
+}
+
+.sacred-edge-ornament-v {
+  position: absolute;
+  width: 22px;
+  height: 96px;
+  pointer-events: none;
+  z-index: 20;
+  filter: drop-shadow(0 2px 3px rgba(32, 20, 2, 0.38));
+}

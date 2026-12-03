@@ -1,10 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
   <title>Santo Terço Mariano — Seleção dos Mistérios | ORANTIBUS</title>
   <meta name="description" content="Escolha os Mistérios Gozosos, Luminosos, Dolorosos ou Gloriosos e reze o Santo Terço Mariano com acompanhamento guiado." />
+  <link href="../img/escudo-orantibus.svg" rel="icon" type="image/svg+xml" />
   <link href="https://fonts.googleapis.com" rel="preconnect" />
   <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;display=swap" rel="stylesheet" />
@@ -40,9 +41,6 @@
         <button aria-label="Abrir menu de navegação" aria-expanded="false" class="lg:hidden w-9 h-9 rounded-DEFAULT bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container transition-colors" id="mobile-menu-toggle" type="button">
           <span class="font-label-caps text-sm font-bold leading-none">I</span>
         </button>
-        <div class="hidden lg:flex w-8 h-8 rounded-full bg-primary items-center justify-center">
-          <span class="font-label-caps text-sm font-bold leading-none">I</span>
-        </div>
       </div>
     </div>
     <div class="hidden lg:hidden bg-surface-container-lowest border-t border-surface-container px-margin py-space-md" id="mobile-menu-panel">
@@ -84,8 +82,11 @@
           <div class="absolute top-0 left-8 md:left-12 -translate-y-1/2 px-space-md py-0.5 bg-secondary text-on-secondary rounded-full shadow-sm flex items-center gap-space-xs"> <span class="font-label-caps text-label-caps uppercase tracking-wider">Liturgia Cotidiana</span>
           </div>
           <div class="flex items-center gap-space-md pt-2 md:pt-0">
-            <div class="w-14 h-14 rounded-full bg-secondary-fixed/30 flex items-center justify-center text-secondary shrink-0 shadow-inner">
-              <span class="font-label-caps text-sm font-bold leading-none">I</span>
+            <div class="w-14 h-14 rounded-full bg-secondary-fixed/30 flex items-center justify-center text-secondary shrink-0 shadow-inner" title="Santo Terço do Dia">
+              <svg aria-hidden="true" class="w-7 h-7" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="8.5" r="5" stroke="currentColor" stroke-dasharray="1.5 2.4" stroke-linecap="round" stroke-width="1.8" />
+                <path d="M12 13.5V21M9.2 17H14.8" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" />
+              </svg>
             </div>
             <div>
               <span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest block mb-0.5">Indicação Canônica do Dia</span>
@@ -119,15 +120,18 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-space-lg">
           <!-- 1. Mistérios Gozosos -->
           <article class="relative group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-group-card="gozosos" id="misterios-gozosos">
-            <div class="relative h-72 w-full overflow-hidden bg-surface-container">
-              <img alt="Pintura sacra dos Mistérios Gozosos" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBARlETN3-RzYyX9EkkuGW1UyBFcqcLr5sWiCxAa9s0p8L9FUEO9r-2--DfE1lCc5RtwbOUof2Qe8RNKnXyFmdoOM1q_4IIv2rGxEZuaQYxko3ryQw2PR-OtSYP8i3BcGqTX0PAE2mTxwwK8eh1kQOeks0ckLh_zZsQ7RhwxAXd4XJZUK9x0DTrLhBC9zHLbEzV2VVLOopQ2GIRIr-hrwIsqm8fwJeJ8XPvZeb4HIYE" />
-              <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+            <div class="relative h-72 w-full overflow-hidden bg-primary">
+              <img alt="Mistérios Gozosos — Adoração dos Pastores no Nascimento de Jesus" class="w-full h-full object-cover object-[50%_45%] group-hover:scale-105 transition-transform duration-700" src="../img/terco/capas/misterios-gozosos.jpg" />
               <div class="absolute top-4 left-4 flex items-center gap-2">
                 <span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-sm rounded-DEFAULT text-primary font-label-caps text-label-caps tracking-widest uppercase shadow-sm">Segundas &amp; Sábados</span>
                 <span class="hidden px-space-sm py-1 bg-secondary text-on-secondary rounded-DEFAULT font-label-caps text-label-caps tracking-widest uppercase shadow-sm" data-today-badge>Hoje</span>
               </div>
-              <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-secondary shadow-sm">
-                <span class="font-label-caps text-sm font-bold leading-none">I</span>
+              <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-secondary shadow-sm" title="Mistérios Gozosos — Estrela de Belém">
+                <svg aria-hidden="true" class="w-5 h-5" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 2.5L13.9 9.1L20.5 11L13.9 12.9L12 19.5L10.1 12.9L3.5 11L10.1 9.1L12 2.5Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.65" />
+                  <path d="M6.4 5.4L9.2 8.2M17.6 5.4L14.8 8.2M6.4 16.6L9.2 13.8M17.6 16.6L14.8 13.8" stroke="currentColor" stroke-linecap="round" stroke-width="1.5" />
+                  <circle cx="12" cy="11" fill="currentColor" r="1.2" />
+                </svg>
               </div>
             </div>
             <div class="p-space-lg pt-2 flex flex-col flex-1 justify-between">
@@ -156,15 +160,21 @@
 
           <!-- 2. Mistérios Luminosos -->
           <article class="relative group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-group-card="luminosos" id="misterios-luminosos">
-            <div class="relative h-72 w-full overflow-hidden bg-surface-container">
-              <img alt="Pintura sacra dos Mistérios Luminosos" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgeCUzAOwzqTdY8xn5oRIBROR8l3IYfsWGpZu444HgBTd56pmjmDrBb-1nGjHFd3h3gJMt478JhVcrdLYConAVaGc1wcsTs9sZbZmU3zmV1C9aVhSBXzNqrIWZMN7p7lzSSd5_rZR5k4Fc_D9dJ9sMxkBtltDrncCEr1PKsoAQa6RE2c09KEmoeWjHSbIyUA9vyqJz_AiverATqq2P47l-9lxrPtAPmYc4gEMjdj9E" />
-              <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+            <div class="relative h-72 w-full overflow-hidden bg-primary">
+              <img alt="Mistérios Luminosos — Anúncio do Reino no Sermão da Montanha" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" src="../img/terco/capas/misterios-luminosos.jpg" />
               <div class="absolute top-4 left-4 flex items-center gap-2">
                 <span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-sm rounded-DEFAULT text-primary font-label-caps text-label-caps tracking-widest uppercase shadow-sm">Quintas-feiras</span>
                 <span class="hidden px-space-sm py-1 bg-secondary text-on-secondary rounded-DEFAULT font-label-caps text-label-caps tracking-widest uppercase shadow-sm" data-today-badge>Hoje</span>
               </div>
-              <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-secondary shadow-sm">
-                <span class="font-label-caps text-sm font-bold leading-none">I</span>
+              <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-secondary shadow-sm" title="Mistérios Luminosos — Cálice e Eucaristia">
+                <svg aria-hidden="true" class="w-5 h-5" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Hóstia com Cruz -->
+                  <path d="M8.3 9.5A4.2 4.2 0 1 1 15.7 9.5" stroke="currentColor" stroke-linecap="round" stroke-width="1.65" />
+                  <path d="M12 5.1V9M10.4 6.7H13.6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5" />
+                  <!-- Cálice -->
+                  <path d="M7.2 10.8H16.8V12.6C16.8 15.3 14.7 17.3 12 17.3C9.3 17.3 7.2 15.3 7.2 12.6V10.8Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.65" />
+                  <path d="M12 17.3V20.8M9 21H15M10.8 19H13.2" stroke="currentColor" stroke-linecap="round" stroke-width="1.65" />
+                </svg>
               </div>
             </div>
             <div class="p-space-lg pt-2 flex flex-col flex-1 justify-between">
@@ -193,15 +203,20 @@
 
           <!-- 3. Mistérios Dolorosos -->
           <article class="relative group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-group-card="dolorosos" id="misterios-dolorosos">
-            <div class="relative h-72 w-full overflow-hidden bg-surface-container">
-              <img alt="Pintura sacra dos Mistérios Dolorosos" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuTtoNUFMuKulNhoATfxj_jnAEbaSo6UUTR--7nOrjW9Pe9IjNFKCCStBmB_4NL6ZDUpee2XcSittOSqAN8WBfm7BlIgSKJkDcQy9BNbDlcZKoHBnYFn1-_KNSdrcsEywqMpn_KMDaRUhT9hLL-0eojo4yHzS-uMHOBV9ruNjEXQ-yUYGCG6t5X6I2SQI95QvZo_DjEVadbm3ShMZBdeFJI6jU6Jws9PtolVZCXEO5" />
-              <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+            <div class="relative h-72 w-full overflow-hidden bg-primary">
+              <img alt="Mistérios Dolorosos — Crucificação de Nosso Senhor no Calvário" class="w-full h-full object-cover object-[50%_20%] group-hover:scale-105 transition-transform duration-700" src="../img/terco/capas/misterios-dolorosos.jpg" />
               <div class="absolute top-4 left-4 flex items-center gap-2">
                 <span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-sm rounded-DEFAULT text-primary font-label-caps text-label-caps tracking-widest uppercase shadow-sm">Terças &amp; Sextas</span>
                 <span class="hidden px-space-sm py-1 bg-secondary text-on-secondary rounded-DEFAULT font-label-caps text-label-caps tracking-widest uppercase shadow-sm" data-today-badge>Hoje</span>
               </div>
-              <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-secondary shadow-sm">
-                <span class="font-label-caps text-sm font-bold leading-none">I</span>
+              <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-secondary shadow-sm" title="Mistérios Dolorosos — Coroa de Espinhos">
+                <svg aria-hidden="true" class="w-5 h-5" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Ramos entrelaçados da Coroa de Espinhos -->
+                  <circle cx="12" cy="12" r="6.8" stroke="currentColor" stroke-width="1.65" />
+                  <path d="M7.2 7.2C9.5 5.6 12.2 6.8 14.5 5.4M16.8 7.2C18.4 9.5 17.2 12.2 18.6 14.5M16.8 16.8C14.5 18.4 11.8 17.2 9.5 18.6M7.2 16.8C5.6 14.5 6.8 11.8 5.4 9.5" stroke="currentColor" stroke-linecap="round" stroke-width="1.45" />
+                  <!-- Espinhos radiais -->
+                  <path d="M12 5.2V3.2M12 18.8V20.8M5.2 12H3.2M18.8 12H20.8M7.2 7.2L5.7 5.7M16.8 7.2L18.3 5.7M7.2 16.8L5.7 18.3M16.8 16.8L18.3 18.3" stroke="currentColor" stroke-linecap="round" stroke-width="1.55" />
+                </svg>
               </div>
             </div>
             <div class="p-space-lg pt-2 flex flex-col flex-1 justify-between">
@@ -230,15 +245,25 @@
 
           <!-- 4. Mistérios Gloriosos -->
           <article class="relative group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between" data-group-card="gloriosos" id="misterios-gloriosos">
-            <div class="relative h-72 w-full overflow-hidden bg-surface-container">
-              <img alt="Pintura sacra dos Mistérios Gloriosos" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1jZOkr5iT7-MgyaUEXhrUN0tO-xbs2_rUI-kvDwJAdrFeRslODNvQwsgt38wc08bUOMTzC8C7z18YtLLMUJGNegXI6Bsh4iHa7o4d90mOX9Gf876EiCgIm8B8UhW6dajmiN20dotmZ_LK8Ns45CBaicY6MssvXHk0tIQAevqzfXCNjUBTiEl_tH6zbP_mxL64lbnHPq9Ohuhrp_5qBuM8bGudmC8YVGkKlBm0XT_0" />
-              <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/30 to-transparent"></div>
+            <div class="relative h-72 w-full overflow-hidden bg-primary">
+              <img alt="Mistérios Gloriosos — Coroação de Nossa Senhora pela Santíssima Trindade" class="w-full h-full object-cover object-[50%_25%] group-hover:scale-105 transition-transform duration-700" src="../img/terco/capas/misterios-gloriosos.jpg" />
               <div class="absolute top-4 left-4 flex items-center gap-2">
                 <span class="px-space-sm py-1 bg-surface-container-lowest/90 backdrop-blur-sm rounded-DEFAULT text-primary font-label-caps text-label-caps tracking-widest uppercase shadow-sm">Quartas &amp; Domingos</span>
                 <span class="hidden px-space-sm py-1 bg-secondary text-on-secondary rounded-DEFAULT font-label-caps text-label-caps tracking-widest uppercase shadow-sm" data-today-badge>Hoje</span>
               </div>
-              <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-secondary shadow-sm">
-                <span class="font-label-caps text-sm font-bold leading-none">I</span>
+              <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-secondary shadow-sm" title="Mistérios Gloriosos — Coroa Real com Cruz">
+                <svg aria-hidden="true" class="w-5 h-5" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Cruz e orbe no topo -->
+                  <path d="M12 2.5V5.8M10.7 3.8H13.3" stroke="currentColor" stroke-linecap="round" stroke-width="1.55" />
+                  <circle cx="12" cy="7.2" r="1.4" stroke="currentColor" stroke-width="1.5" />
+                  <!-- Arcos da coroa real -->
+                  <path d="M5.5 16C3.6 13.5 3.6 9.5 6.4 8.2C8.4 7.3 10.4 8 11.2 9.2M18.5 16C20.4 13.5 20.4 9.5 17.6 8.2C15.6 7.3 13.6 8 12.8 9.2M12 8.6V16" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" />
+                  <!-- Aro com gemas -->
+                  <rect height="4.2" rx="1.2" stroke="currentColor" stroke-width="1.6" width="14" x="5" y="16" />
+                  <circle cx="8.5" cy="18.1" fill="currentColor" r="0.85" />
+                  <circle cx="12" cy="18.1" fill="currentColor" r="1" />
+                  <circle cx="15.5" cy="18.1" fill="currentColor" r="0.85" />
+                </svg>
               </div>
             </div>
             <div class="p-space-lg pt-2 flex flex-col flex-1 justify-between">

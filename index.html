@@ -5,6 +5,7 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
   <title>ORANTIBUS — Portal Litúrgico e Plataforma Católica de Oração</title>
   <meta name="description" content="ORANTIBUS é uma plataforma católica digital voltada à oração guiada do Santo Terço Mariano, Terço da Divina Misericórdia, Galeria de Santos e Liturgia Diária." />
+  <link href="img/escudo-orantibus.svg" rel="icon" type="image/svg+xml" />
   <link href="https://fonts.googleapis.com" rel="preconnect" />
   <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;display=swap" rel="stylesheet" />
@@ -40,9 +41,6 @@
         <button aria-label="Abrir menu de navegação" aria-expanded="false" class="lg:hidden w-9 h-9 rounded-DEFAULT bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container transition-colors" id="mobile-menu-toggle" type="button">
           <span class="font-label-caps text-sm font-bold leading-none">I</span>
         </button>
-        <div class="hidden lg:flex w-8 h-8 rounded-full bg-primary items-center justify-center" title="Espaço do Fiel">
-          <span class="font-label-caps text-sm font-bold leading-none">I</span>
-        </div>
       </div>
     </div>
     <!-- Menu Mobile -->
@@ -96,21 +94,117 @@
               </div>
             </div>
             <!-- Coluna da Pintura Mariana Renascentista -->
-            <div class="lg:col-span-5 relative mt-space-lg lg:mt-0 flex justify-center">
-              <div class="relative w-full max-w-md aspect-[3/4] bg-surface-container rounded-DEFAULT p-space-sm shadow-xl">
-                <div class="w-full h-full relative overflow-hidden rounded-DEFAULT">
-                  <img alt="Pintura sacra renascentista da Virgem Maria em serena oração" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm6p55yarn5Zf671By00hrrHMInBLcqcjKkaqjPlgpp1p8gQtEZMCtnwAcHX3w9T7m_6pog-lkGqDballEziAno9GvE0DygKqrztxgv8evrIw1GNpZ30LytEnsSsKroG0uvJ8OH-BjCaO2xjVu0Sb-b4Z2leihCTFEfs8IgVN3ejXOMuvWRFkToDOWQP9cttgRh3ydESgAuEuDakB6QrkBJgTCbCX5geWga1LvpzsA" />
-                  <div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent"></div>
-                  <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
-                    <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">Mater Dei · Regina Caeli</span>
-                    <p class="font-quote-sacred text-quote-sacred text-on-primary italic leading-snug mt-space-xs">“Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra.”
-                    </p>
-                    <span class="font-body-sm text-body-sm text-surface-container-high block mt-space-xs font-light">São Lucas 1, 38</span>
+            <div class="lg:col-span-5 relative mt-space-lg lg:mt-0 px-3 py-4 flex justify-center">
+              <!-- Definições SVG compartilhadas da moldura clássica (ouro esculpido, cantoneiras e frisos de acanto) -->
+              <svg aria-hidden="true" class="absolute w-0 h-0 overflow-hidden pointer-events-none" focusable="false">
+                <defs>
+                  <linearGradient id="orantibus-gold-carved" x1="0%" x2="100%" y1="0%" y2="100%">
+                    <stop offset="0%" stop-color="#fff6d4" />
+                    <stop offset="24%" stop-color="#e3be60" />
+                    <stop offset="52%" stop-color="#876113" />
+                    <stop offset="78%" stop-color="#f5db90" />
+                    <stop offset="100%" stop-color="#65460a" />
+                  </linearGradient>
+                  <linearGradient id="orantibus-gold-light" x1="0%" x2="100%" y1="0%" y2="100%">
+                    <stop offset="0%" stop-color="#fffae4" />
+                    <stop offset="48%" stop-color="#e8c46d" />
+                    <stop offset="100%" stop-color="#9c731e" />
+                  </linearGradient>
+
+                  <!-- Cantoneira Clássica Esculpida (acanto em leque + volutas duplas simétricas) -->
+                  <symbol id="orantibus-acanthus-corner" viewBox="0 0 110 110">
+                    <!-- Folha de acanto diagonal principal no vértice -->
+                    <path d="M5 5 C19 2, 31 8, 35 19 C28 16, 22 19, 22 22 C19 22, 16 28, 19 35 C8 31, 2 19, 5 5 Z" fill="url(#orantibus-gold-carved)" stroke="#523807" stroke-width="1" />
+                    <!-- Lobos internos da folha de acanto -->
+                    <path d="M11 11 C20 10, 27 14, 30 22 C24 21, 21 24, 22 30 C14 27, 10 20, 11 11 Z" fill="url(#orantibus-gold-light)" stroke="#6c4d0e" stroke-width="0.7" />
+                    <path d="M8 8 C16 7, 23 11, 26 17 M8 8 C7 16, 11 23, 17 26" fill="none" stroke="#fff8dc" stroke-linecap="round" stroke-opacity="0.82" stroke-width="1" />
+
+                    <!-- Voluta superior dupla (acanto barroco minimalista) -->
+                    <path d="M22 9 C35 2, 52 3, 66 10 C75 14, 86 14, 98 9 C90 18, 77 20, 64 15 C54 12, 42 12, 31 17 C26 18, 22 14, 22 9 Z" fill="url(#orantibus-gold-carved)" stroke="#523807" stroke-width="0.95" />
+                    <path d="M26 10 C39 5, 53 6, 65 12 C75 16, 85 15, 93 11" fill="none" stroke="#fff7d8" stroke-linecap="round" stroke-opacity="0.78" stroke-width="0.95" />
+                    <!-- Folhas secundárias sob a voluta superior -->
+                    <path d="M44 14 C48 20, 56 22, 62 18 C57 24, 48 24, 42 18 Z" fill="url(#orantibus-gold-light)" stroke="#62440b" stroke-width="0.7" />
+                    <path d="M68 15 C73 20, 80 20, 86 16 C81 22, 73 22, 67 18 Z" fill="url(#orantibus-gold-light)" stroke="#62440b" stroke-width="0.65" />
+                    <circle cx="98" cy="9" fill="url(#orantibus-gold-light)" r="2.2" stroke="#5c4009" stroke-width="0.65" />
+
+                    <!-- Voluta lateral esquerda simétrica -->
+                    <path d="M9 22 C2 35, 3 52, 10 66 C14 75, 14 86, 9 98 C18 90, 20 77, 15 64 C12 54, 12 42, 17 31 C18 26, 14 22, 9 22 Z" fill="url(#orantibus-gold-carved)" stroke="#523807" stroke-width="0.95" />
+                    <path d="M10 26 C5 39, 6 53, 12 65 C16 75, 15 85, 11 93" fill="none" stroke="#fff7d8" stroke-linecap="round" stroke-opacity="0.78" stroke-width="0.95" />
+                    <!-- Folhas secundárias ao lado da voluta esquerda -->
+                    <path d="M14 44 C20 48, 22 56, 18 62 C24 57, 24 48, 18 42 Z" fill="url(#orantibus-gold-light)" stroke="#62440b" stroke-width="0.7" />
+                    <path d="M15 68 C20 73, 20 80, 16 86 C22 81, 22 73, 18 67 Z" fill="url(#orantibus-gold-light)" stroke="#62440b" stroke-width="0.65" />
+                    <circle cx="9" cy="98" fill="url(#orantibus-gold-light)" r="2.2" stroke="#5c4009" stroke-width="0.65" />
+
+                    <!-- Florão interno no encontro do canal rebaixado -->
+                    <path d="M22 22 C28 22, 33 25, 35 31 C29 30, 26 32, 25 36 C21 31, 20 26, 22 22 Z" fill="url(#orantibus-gold-light)" stroke="#5c4009" stroke-width="0.7" />
+                    <circle cx="17" cy="17" fill="url(#orantibus-gold-light)" r="3" stroke="#5c4009" stroke-width="0.8" />
+                    <circle cx="17" cy="17" fill="#fff9e2" r="1.1" />
+                  </symbol>
+
+                  <!-- Ornamento Clássico de Acanto Horizontal (centro discreto das bordas superior/inferior) -->
+                  <symbol id="orantibus-acanthus-edge-h" viewBox="0 0 120 26">
+                    <path d="M60 4 C54 7, 50 13, 45 14 C36 16, 25 10, 14 14 C23 19, 36 20, 48 18 C54 17, 57 20, 60 22 C63 20, 66 17, 72 18 C84 20, 97 19, 106 14 C95 10, 84 16, 75 14 C70 13, 66 7, 60 4 Z" fill="url(#orantibus-gold-carved)" stroke="#523807" stroke-width="0.9" />
+                    <path d="M60 7 C56 10, 52 14, 46 15 C38 17, 29 13, 20 15 M60 7 C64 10, 68 14, 74 15 C82 17, 91 13, 100 15" fill="none" stroke="#fff7d8" stroke-linecap="round" stroke-opacity="0.78" stroke-width="0.85" />
+                    <circle cx="60" cy="13" fill="url(#orantibus-gold-light)" r="2.6" stroke="#5c4009" stroke-width="0.7" />
+                    <circle cx="14" cy="14" fill="url(#orantibus-gold-light)" r="1.8" stroke="#5c4009" stroke-width="0.6" />
+                    <circle cx="106" cy="14" fill="url(#orantibus-gold-light)" r="1.8" stroke="#5c4009" stroke-width="0.6" />
+                  </symbol>
+
+                  <!-- Ornamento Clássico de Acanto Vertical (centro discreto das bordas laterais) -->
+                  <symbol id="orantibus-acanthus-edge-v" viewBox="0 0 26 120">
+                    <path d="M4 60 C7 54, 13 50, 14 45 C16 36, 10 25, 14 14 C19 23, 20 36, 18 48 C17 54, 20 57, 22 60 C20 63, 17 66, 18 72 C20 84, 19 97, 14 106 C10 95, 16 84, 14 75 C13 70, 7 66, 4 60 Z" fill="url(#orantibus-gold-carved)" stroke="#523807" stroke-width="0.9" />
+                    <path d="M7 60 C10 56, 14 52, 15 46 C17 38, 13 29, 15 20 M7 60 C10 64, 14 68, 15 74 C17 82, 13 91, 15 100" fill="none" stroke="#fff7d8" stroke-linecap="round" stroke-opacity="0.78" stroke-width="0.85" />
+                    <circle cx="13" cy="60" fill="url(#orantibus-gold-light)" r="2.6" stroke="#5c4009" stroke-width="0.7" />
+                    <circle cx="14" cy="14" fill="url(#orantibus-gold-light)" r="1.8" stroke="#5c4009" stroke-width="0.6" />
+                    <circle cx="14" cy="106" fill="url(#orantibus-gold-light)" r="1.8" stroke="#5c4009" stroke-width="0.6" />
+                  </symbol>
+                </defs>
+              </svg>
+
+              <!-- Moldura Clássica Dourada expandindo pelo espaço externo (sem reduzir a área da imagem) -->
+              <div class="sacred-hero-frame w-full max-w-[calc(28rem+45px)]">
+                <!-- Cantoneiras Clássicas de Acanto (4 cantos externos) -->
+                <svg aria-hidden="true" class="sacred-corner-ornament -top-3 -left-3" focusable="false">
+                  <use href="#orantibus-acanthus-corner" />
+                </svg>
+                <svg aria-hidden="true" class="sacred-corner-ornament -top-3 -right-3 -scale-x-100" focusable="false">
+                  <use href="#orantibus-acanthus-corner" />
+                </svg>
+                <svg aria-hidden="true" class="sacred-corner-ornament -bottom-3 -left-3 -scale-y-100" focusable="false">
+                  <use href="#orantibus-acanthus-corner" />
+                </svg>
+                <svg aria-hidden="true" class="sacred-corner-ornament -bottom-3 -right-3 -scale-x-100 -scale-y-100" focusable="false">
+                  <use href="#orantibus-acanthus-corner" />
+                </svg>
+
+                <!-- Palmetas de Acanto Sutis nos Centros das 4 Bordas (sem ícone) -->
+                <svg aria-hidden="true" class="sacred-edge-ornament-h -top-[10px] left-1/2 -translate-x-1/2" focusable="false">
+                  <use href="#orantibus-acanthus-edge-h" />
+                </svg>
+                <svg aria-hidden="true" class="sacred-edge-ornament-h -bottom-[10px] left-1/2 -translate-x-1/2 -scale-y-100" focusable="false">
+                  <use href="#orantibus-acanthus-edge-h" />
+                </svg>
+                <svg aria-hidden="true" class="sacred-edge-ornament-v -left-[10px] top-1/2 -translate-y-1/2" focusable="false">
+                  <use href="#orantibus-acanthus-edge-v" />
+                </svg>
+                <svg aria-hidden="true" class="sacred-edge-ornament-v -right-[10px] top-1/2 -translate-y-1/2 -scale-x-100" focusable="false">
+                  <use href="#orantibus-acanthus-edge-v" />
+                </svg>
+
+                <!-- Canal rebaixado clássico + Friso perolado interno + Tela da Virgem Maria em tamanho pleno -->
+                <div class="sacred-hero-frame-cove">
+                  <div class="sacred-hero-frame-inner">
+                    <div class="sacred-hero-canvas w-full aspect-[3/4] relative overflow-hidden rounded-[1px]">
+                      <img alt="Virgem Maria em Oração" class="w-full h-full object-cover object-top" src="img/home/virgem-maria-oracao.jpg" />
+                      <div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent pointer-events-none"></div>
+                      <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
+                        <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">Mater Dei · Regina Caeli</span>
+                        <p class="font-quote-sacred text-quote-sacred text-on-primary italic leading-snug mt-space-xs">“Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra.”
+                        </p>
+                        <span class="font-body-sm text-body-sm text-surface-container-high block mt-space-xs font-light">São Lucas 1, 38</span>
+                      </div>
+                    </div>
                   </div>
-                </div>
-                <!-- Moldura e Ornamento Sacro Flutuante -->
-                <div class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center shadow-md">
-                  <span class="font-label-caps text-sm font-bold leading-none">I</span>
                 </div>
               </div>
             </div>
@@ -133,9 +227,9 @@
           <div class="flex flex-col gap-space-xl">
             <!-- CARD 1: SANTO TERÇO MARIANO (Maior Destaque) -->
             <article class="w-full bg-surface-container-lowest rounded-xl shadow-lg overflow-hidden flex flex-col md:flex-row">
-              <div class="w-full md:w-5/12 relative min-h-[320px] md:min-h-full">
-                <img alt="Pintura sacra de Nossa Senhora com o Menino Jesus e o Santo Terço" class="w-full h-full object-cover absolute inset-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqtnvI2DGxzduYhhcQaX_Pc6PFNPa8HC4tAWo6Mf9QVYQTcxLITom_ZiWeBkEF_gfIRkXdOouZoffo7EEF5civkowbt9xoFprkusYWSuT8gjWQHoN9Qm_Ptd9D3UTPfSDbl8UE6uOURG66K-8Ahy9-xB2-ATIJ6kUCzeqwizsRDojfh-C9dPWnB9HIPsy1z8x5TdEP9jtQuAMewfaaidNKwA_5gcn3I6z3cz51X4N8" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent md:hidden"></div>
+              <div class="w-full md:w-5/12 relative min-h-[320px] md:min-h-full overflow-hidden">
+                <img alt="Nossa Senhora com o Menino Jesus entregando o Santo Terço" class="w-full h-full object-cover object-center absolute inset-0" src="img/home/nossa-senhora-terco.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent md:hidden pointer-events-none"></div>
                 <div class="absolute top-space-md left-space-md bg-secondary text-on-secondary px-space-sm py-space-xs rounded-DEFAULT shadow">
                   <span class="font-label-caps text-label-caps uppercase tracking-wider">Devoção Máxima</span>
                 </div>
@@ -172,9 +266,9 @@
 
             <!-- CARD 2: TERÇO DA DIVINA MISERICÓRDIA (Verticalmente Alinhado Abaixo) -->
             <article class="w-full bg-surface-container-lowest rounded-xl shadow-lg overflow-hidden flex flex-col md:flex-row">
-              <div class="w-full md:w-5/12 relative min-h-[300px] md:min-h-full">
-                <img alt="Pintura tradicional de Jesus Misericordioso segundo a visão de Santa Faustina" class="w-full h-full object-cover absolute inset-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDIiNRWk3w5H7xVj3hXugeNiabJ8zVvzRCHL-wcaXF0vHIKsInle-MyV_0he8d5qM-4jRJaoRORKX5u9djlybV0KszxVEUOWcp44YAE-xi_-LKX2w75qDi8Hyv8dG2kxU8eq2EniIG1iALqtYhrihBdHoUcpfdn_I8VngfEBxmqLT6M8hehQ29oK8Gf3Zy48dHuv2XQM12ZeZX5n7HpLe_Us5yfCm5c3vQiaTv19BP" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent md:hidden"></div>
+              <div class="w-full md:w-5/12 relative min-h-[300px] md:min-h-full overflow-hidden">
+                <img alt="Jesus Misericordioso" class="w-full h-full object-cover object-top absolute inset-0" src="img/home/jesus-misericordioso.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent md:hidden pointer-events-none"></div>
                 <div class="absolute top-space-md left-space-md bg-primary text-on-primary px-space-sm py-space-xs rounded-DEFAULT shadow">
                   <span class="font-label-caps text-label-caps uppercase tracking-wider">Hora da Misericórdia (15h)</span>
                 </div>
@@ -232,8 +326,8 @@
             <!-- São Francisco -->
             <div class="group cursor-pointer bg-surface-container rounded-DEFAULT overflow-hidden shadow hover:shadow-xl transition-all duration-300 flex flex-col h-full" onclick="openSaintModal('francisco')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSaintModal('francisco');}" role="button" tabindex="0">
               <div class="w-full aspect-[3/4] relative overflow-hidden bg-surface-dim">
-                <img alt="São Francisco de Assis" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlUIj8w_th8GR582XnkHiW6KY_5bBLFpt7ABayvJSXMzIFbgtQTaOHYfPFA7uNRQin5ibxS-kDGMn8dBw062jHtPUDtl2NJSmH86vPz4LYpl9fDJZVPvdCrcCKm9Mlyf2p5LlV_PU-gDB_XgvWBNSaPdmkW4pu93i17xxZ9GF6XGPaS5aK0tA7kWaUqrfRgFjbAdEZsrlublV4tVLgmUc9rE691Ohav8xF5TlaIBk_" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+                <img alt="São Francisco de Assis" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="img/santos/sao-francisco.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
                 <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                   <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">1181 — 1226</span>
                   <h3 class="font-headline-md text-headline-md text-on-primary">São Francisco de Assis</h3>
@@ -250,8 +344,8 @@
             <!-- Santa Teresa de Ávila -->
             <div class="group cursor-pointer bg-surface-container rounded-DEFAULT overflow-hidden shadow hover:shadow-xl transition-all duration-300 flex flex-col h-full" onclick="openSaintModal('teresa')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSaintModal('teresa');}" role="button" tabindex="0">
               <div class="w-full aspect-[3/4] relative overflow-hidden bg-surface-dim">
-                <img alt="Santa Teresa de Ávila" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmH_ps_GfaWMFu7gv3m4ZVBusCgQU7FeOSWhwg57bB83-FgRWw16dOXsvLbjGQtmXSFtmsLDgx1QeXRwoezqVicJVCeqeb2IrTJo1lVv8j3qzMGpfR2lWZEdUuFnWL-z83wBeHs1OlKYSma5pfMIFcNn8HDQ-EHURGVGnTPt0xzHspB-KkXZ7LMKQybur4EaCPg51r70HU_PDRiQnNT0mN3f2GG6RnJdD45-Md1Em5" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+                <img alt="Santa Teresa de Ávila" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="img/santos/santa-teresa.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
                 <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                   <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">1515 — 1582</span>
                   <h3 class="font-headline-md text-headline-md text-on-primary">Santa Teresa de Ávila</h3>
@@ -268,8 +362,8 @@
             <!-- São João Paulo II -->
             <div class="group cursor-pointer bg-surface-container rounded-DEFAULT overflow-hidden shadow hover:shadow-xl transition-all duration-300 flex flex-col h-full" onclick="openSaintModal('joaopaulo')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSaintModal('joaopaulo');}" role="button" tabindex="0">
               <div class="w-full aspect-[3/4] relative overflow-hidden bg-surface-dim">
-                <img alt="São João Paulo II" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKnMJa_RorDSgCoH1sR1EZpHjFMD2tLl3k6FaEpDdrJf6R9hHb7YSPVRtrA5uW_9BsfVsuSazJbhpq0w_rBTtWn8L2jZYdjGpsTc6-5oEDUbR3UGkraf0znHR5VpVmYAMDOoJdIkFfKGlGqRZ-FL7Z8_ZUMnM9H_rdiM_KD9eDYGzwXeHqj4FvslGgKFo3gyIf-Zu8pS2hL96UIir8MLLoNbUQoB9FLbSgtMCfYsb7" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+                <img alt="São João Paulo II" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="img/santos/sao-joao-paulo-ii.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
                 <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                   <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">1920 — 2005</span>
                   <h3 class="font-headline-md text-headline-md text-on-primary">São João Paulo II</h3>
@@ -286,8 +380,8 @@
             <!-- Santa Teresinha -->
             <div class="group cursor-pointer bg-surface-container rounded-DEFAULT overflow-hidden shadow hover:shadow-xl transition-all duration-300 flex flex-col h-full" onclick="openSaintModal('teresinha')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSaintModal('teresinha');}" role="button" tabindex="0">
               <div class="w-full aspect-[3/4] relative overflow-hidden bg-surface-dim">
-                <img alt="Santa Teresinha" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyoNftf_0RjcT7_cpX8uhpCNG50MiVQO418-AVDmyAU460nnfCNU_YIZX9oNO7uqV-8NHL9DfA1fWTX3c_hwp5e9v0iBStoHOt3lmpb4w6kE5AQCEBqQ_gOA0AuzU5E-9Hal5aW_nU0b0UOqLG3AAy1u0-y-b-xyUTL141iSmGpVgOniN65GpAHQuKsCDZfJKf02_AnAX_6R4HGYCxMosImHkfdUVqO4G2rJvwyuPb" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+                <img alt="Santa Teresinha do Menino Jesus" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="img/santos/santa-teresinha.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
                 <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                   <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">1873 — 1897</span>
                   <h3 class="font-headline-md text-headline-md text-on-primary">Santa Teresinha</h3>
@@ -304,8 +398,8 @@
             <!-- Santo Tomás de Aquino -->
             <div class="group cursor-pointer bg-surface-container rounded-DEFAULT overflow-hidden shadow hover:shadow-xl transition-all duration-300 flex flex-col h-full" onclick="openSaintModal('tomas')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSaintModal('tomas');}" role="button" tabindex="0">
               <div class="w-full aspect-[3/4] relative overflow-hidden bg-surface-dim">
-                <img alt="Santo Tomás de Aquino" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCR7DeOc3tEptv5p5-Y4197c2rTb82xPH2CykOCDu8e6ymDq2TCk3mKfHX5w8lRU1RMzny6ZQR4JMU8Bk7FEAVr02hkQdW7hQlAB9WlKl1fDwS1w0YCjt8j7fHtvNjVKOCwXhkGcqJm76nkMzcC7SOAq4pYzQUoBztAM4KWoXqMSX0cX2z-cg0qvQo2yfxCtFo5GejPZgfuNB5NW5YM4Sl5iELya9rClKtg7Tqd3mNz" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+                <img alt="Santo Tomás de Aquino" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="img/santos/santo-tomas-aquino.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
                 <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                   <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">1225 — 1274</span>
                   <h3 class="font-headline-md text-headline-md text-on-primary">Santo Tomás de Aquino</h3>
@@ -322,8 +416,8 @@
             <!-- Santa Faustina Kowalska -->
             <div class="group cursor-pointer bg-surface-container rounded-DEFAULT overflow-hidden shadow hover:shadow-xl transition-all duration-300 flex flex-col h-full" onclick="openSaintModal('faustina')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSaintModal('faustina');}" role="button" tabindex="0">
               <div class="w-full aspect-[3/4] relative overflow-hidden bg-surface-dim">
-                <img alt="Santa Faustina Kowalska" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKhO_JPu5vPy23cppX3c5aIlWjEIif170Dg838TOXd1soW6hg_QGr1kTBVYJK8cnNv1K0pduwNcl9ybo2qAhEDXmqwT--s1T9j95TrcK7lq1oRBvGiUt0dvFXl7h8lC2hPSdhrdMgyBqWRQixgJfqzAolb-zWNYrGPVpmAjP3QygjDCgFQQ0gnsT5Pp-iB51sgkuCbgzdUx0bnbB2fLN2eudHykAcxdJXTFePUDle4" />
-                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+                <img alt="Santa Faustina Kowalska" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" src="img/santos/santa-faustina.jpg" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none"></div>
                 <div class="absolute bottom-space-md left-space-md right-space-md text-on-primary">
                   <span class="font-label-caps text-label-caps text-secondary-fixed tracking-widest uppercase">1905 — 1938</span>
                   <h3 class="font-headline-md text-headline-md text-on-primary">Santa Faustina Kowalska</h3>
@@ -346,9 +440,9 @@
           <div class="bg-surface-container-lowest rounded-xl shadow-xl overflow-hidden">
             <div class="grid grid-cols-1 lg:grid-cols-12">
               <!-- Imagem da Bíblia Clássica Encadernada Aberta -->
-              <div class="lg:col-span-5 relative min-h-[300px] lg:min-h-full">
-                <img alt="Bíblia Sagrada aberta sobre estante de madeira iluminada por luz suave" class="w-full h-full object-cover absolute inset-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmyjs9l-SoQq_P4hKXWsWee2iVsfDCTDtgK01bUDhZhcllaCnd_P6eK1MW8eA1qlhe2NJzBjBJR4UOdLxkBdOMD30tP1AbUvE_dl27nT3W2eOfxjSqddW2U_RLcZ5qKYBiZV8iqE43Grhs4OPvQEJ0kHn8gK2R_D3z4b5avSjFCIpRrNzcYL3dSVGWulmVErWRwa8F94hpfCLWCVC4z0S9pTQBECXDfMQYf-Z4SHpt" />
-                <div class="absolute inset-0 bg-primary/20"></div>
+              <div class="lg:col-span-5 relative min-h-[300px] lg:min-h-full overflow-hidden">
+                <img alt="Bíblia Sagrada aberta sobre estante de madeira" class="w-full h-full object-cover object-center absolute inset-0" src="img/home/biblia-sagrada.jpg" />
+                <div class="absolute inset-0 bg-primary/15 pointer-events-none"></div>
               </div>
               <!-- Conteúdo da Leitura e Reflexão -->
               <div class="lg:col-span-7 p-space-lg lg:p-12 flex flex-col justify-between">

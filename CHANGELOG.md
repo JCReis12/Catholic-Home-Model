@@ -4,6 +4,97 @@ Todas as alterações realizadas durante a transformação do projeto inicial (*
 
 ---
 
+## [1.2.7] — 2026-12-02
+
+### Inserção das Imagens Definitivas — Lote 3 (Mistérios Gozosos)
+- **`img/terco/gozosos/`** *(adicionados)*:
+  - Salvas as imagens dos 5 Mistérios Gozosos em qualidade original (`1-anunciacao.jpg`, `2-visitacao.jpg`, `3-nascimento.jpg`, `4-apresentacao.jpg` e `5-encontro-doutores.jpg`).
+- **`js/rosario-data.js`** *(atualizado)*:
+  - Vinculada a propriedade `image` nos 5 Mistérios Gozosos.
+- **`pages/terco-mariano-oracao.html`**, **`pages/terco-mariano-contemplativo.html`** e **`js/rosario-engine.js`** *(atualizados)*:
+  - Reativada a tag `<img id="mystery-artwork">` em tela cheia com alternância automática: exibe a obra sacra sempre que disponível e mantém o marcador descritivo apenas nos mistérios ainda pendentes.
+
+---
+
+## [1.2.6] — 2026-12-02
+
+### Inserção das Imagens Definitivas — Lote 2 (Capas dos 4 Grupos de Mistérios)
+- **`img/terco/capas/`** *(adicionados)*:
+  - Salvas as 4 capas enviadas em qualidade original sem compressão (`misterios-gozosos.jpg`, `misterios-luminosos.jpg`, `misterios-dolorosos.jpg` e `misterios-gloriosos.jpg`).
+- **`pages/terco-mariano.html`** *(atualizado)*:
+  - Substituídos os 4 marcadores das capas de mistérios pelas obras definitivas com enquadramento focal personalizado (`object-[50%_45%]`, `object-[50%_20%]` e `object-[50%_25%]`) e transição suave de zoom ao passar o mouse.
+- **`js/rosario-data.js`** *(atualizado)*:
+  - Registrada a propriedade `coverImage` nos 4 ciclos de mistérios (`gozosos`, `luminosos`, `dolorosos` e `gloriosos`).
+
+---
+
+## [1.2.5] — 2026-12-02
+
+### Ícones Sacros dos Mistérios e Limpeza Visual dos Cards
+- **`pages/terco-mariano.html`** *(atualizado)*:
+  - Removido o gradiente branco inferior sobre a área das imagens dos 4 grupos de mistérios, deixando o espaço das obras totalmente limpo.
+  - Substituídos os marcadores `"I"` por ícones vetoriais uniformes em SVG (`text-secondary`) inspirados nos modelos fornecidos: **Estrela de Belém** (Gozosos), **Cálice e Hóstia com Cruz** (Luminosos), **Coroa de Espinhos** (Dolorosos), **Coroa Real com Cruz** (Gloriosos) e **Terço/Cruz** no banner de indicação canônica do dia.
+
+---
+
+## [1.2.4] — 2026-12-02
+
+### Moldura Clássica Dourada no Hero Principal
+- **`css/style.css`** *(atualizado)*:
+  - Criados os estilos `.sacred-hero-frame`, `.sacred-hero-frame-cove`, `.sacred-hero-frame-inner`, `.sacred-hero-canvas`, `.sacred-corner-ornament`, `.sacred-edge-ornament-h` e `.sacred-edge-ornament-v` compondo uma moldura clássica dourada em degraus (cornija externa metálica, canal côncavo com micro-entalhe em ouro envelhecido, friso perolado interno e rebaixo escuro de galeria).
+- **`index.html`** *(atualizado)*:
+  - Aplicada a moldura clássica detalhada ao redor da imagem da Virgem Maria no Hero principal, expandindo pelo espaço externo (`max-w-[calc(28rem+45px)]`) sem reduzir a área útil da pintura, com 4 cantoneiras esculpidas de folhas de acanto, volutas duplas e florão interno em SVG dourado, além de palmetas discretas de acanto no centro das 4 bordas (sem ícone no topo central).
+
+---
+
+## [1.2.3] — 2026-12-02
+
+### Remoção do Elemento de Conta/Usuário dos Cabeçalhos
+- **`index.html`**, **`pages/terco-mariano.html`**, **`pages/terco-misericordia.html`** e **`pages/sobre.html`** *(atualizados)*:
+  - Removido o elemento de avatar/ícone de usuário (`Espaço do Fiel`) do cabeçalho, mantendo o header limpo e focado na navegação e atalhos de oração, visto que a plataforma não requer login nem cadastro de usuários.
+
+---
+
+## [1.2.2] — 2026-12-02
+
+### Inserção das Imagens Definitivas — Lote 1 (Página Inicial)
+- **`img/home/` e `img/santos/`** *(adicionados)*:
+  - Salvas as 10 imagens enviadas em qualidade original (`virgem-maria-oracao.jpg`, `nossa-senhora-terco.jpg`, `jesus-misericordioso.jpg`, `biblia-sagrada.jpg`, `sao-francisco.jpg`, `santa-teresa.jpg`, `sao-joao-paulo-ii.jpg`, `santa-teresinha.jpg`, `santo-tomas-aquino.jpg`, `santa-faustina.jpg`).
+- **`index.html`** *(atualizado)*:
+  - Substituídos os 10 marcadores da página inicial pelas imagens definitivas com enquadramento `object-top` para os retratos (preservando rostos e auréolas) e `object-center` para os demais quadros.
+- **`pages/terco-misericordia.html`** *(atualizado)*:
+  - Aplicada a imagem `../img/home/jesus-misericordioso.jpg` (`object-top`) no quadro principal da Divina Misericórdia.
+
+---
+
+## [1.2.1] — 2026-12-02
+
+### Substituição das Imagens Externas por Marcadores Descritivos
+- **`index.html`** *(atualizado)*:
+  - Removidas todas as 10 imagens externas (`lh3.googleusercontent.com`) do Hero, cards de devoções, Galeria de Santos e Liturgia Diária, substituídas por quadros descritivos em destaque (*"Imagem da Virgem Maria em Oração"*, *"Imagem de São Francisco de Assis"*, etc.) preservando as proporções do layout.
+- **`pages/terco-mariano.html`, `pages/terco-misericordia.html`, `pages/terco-mariano-oracao.html` e `pages/terco-mariano-contemplativo.html`** *(atualizados)*:
+  - Substituídas todas as imagens externas por marcadores textuais indicando exatamente qual arte sacra deve ser inserida em cada espaço (mantido apenas o escudo vetorial `img/escudo-orantibus.svg` no cabeçalho).
+- **`js/rosario-data.js` e `js/rosario-engine.js`** *(atualizados)*:
+  - Substituídas todas as URLs externas de `coverImage` e `image` por `coverPlaceholder` e `imagePlaceholder`, atualizando dinamicamente `#mystery-artwork-label` durante o Terço Mariano (e ocultando o marcador na tela de anúncio do mistério para evitar sobreposição).
+
+---
+
+## [1.2.0] — 2026-12-02
+
+### Redesign Imersivo e Fluxo Completo do Santo Terço Mariano
+- **`js/rosario-data.js`** *(atualizado)*:
+  - Adicionada a oração `gloriaSimples` (PT/LA) para o Glória ao Pai das contas iniciais, preservando `gloria` (Glória + Jaculatória de Fátima) para o encerramento de cada dezena.
+- **`js/rosario-engine.js`** *(atualizado)*:
+  - Corrigido o ponto de partida da oração: o terço agora inicia sempre no **Sinal da Cruz** (seguido por Credo, Pai-Nosso inicial, 3 Ave-Marias, Glória ao Pai, os 5 Mistérios, Salve Rainha e Sinal da Cruz final — total de 74 passos completos).
+  - Inserida a etapa de **Tela de Anúncio do Mistério** (`isAnnouncement: true`) antes das contas de cada um dos 5 mistérios (*"Neste [primeiro..quinto] mistério [grupo], contemplamos: [Título]"*), ocultando a barra de contas no topo durante o anúncio e removendo completamente o texto central ao avançar para o Pai-Nosso.
+  - Adicionada renderização dinâmica das bolinhas simples clicáveis no topo da imagem (`renderDots`), gerenciamento do painel lateral `<aside>` recolhido por padrão (`togglePrayerAside`) e atalhos de teclado (`←`, `→`, `O` e `Esc`).
+- **`pages/terco-mariano-oracao.html` e `pages/terco-mariano-contemplativo.html`** *(redesenhados)*:
+  - Removida a poluição visual (player de áudio, cards múltiplos, texto bíblico/fruto sobre a obra sacra), dando protagonismo à imagem ocupando ~90% da tela (`h-[calc(100vh-80px)]`).
+  - Adicionada a pílula superior central com a oração da vez + fileira minimalista de contas circulares sobre a imagem limpa.
+  - Movida a oração escrita (com alternância Português/Latim, meditação do mistério e navegação de etapas) para um `<aside>` lateral expansível que inicia fechado por padrão.
+
+---
+
 ## [1.1.0] — 2026-12-02
 
 ### Integração Real da API Liturgia Diária v3
