@@ -218,8 +218,6 @@
 /* Ornamentos sutis de acanto no centro das bordas (topo, base e laterais) */
 .sacred-edge-ornament-h {
   position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
   width: 96px;
   height: 22px;
   pointer-events: none;
@@ -229,8 +227,6 @@
 
 .sacred-edge-ornament-v {
   position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
   width: 22px;
   height: 96px;
   pointer-events: none;
